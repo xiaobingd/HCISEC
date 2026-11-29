@@ -1,0 +1,75 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "files": [
+    {
+      "path": "experiments/audio_articulation_cross_content_20261128/audit.py",
+      "bytes": 3144,
+      "sha256": "00999e34885787cc0c23fee1ada4cfc1cb31737718fb0ff0977850ad6cf0b70d"
+    },
+    {
+      "path": "experiments/audio_articulation_cross_content_20261128/diagnose.py",
+      "bytes": 4021,
+      "sha256": "f014a7054961a7dbf3420f92becdd7ea20abee2b62c9a78e550837669a22b1ae"
+    },
+    {
+      "path": "experiments/audio_articulation_cross_content_20261128/model.py",
+      "bytes": 1828,
+      "sha256": "500e05d306d9a6f8ecd59f1f37de4c5dbfe636b9963fa5e276743d7d21f6096c"
+    },
+    {
+      "path": "experiments/audio_articulation_cross_content_20261128/README.md",
+      "bytes": 500,
+      "sha256": "c376d793de7648dd544cebb25f79aeeb19f612253aa53643e0049773896b75be"
+    },
+    {
+      "path": "experiments/audio_articulation_cross_content_20261128/test_model.py",
+      "bytes": 1131,
+      "sha256": "a393bb370ac8878e51366f1ff37d84952128622ea9242856b9b169bd12320f6a"
+    },
+    {
+      "path": "experiments/audio_articulation_cross_content_20261128/train_development.py",
+      "bytes": 5978,
+      "sha256": "cbf360c59e9dd997bf856a360a48e14a3ccfa1bff7b5b5852a928c603cb1230e"
+    },
+    {
+      "path": "outputs/vr261128_audio_articulation_cross_content/development_A1_public.json",
+      "bytes": 3141,
+      "sha256": "3e8e9feee147642f17e3721dde4ce441dc00f0e416db49264d63e618b7acf7d0"
+    },
+    {
+      "path": "outputs/vr261128_audio_articulation_cross_content/development_A2_public.json",
+      "bytes": 3322,
+      "sha256": "2847d2270dd2c3a970f02201f169abcee154859e90cb734abeb8a21891dac9c7"
+    },
+    {
+      "path": "outputs/vr261128_audio_articulation_cross_content/development_A3_public.json",
+      "bytes": 3318,
+      "sha256": "7e0f2867e5a10e3b4823ca0d8dac61b68eef11d6d2ec8412f71845a192a26dcd"
+    },
+    {
+      "path": "outputs/vr261128_audio_articulation_cross_content/development_A4_public.json",
+      "bytes": 3321,
+      "sha256": "79ef307e01387e0c69884a09d3a5731c98f32f6a56ad8f624ceba6f018ae9c09"
+    },
+    {
+      "path": "outputs/vr261128_audio_articulation_cross_content/development_diagnostic_public.json",
+      "bytes": 68177,
+      "sha256": "778623fb4d848659401e290f27ced4a7dda9e48582ce4bbb68dfe1ca956c0c59"
+    },
+    {
+      "path": "outputs/vr261128_audio_articulation_cross_content/mapping_audit_public.json",
+      "bytes": 2258,
+      "sha256": "aa7ce03f42d3876361a90053115528b4c4933f60de7f8a4fd6064b2335e762c1"
+    },
+    {
+      "path": "outputs/vr261128_audio_articulation_cross_content/mapping_public.json",
+      "bytes": 837,
+      "sha256": "86713c12e163ecfc027f8dd1d8f63b0698f873ddf13a7dee05d6941d436bd2b4"
+    },
+    {
+      "path": "outputs/vr261128_audio_articulation_cross_content/report.md",
+      "bytes": 4468,
+      "sha256": "a9f51ee0bf8bdb171fbd20e3dc787022e3ae42891931eda75963ed14dba8a995"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "classes": [
+    "vowel",
+    "nasal",
+    "stop",
+    "fricative",
+    "approximant"
+  ],
+  "whole_token_mapping": {
+    "aɪ": 0,
+    "aʊ": 0,
+    "eɪ": 0,
+    "iə": 0,
+    "oʊ": 0,
+    "uː": 0,
+    "æ": 0,
+    "ɔ": 0,
+    "ə": 0,
+    "ɛ": 0,
+    "ɜː": 0,
+    "ɪ": 0,
+    "m": 1,
+    "n": 1,
+    "ŋ": 1,
+    "p": 2,
+    "b": 2,
+    "t": 2,
+    "d": 2,
+    "k": 2,
+    "ɡ": 2,
+    "f": 3,
+    "v": 3,
+    "s": 3,
+    "z": 3,
+    "h": 3,
+    "l": 4,
+    "ɹ": 4,
+    "w": 4,
+    "j": 4
+  },
+  "masked_composite": {
+    "əl": "vowel+approximant;no single-manner assignment"
+  },
+  "scope": "explicit tokens in allowed16words;all other tokens/specials excluded",
+  "query_results_used": false,
+  "sha256": "1a038114b5ed67053c60c64ea393c65f478fde8ed7910404b10b57617f7bc772"
+}
