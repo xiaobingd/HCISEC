@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "samples": 2179,
+  "unique_samples": 2179,
+  "training_windows": 818,
+  "registration_windows": 120,
+  "calibration_windows": 233,
+  "query_windows": 913,
+  "identities": 10,
+  "role_word_overlap": 0,
+  "data_sha256": "f47ef556aa86240948e9f76c59c8f2d1cb8053c6ce323c9cffdb3ec0d1eaad3f",
+  "normalization_source_sha256": "115373070d4c6cccc5d56e63753c2daff405c0dfd18f35b42021384347adfd23",
+  "baseline_source_preserved": true,
+  "protocol_sha256": "4716f18babb6b861e517b20d4e8085309d3a15aae1fd2fe976f38a5af66e6f73"
+}

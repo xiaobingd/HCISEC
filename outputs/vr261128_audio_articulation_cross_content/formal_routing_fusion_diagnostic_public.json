@@ -1,0 +1,3248 @@
+{
+  "rows": [
+    {
+      "seed": 42,
+      "arm": "A0",
+      "gamma0_max_absolute_error": 0.0
+    },
+    {
+      "seed": 42,
+      "arm": "A1",
+      "gamma0_max_absolute_error": 5.960464477539063e-08,
+      "soft_route_distribution": [
+        0.3360669711041842,
+        0.15440932676784533,
+        0.12984760279579735,
+        0.2554456792043832,
+        0.1242304201277899
+      ],
+      "hard_route_distribution": [
+        0.9270881783672673,
+        0.00796711128449039,
+        0.006369187834776215,
+        0.0501432879713124,
+        0.008432234542153671
+      ],
+      "route_entropy": 1.5145944949825767,
+      "mean_support": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6086175441741943,
+          "base_impostor_mean": 0.05368534475564957,
+          "supplement_genuine_mean": 0.21882125735282898,
+          "supplement_impostor_mean": 0.10795305669307709
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6535278558731079,
+          "base_impostor_mean": -0.01970139890909195,
+          "supplement_genuine_mean": 0.2014586627483368,
+          "supplement_impostor_mean": 0.09142695367336273
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.7203468084335327,
+          "base_impostor_mean": -0.013121047057211399,
+          "supplement_genuine_mean": 0.1383303850889206,
+          "supplement_impostor_mean": 0.06924182921648026
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.5910040736198425,
+          "base_impostor_mean": -0.045736610889434814,
+          "supplement_genuine_mean": 0.19384320080280304,
+          "supplement_impostor_mean": 0.10302884876728058
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5616354942321777,
+          "base_impostor_mean": -0.0025274017825722694,
+          "supplement_genuine_mean": 0.13074234127998352,
+          "supplement_impostor_mean": 0.05591291934251785
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.7308167219161987,
+          "base_impostor_mean": -0.052678946405649185,
+          "supplement_genuine_mean": 0.14296117424964905,
+          "supplement_impostor_mean": 0.04335273429751396
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7037976384162903,
+          "base_impostor_mean": -0.08810969442129135,
+          "supplement_genuine_mean": 0.19058465957641602,
+          "supplement_impostor_mean": 0.0654960423707962
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.46526041626930237,
+          "base_impostor_mean": 0.05506264790892601,
+          "supplement_genuine_mean": 0.1936379075050354,
+          "supplement_impostor_mean": 0.12189234793186188
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.7192196249961853,
+          "base_impostor_mean": -0.1493297815322876,
+          "supplement_genuine_mean": 0.1727435439825058,
+          "supplement_impostor_mean": -0.02292225882411003
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.5723575353622437,
+          "base_impostor_mean": 0.020368680357933044,
+          "supplement_genuine_mean": 0.12536020576953888,
+          "supplement_impostor_mean": 0.10465703159570694
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5426382422447205,
+          "base_impostor_mean": 0.06026887521147728,
+          "supplement_genuine_mean": 0.2144935131072998,
+          "supplement_impostor_mean": 0.12426566332578659
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6181998252868652,
+          "base_impostor_mean": 0.023901870474219322,
+          "supplement_genuine_mean": 0.2047053426504135,
+          "supplement_impostor_mean": 0.10736632347106934
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5587838888168335,
+          "base_impostor_mean": -0.03831528499722481,
+          "supplement_genuine_mean": 0.14465820789337158,
+          "supplement_impostor_mean": 0.07796650379896164
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.6883646249771118,
+          "base_impostor_mean": -0.028811441734433174,
+          "supplement_genuine_mean": 0.19307781755924225,
+          "supplement_impostor_mean": 0.12235698848962784
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.5970253348350525,
+          "base_impostor_mean": 0.0004926443216390908,
+          "supplement_genuine_mean": 0.11122483760118484,
+          "supplement_impostor_mean": 0.07110106199979782
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7203173041343689,
+          "base_impostor_mean": -0.09091275930404663,
+          "supplement_genuine_mean": 0.16715067625045776,
+          "supplement_impostor_mean": 0.0467555858194828
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7257669568061829,
+          "base_impostor_mean": -0.09718118607997894,
+          "supplement_genuine_mean": 0.19140461087226868,
+          "supplement_impostor_mean": 0.07773856073617935
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.4387132227420807,
+          "base_impostor_mean": 0.06404245644807816,
+          "supplement_genuine_mean": 0.1902187168598175,
+          "supplement_impostor_mean": 0.1396888792514801
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.6892459988594055,
+          "base_impostor_mean": -0.10446898639202118,
+          "supplement_genuine_mean": 0.16443991661071777,
+          "supplement_impostor_mean": -0.01804216019809246
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.725063681602478,
+          "base_impostor_mean": 0.01110933069139719,
+          "supplement_genuine_mean": 0.19910821318626404,
+          "supplement_impostor_mean": 0.11556729674339294
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.4922042489051819,
+          "base_impostor_mean": 0.00621621822938323,
+          "supplement_genuine_mean": 0.22337374091148376,
+          "supplement_impostor_mean": 0.12784290313720703
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.6777969598770142,
+          "base_impostor_mean": 0.05342496931552887,
+          "supplement_genuine_mean": 0.20407211780548096,
+          "supplement_impostor_mean": 0.11527791619300842
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.5349810719490051,
+          "base_impostor_mean": -0.05465450510382652,
+          "supplement_genuine_mean": 0.1651282012462616,
+          "supplement_impostor_mean": 0.09031899273395538
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.6954614520072937,
+          "base_impostor_mean": 0.022190595045685768,
+          "supplement_genuine_mean": 0.2020697146654129,
+          "supplement_impostor_mean": 0.12957145273685455
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.36615821719169617,
+          "base_impostor_mean": -0.04790254309773445,
+          "supplement_genuine_mean": 0.1038297638297081,
+          "supplement_impostor_mean": 0.06289131939411163
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7235122919082642,
+          "base_impostor_mean": -0.06371323019266129,
+          "supplement_genuine_mean": 0.16987232863903046,
+          "supplement_impostor_mean": 0.05303388461470604
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.7082234025001526,
+          "base_impostor_mean": -0.035825323313474655,
+          "supplement_genuine_mean": 0.1947195678949356,
+          "supplement_impostor_mean": 0.09208755195140839
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.3827318251132965,
+          "base_impostor_mean": 0.04632905125617981,
+          "supplement_genuine_mean": 0.15631017088890076,
+          "supplement_impostor_mean": 0.14929437637329102
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6727828979492188,
+          "base_impostor_mean": -0.14263419806957245,
+          "supplement_genuine_mean": 0.1562369167804718,
+          "supplement_impostor_mean": -0.030191373080015182
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.6537041068077087,
+          "base_impostor_mean": -0.011233041062951088,
+          "supplement_genuine_mean": 0.18845148384571075,
+          "supplement_impostor_mean": 0.12312178313732147
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "arm": "A2",
+      "gamma0_max_absolute_error": 5.960464477539063e-08,
+      "soft_route_distribution": [
+        0.31678400337539275,
+        0.2807694616498229,
+        0.18320535274410096,
+        0.1714499627827972,
+        0.047791219447886175
+      ],
+      "hard_route_distribution": [
+        0.34568410628816637,
+        0.2965085747723147,
+        0.17781962219988298,
+        0.14466833710933397,
+        0.03531935963030203
+      ],
+      "route_entropy": 0.9977619459781842,
+      "mean_support": [
+        1.0,
+        0.9994355919327167,
+        0.9868069133779436,
+        0.9990605441006747,
+        0.8043421717097438
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6572402119636536,
+          "base_impostor_mean": 0.057974278926849365,
+          "supplement_genuine_mean": 0.11078806221485138,
+          "supplement_impostor_mean": 0.08004645258188248
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6632752418518066,
+          "base_impostor_mean": -0.019995251670479774,
+          "supplement_genuine_mean": 0.1228271946310997,
+          "supplement_impostor_mean": 0.08478198945522308
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.7559319734573364,
+          "base_impostor_mean": -0.013769234530627728,
+          "supplement_genuine_mean": 0.08985041826963425,
+          "supplement_impostor_mean": 0.05941195413470268
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.6288952231407166,
+          "base_impostor_mean": -0.048668939620256424,
+          "supplement_genuine_mean": 0.07156018167734146,
+          "supplement_impostor_mean": 0.08301523327827454
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5801584720611572,
+          "base_impostor_mean": -0.0026107546873390675,
+          "supplement_genuine_mean": 0.10997816920280457,
+          "supplement_impostor_mean": 0.08478406816720963
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.7569612264633179,
+          "base_impostor_mean": -0.05456351861357689,
+          "supplement_genuine_mean": 0.09254931658506393,
+          "supplement_impostor_mean": 0.07251941412687302
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7373607754707336,
+          "base_impostor_mean": -0.09231150150299072,
+          "supplement_genuine_mean": 0.12057598680257797,
+          "supplement_impostor_mean": 0.07296714931726456
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.4913707673549652,
+          "base_impostor_mean": 0.058152757585048676,
+          "supplement_genuine_mean": 0.10649488121271133,
+          "supplement_impostor_mean": 0.11100803315639496
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.7644662857055664,
+          "base_impostor_mean": -0.15872427821159363,
+          "supplement_genuine_mean": 0.08579032123088837,
+          "supplement_impostor_mean": 0.03150806576013565
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.5922852754592896,
+          "base_impostor_mean": 0.021077852696180344,
+          "supplement_genuine_mean": 0.04677154868841171,
+          "supplement_impostor_mean": 0.030392961576581
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5859896540641785,
+          "base_impostor_mean": 0.06508376449346542,
+          "supplement_genuine_mean": 0.09433646500110626,
+          "supplement_impostor_mean": 0.07309316843748093
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6274203658103943,
+          "base_impostor_mean": 0.024258363991975784,
+          "supplement_genuine_mean": 0.13526257872581482,
+          "supplement_impostor_mean": 0.0689750462770462
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5863876342773438,
+          "base_impostor_mean": -0.04020804911851883,
+          "supplement_genuine_mean": 0.08435419201850891,
+          "supplement_impostor_mean": 0.05537211522459984
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.7324979305267334,
+          "base_impostor_mean": -0.030658641830086708,
+          "supplement_genuine_mean": 0.09297563135623932,
+          "supplement_impostor_mean": 0.07404454797506332
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.6167153120040894,
+          "base_impostor_mean": 0.00050889648264274,
+          "supplement_genuine_mean": 0.08432921022176743,
+          "supplement_impostor_mean": 0.07605962455272675
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7460861802101135,
+          "base_impostor_mean": -0.09416510909795761,
+          "supplement_genuine_mean": 0.08005619794130325,
+          "supplement_impostor_mean": 0.06420787423849106
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.760377824306488,
+          "base_impostor_mean": -0.1018156036734581,
+          "supplement_genuine_mean": 0.08618763089179993,
+          "supplement_impostor_mean": 0.06579571962356567
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.4633338153362274,
+          "base_impostor_mean": 0.06763652712106705,
+          "supplement_genuine_mean": 0.09808529913425446,
+          "supplement_impostor_mean": 0.09578608721494675
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.7326070666313171,
+          "base_impostor_mean": -0.11104122549295425,
+          "supplement_genuine_mean": 0.08125176280736923,
+          "supplement_impostor_mean": 0.034026529639959335
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.7503082156181335,
+          "base_impostor_mean": 0.011496121063828468,
+          "supplement_genuine_mean": 0.0903668999671936,
+          "supplement_impostor_mean": 0.032635875046253204
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.5315266251564026,
+          "base_impostor_mean": 0.006712840870022774,
+          "supplement_genuine_mean": 0.09963500499725342,
+          "supplement_impostor_mean": 0.07719846814870834
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.6879063248634338,
+          "base_impostor_mean": 0.054221801459789276,
+          "supplement_genuine_mean": 0.16631075739860535,
+          "supplement_impostor_mean": 0.07785205543041229
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.561409056186676,
+          "base_impostor_mean": -0.05735442787408829,
+          "supplement_genuine_mean": 0.09065654873847961,
+          "supplement_impostor_mean": 0.06028502434492111
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.7400498390197754,
+          "base_impostor_mean": 0.023613303899765015,
+          "supplement_genuine_mean": 0.10263697057962418,
+          "supplement_impostor_mean": 0.0800977572798729
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.37823420763015747,
+          "base_impostor_mean": -0.049482375383377075,
+          "supplement_genuine_mean": 0.09260477870702744,
+          "supplement_impostor_mean": 0.0805523470044136
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.749395489692688,
+          "base_impostor_mean": -0.06599251925945282,
+          "supplement_genuine_mean": 0.09028314799070358,
+          "supplement_impostor_mean": 0.06623123586177826
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.7419975399971008,
+          "base_impostor_mean": -0.03753377124667168,
+          "supplement_genuine_mean": 0.10291038453578949,
+          "supplement_impostor_mean": 0.07207135856151581
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.40421077609062195,
+          "base_impostor_mean": 0.04892905801534653,
+          "supplement_genuine_mean": 0.07907955348491669,
+          "supplement_impostor_mean": 0.1066981628537178
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.7151082158088684,
+          "base_impostor_mean": -0.1516074687242508,
+          "supplement_genuine_mean": 0.08259647339582443,
+          "supplement_impostor_mean": 0.028523044660687447
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.6764640808105469,
+          "base_impostor_mean": -0.011624141596257687,
+          "supplement_genuine_mean": 0.05556369572877884,
+          "supplement_impostor_mean": 0.03268184885382652
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "arm": "A3",
+      "gamma0_max_absolute_error": 5.960464477539063e-08,
+      "soft_route_distribution": [
+        0.2499488009008569,
+        0.2546549750784591,
+        0.27585447132692525,
+        0.1648769164205853,
+        0.054664836273173506
+      ],
+      "hard_route_distribution": [
+        0.2573932092004381,
+        0.2976863868925265,
+        0.3333958499002236,
+        0.09081906705276899,
+        0.020705486954042823
+      ],
+      "route_entropy": 1.1661327776274775,
+      "mean_support": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.922563132947272
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6071581244468689,
+          "base_impostor_mean": 0.053556621074676514,
+          "supplement_genuine_mean": 0.2221570611000061,
+          "supplement_impostor_mean": 0.2074475884437561
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6503525972366333,
+          "base_impostor_mean": -0.019605690613389015,
+          "supplement_genuine_mean": 0.19855017960071564,
+          "supplement_impostor_mean": 0.17215587198734283
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.709846019744873,
+          "base_impostor_mean": -0.01292977761477232,
+          "supplement_genuine_mean": 0.20249043405056,
+          "supplement_impostor_mean": 0.17882998287677765
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.5895211696624756,
+          "base_impostor_mean": -0.04562187194824219,
+          "supplement_genuine_mean": 0.20587995648384094,
+          "supplement_impostor_mean": 0.19136734306812286
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5265374183654785,
+          "base_impostor_mean": -0.002369461813941598,
+          "supplement_genuine_mean": 0.2248663753271103,
+          "supplement_impostor_mean": 0.20785655081272125
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.7206255197525024,
+          "base_impostor_mean": -0.051944341510534286,
+          "supplement_genuine_mean": 0.18657143414020538,
+          "supplement_impostor_mean": 0.1676396280527115
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.6912891864776611,
+          "base_impostor_mean": -0.0865437462925911,
+          "supplement_genuine_mean": 0.20343919098377228,
+          "supplement_impostor_mean": 0.17798759043216705
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.4547133147716522,
+          "base_impostor_mean": 0.053814422339200974,
+          "supplement_genuine_mean": 0.23343010246753693,
+          "supplement_impostor_mean": 0.22500500082969666
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.7025251984596252,
+          "base_impostor_mean": -0.14586356282234192,
+          "supplement_genuine_mean": 0.20826509594917297,
+          "supplement_impostor_mean": 0.1822504997253418
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.573891282081604,
+          "base_impostor_mean": 0.020423274487257004,
+          "supplement_genuine_mean": 0.188837468624115,
+          "supplement_impostor_mean": 0.17212674021720886
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5413369536399841,
+          "base_impostor_mean": 0.06012434884905815,
+          "supplement_genuine_mean": 0.2196381837129593,
+          "supplement_impostor_mean": 0.20232917368412018
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6151962280273438,
+          "base_impostor_mean": 0.023785734549164772,
+          "supplement_genuine_mean": 0.2004700005054474,
+          "supplement_impostor_mean": 0.17347458004951477
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5506381988525391,
+          "base_impostor_mean": -0.03775673732161522,
+          "supplement_genuine_mean": 0.20033153891563416,
+          "supplement_impostor_mean": 0.17958538234233856
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.6866374611854553,
+          "base_impostor_mean": -0.028739159926772118,
+          "supplement_genuine_mean": 0.2047220766544342,
+          "supplement_impostor_mean": 0.19144877791404724
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.5597155094146729,
+          "base_impostor_mean": 0.00046185971586965024,
+          "supplement_genuine_mean": 0.2252231240272522,
+          "supplement_impostor_mean": 0.20151619613170624
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7102725505828857,
+          "base_impostor_mean": -0.08964496105909348,
+          "supplement_genuine_mean": 0.18947124481201172,
+          "supplement_impostor_mean": 0.16605782508850098
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7128682732582092,
+          "base_impostor_mean": -0.09545401483774185,
+          "supplement_genuine_mean": 0.1996205449104309,
+          "supplement_impostor_mean": 0.18053975701332092
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.42876797914505005,
+          "base_impostor_mean": 0.06259068101644516,
+          "supplement_genuine_mean": 0.23384805023670197,
+          "supplement_impostor_mean": 0.22171738743782043
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.6732472777366638,
+          "base_impostor_mean": -0.10204406827688217,
+          "supplement_genuine_mean": 0.2114165723323822,
+          "supplement_impostor_mean": 0.1743658035993576
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.7270067930221558,
+          "base_impostor_mean": 0.011139103211462498,
+          "supplement_genuine_mean": 0.19155776500701904,
+          "supplement_impostor_mean": 0.17527540028095245
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.4910239279270172,
+          "base_impostor_mean": 0.006201317999511957,
+          "supplement_genuine_mean": 0.2214074581861496,
+          "supplement_impostor_mean": 0.19818587601184845
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.6745038628578186,
+          "base_impostor_mean": 0.05316539853811264,
+          "supplement_genuine_mean": 0.20160408318042755,
+          "supplement_impostor_mean": 0.17204564809799194
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.5271825194358826,
+          "base_impostor_mean": -0.05385777726769447,
+          "supplement_genuine_mean": 0.1970008909702301,
+          "supplement_impostor_mean": 0.17845019698143005
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.6937165856361389,
+          "base_impostor_mean": 0.022134913131594658,
+          "supplement_genuine_mean": 0.20472057163715363,
+          "supplement_impostor_mean": 0.1894192099571228
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.3432759940624237,
+          "base_impostor_mean": -0.044908978044986725,
+          "supplement_genuine_mean": 0.218543142080307,
+          "supplement_impostor_mean": 0.19715741276741028
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7134227752685547,
+          "base_impostor_mean": -0.06282473355531693,
+          "supplement_genuine_mean": 0.18457786738872528,
+          "supplement_impostor_mean": 0.16659066081047058
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.6956363320350647,
+          "base_impostor_mean": -0.035188596695661545,
+          "supplement_genuine_mean": 0.19764281809329987,
+          "supplement_impostor_mean": 0.18071936070919037
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.37405577301979065,
+          "base_impostor_mean": 0.04527882859110832,
+          "supplement_genuine_mean": 0.23501577973365784,
+          "supplement_impostor_mean": 0.21764299273490906
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6571663618087769,
+          "base_impostor_mean": -0.1393233984708786,
+          "supplement_genuine_mean": 0.21026143431663513,
+          "supplement_impostor_mean": 0.1679566502571106
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.6554558873176575,
+          "base_impostor_mean": -0.011263140477240086,
+          "supplement_genuine_mean": 0.19061551988124847,
+          "supplement_impostor_mean": 0.1732032597064972
+        }
+      ]
+    },
+    {
+      "seed": 42,
+      "arm": "A4",
+      "gamma0_max_absolute_error": 5.960464477539063e-08,
+      "soft_route_distribution": [
+        0.3448926813351506,
+        0.2308820199116422,
+        0.1943603282264562,
+        0.17469498100269534,
+        0.055169989524055635
+      ],
+      "hard_route_distribution": [
+        0.4477036414649882,
+        0.23348437335894012,
+        0.18613182493360741,
+        0.10959654308391724,
+        0.023083617158547017
+      ],
+      "route_entropy": 1.1222726976750401,
+      "mean_support": [
+        1.0,
+        0.9914567494052916,
+        0.9773072141415449,
+        0.9995744753249504,
+        0.8759189534683478
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6489318609237671,
+          "base_impostor_mean": 0.05724141374230385,
+          "supplement_genuine_mean": 0.1319664567708969,
+          "supplement_impostor_mean": 0.09766072034835815
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6757365465164185,
+          "base_impostor_mean": -0.02037091553211212,
+          "supplement_genuine_mean": 0.13231919705867767,
+          "supplement_impostor_mean": 0.06796733289957047
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.7518298029899597,
+          "base_impostor_mean": -0.013694518245756626,
+          "supplement_genuine_mean": 0.12107033282518387,
+          "supplement_impostor_mean": 0.0730554461479187
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.6205284595489502,
+          "base_impostor_mean": -0.048021454364061356,
+          "supplement_genuine_mean": 0.08359064161777496,
+          "supplement_impostor_mean": 0.09661441296339035
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5683878064155579,
+          "base_impostor_mean": -0.0025577901396900415,
+          "supplement_genuine_mean": 0.10110848397016525,
+          "supplement_impostor_mean": 0.07875874638557434
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.748032808303833,
+          "base_impostor_mean": -0.05391992628574371,
+          "supplement_genuine_mean": 0.10832203924655914,
+          "supplement_impostor_mean": 0.08280643820762634
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.719939649105072,
+          "base_impostor_mean": -0.09013053774833679,
+          "supplement_genuine_mean": 0.12796679139137268,
+          "supplement_impostor_mean": 0.07812969386577606
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.4788980484008789,
+          "base_impostor_mean": 0.05667663365602493,
+          "supplement_genuine_mean": 0.11991138011217117,
+          "supplement_impostor_mean": 0.11597578227519989
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.7533558011054993,
+          "base_impostor_mean": -0.15641741454601288,
+          "supplement_genuine_mean": 0.11312544345855713,
+          "supplement_impostor_mean": 0.06550702452659607
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.5883066058158875,
+          "base_impostor_mean": 0.0209362730383873,
+          "supplement_genuine_mean": 0.12198736518621445,
+          "supplement_impostor_mean": 0.10078510642051697
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5785820484161377,
+          "base_impostor_mean": 0.06426101177930832,
+          "supplement_genuine_mean": 0.13081027567386627,
+          "supplement_impostor_mean": 0.1040186807513237
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6392079591751099,
+          "base_impostor_mean": 0.024714117869734764,
+          "supplement_genuine_mean": 0.13267390429973602,
+          "supplement_impostor_mean": 0.07592511922121048
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5832056403160095,
+          "base_impostor_mean": -0.039989862591028214,
+          "supplement_genuine_mean": 0.10818137973546982,
+          "supplement_impostor_mean": 0.0761432945728302
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.7227528691291809,
+          "base_impostor_mean": -0.03025076538324356,
+          "supplement_genuine_mean": 0.07419873774051666,
+          "supplement_impostor_mean": 0.10429349541664124
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.6042029857635498,
+          "base_impostor_mean": 0.0004985634586773813,
+          "supplement_genuine_mean": 0.098407082259655,
+          "supplement_impostor_mean": 0.07434239983558655
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7372861504554749,
+          "base_impostor_mean": -0.09305442124605179,
+          "supplement_genuine_mean": 0.13017021119594574,
+          "supplement_impostor_mean": 0.086827352643013
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7424129843711853,
+          "base_impostor_mean": -0.09941009432077408,
+          "supplement_genuine_mean": 0.1241145133972168,
+          "supplement_impostor_mean": 0.07993508875370026
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.45157280564308167,
+          "base_impostor_mean": 0.0659196674823761,
+          "supplement_genuine_mean": 0.12520140409469604,
+          "supplement_impostor_mean": 0.12664209306240082
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.72195965051651,
+          "base_impostor_mean": -0.10942739248275757,
+          "supplement_genuine_mean": 0.11226518452167511,
+          "supplement_impostor_mean": 0.06582027673721313
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.7452680468559265,
+          "base_impostor_mean": 0.011418897658586502,
+          "supplement_genuine_mean": 0.13027577102184296,
+          "supplement_impostor_mean": 0.10658612847328186
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.5248073935508728,
+          "base_impostor_mean": 0.006627979688346386,
+          "supplement_genuine_mean": 0.14136484265327454,
+          "supplement_impostor_mean": 0.102846160531044
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.7008303999900818,
+          "base_impostor_mean": 0.05524048954248428,
+          "supplement_genuine_mean": 0.134897843003273,
+          "supplement_impostor_mean": 0.0811745822429657
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.558362603187561,
+          "base_impostor_mean": -0.05704320967197418,
+          "supplement_genuine_mean": 0.12081877142190933,
+          "supplement_impostor_mean": 0.08343462646007538
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.7302044034004211,
+          "base_impostor_mean": 0.023299159482121468,
+          "supplement_genuine_mean": 0.10161373019218445,
+          "supplement_impostor_mean": 0.10055017471313477
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.37056031823158264,
+          "base_impostor_mean": -0.04847843945026398,
+          "supplement_genuine_mean": 0.10266545414924622,
+          "supplement_impostor_mean": 0.07566801458597183
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7405564188957214,
+          "base_impostor_mean": -0.06521414965391159,
+          "supplement_genuine_mean": 0.11408144980669022,
+          "supplement_impostor_mean": 0.08714072406291962
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.7244669198989868,
+          "base_impostor_mean": -0.036646995693445206,
+          "supplement_genuine_mean": 0.1260513812303543,
+          "supplement_impostor_mean": 0.090560682117939
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.393950492143631,
+          "base_impostor_mean": 0.04768706113100052,
+          "supplement_genuine_mean": 0.12851333618164062,
+          "supplement_impostor_mean": 0.1251489669084549
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.7047151923179626,
+          "base_impostor_mean": -0.14940406382083893,
+          "supplement_genuine_mean": 0.10864294320344925,
+          "supplement_impostor_mean": 0.059601329267024994
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.6719199419021606,
+          "base_impostor_mean": -0.0115460604429245,
+          "supplement_genuine_mean": 0.1441829949617386,
+          "supplement_impostor_mean": 0.10350598394870758
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "arm": "A0",
+      "gamma0_max_absolute_error": 0.0
+    },
+    {
+      "seed": 43,
+      "arm": "A1",
+      "gamma0_max_absolute_error": 2.9802322387695312e-08,
+      "soft_route_distribution": [
+        0.08269227204067665,
+        0.36456356762047787,
+        0.14430773825624135,
+        0.08395831309405291,
+        0.3244781089885512
+      ],
+      "hard_route_distribution": [
+        0.006856817056519978,
+        0.7959384236822759,
+        0.00047262524569010786,
+        0.006549235547420066,
+        0.19018289846809405
+      ],
+      "route_entropy": 1.4088667432416466,
+      "mean_support": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6173515319824219,
+          "base_impostor_mean": 0.044228445738554,
+          "supplement_genuine_mean": 0.2065093219280243,
+          "supplement_impostor_mean": 0.08764254301786423
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.7001585960388184,
+          "base_impostor_mean": -0.07214631885290146,
+          "supplement_genuine_mean": 0.042545005679130554,
+          "supplement_impostor_mean": -0.02461511455476284
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.6989463567733765,
+          "base_impostor_mean": 0.028295142576098442,
+          "supplement_genuine_mean": 0.16745887696743011,
+          "supplement_impostor_mean": 0.07919818162918091
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.5467438697814941,
+          "base_impostor_mean": -0.08823533356189728,
+          "supplement_genuine_mean": 0.19085104763507843,
+          "supplement_impostor_mean": 0.10597825795412064
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5147594809532166,
+          "base_impostor_mean": -0.0003313773195259273,
+          "supplement_genuine_mean": 0.22472089529037476,
+          "supplement_impostor_mean": 0.11305757611989975
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.7314169406890869,
+          "base_impostor_mean": -0.012728453613817692,
+          "supplement_genuine_mean": 0.137449249625206,
+          "supplement_impostor_mean": 0.0016728844493627548
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7413671612739563,
+          "base_impostor_mean": -0.08167627453804016,
+          "supplement_genuine_mean": 0.13747473061084747,
+          "supplement_impostor_mean": -0.013275844976305962
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.48283305764198303,
+          "base_impostor_mean": 0.04853216931223869,
+          "supplement_genuine_mean": 0.1845814436674118,
+          "supplement_impostor_mean": 0.09807770699262619
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.702170729637146,
+          "base_impostor_mean": -0.12463337182998657,
+          "supplement_genuine_mean": 0.19851644337177277,
+          "supplement_impostor_mean": 0.0773724615573883
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.5870484113693237,
+          "base_impostor_mean": 0.013059167191386223,
+          "supplement_genuine_mean": 0.16931742429733276,
+          "supplement_impostor_mean": 0.0882931500673294
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5236439108848572,
+          "base_impostor_mean": 0.028465576469898224,
+          "supplement_genuine_mean": 0.17502276599407196,
+          "supplement_impostor_mean": 0.08919592201709747
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6600320339202881,
+          "base_impostor_mean": -0.022717861458659172,
+          "supplement_genuine_mean": 0.10490905493497849,
+          "supplement_impostor_mean": -0.02712605707347393
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5292627215385437,
+          "base_impostor_mean": -0.00022221257677301764,
+          "supplement_genuine_mean": 0.17160248756408691,
+          "supplement_impostor_mean": 0.08099272847175598
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.6481785178184509,
+          "base_impostor_mean": -0.038146622478961945,
+          "supplement_genuine_mean": 0.218424454331398,
+          "supplement_impostor_mean": 0.10303686559200287
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.509416401386261,
+          "base_impostor_mean": -0.04283339902758598,
+          "supplement_genuine_mean": 0.23715130984783173,
+          "supplement_impostor_mean": 0.11471311002969742
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7197380065917969,
+          "base_impostor_mean": -0.04644731059670448,
+          "supplement_genuine_mean": 0.150209441781044,
+          "supplement_impostor_mean": -0.001506656757555902
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7264164686203003,
+          "base_impostor_mean": -0.06870948523283005,
+          "supplement_genuine_mean": 0.1480921357870102,
+          "supplement_impostor_mean": -0.006889925803989172
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.45324257016181946,
+          "base_impostor_mean": 0.05968952551484108,
+          "supplement_genuine_mean": 0.18513227999210358,
+          "supplement_impostor_mean": 0.09516623616218567
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.6766306161880493,
+          "base_impostor_mean": -0.16240353882312775,
+          "supplement_genuine_mean": 0.19997167587280273,
+          "supplement_impostor_mean": 0.08140304684638977
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.7228711247444153,
+          "base_impostor_mean": 0.016064878553152084,
+          "supplement_genuine_mean": 0.18508532643318176,
+          "supplement_impostor_mean": 0.08779582381248474
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.49088338017463684,
+          "base_impostor_mean": -0.01929647848010063,
+          "supplement_genuine_mean": 0.20986895263195038,
+          "supplement_impostor_mean": 0.057408660650253296
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.7162002325057983,
+          "base_impostor_mean": -0.0013748303754255176,
+          "supplement_genuine_mean": 0.10723686218261719,
+          "supplement_impostor_mean": -0.011792171746492386
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.48450350761413574,
+          "base_impostor_mean": -0.02582748979330063,
+          "supplement_genuine_mean": 0.10857797414064407,
+          "supplement_impostor_mean": 0.07081557810306549
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.6979926824569702,
+          "base_impostor_mean": 0.04029710590839386,
+          "supplement_genuine_mean": 0.22529220581054688,
+          "supplement_impostor_mean": 0.07320056855678558
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.32501742243766785,
+          "base_impostor_mean": -0.11072233319282532,
+          "supplement_genuine_mean": 0.19764111936092377,
+          "supplement_impostor_mean": 0.08727827668190002
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7445994019508362,
+          "base_impostor_mean": -0.024231301620602608,
+          "supplement_genuine_mean": 0.14177367091178894,
+          "supplement_impostor_mean": -0.0018605180084705353
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.6964789628982544,
+          "base_impostor_mean": -0.006472606211900711,
+          "supplement_genuine_mean": 0.14831164479255676,
+          "supplement_impostor_mean": 0.0043380847200751305
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.3896830677986145,
+          "base_impostor_mean": 0.05226382240653038,
+          "supplement_genuine_mean": 0.1583912968635559,
+          "supplement_impostor_mean": 0.06992007791996002
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6251788139343262,
+          "base_impostor_mean": -0.22512422502040863,
+          "supplement_genuine_mean": 0.19571565091609955,
+          "supplement_impostor_mean": 0.06606531888246536
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.6737432479858398,
+          "base_impostor_mean": 0.016505135223269463,
+          "supplement_genuine_mean": 0.17865370213985443,
+          "supplement_impostor_mean": 0.06764819473028183
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "arm": "A2",
+      "gamma0_max_absolute_error": 2.9802322387695312e-08,
+      "soft_route_distribution": [
+        0.28660391331953267,
+        0.21876705350521114,
+        0.2423018853086894,
+        0.21274947188143528,
+        0.03957767598513151
+      ],
+      "hard_route_distribution": [
+        0.31042476256207896,
+        0.22604990322435445,
+        0.25596783147534097,
+        0.18241083887230117,
+        0.02514666386592447
+      ],
+      "route_entropy": 0.9858138505336727,
+      "mean_support": [
+        1.0,
+        0.9989826290134793,
+        0.9939817572736792,
+        1.0,
+        0.7358380304108836
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6351219415664673,
+          "base_impostor_mean": 0.04550154134631157,
+          "supplement_genuine_mean": 0.16547773778438568,
+          "supplement_impostor_mean": 0.1251497119665146
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6916662454605103,
+          "base_impostor_mean": -0.07127124816179276,
+          "supplement_genuine_mean": 0.1349961757659912,
+          "supplement_impostor_mean": 0.06966616958379745
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.7282156944274902,
+          "base_impostor_mean": 0.02948005124926567,
+          "supplement_genuine_mean": 0.12128333002328873,
+          "supplement_impostor_mean": 0.09265805035829544
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.576732337474823,
+          "base_impostor_mean": -0.0930749922990799,
+          "supplement_genuine_mean": 0.14854688942432404,
+          "supplement_impostor_mean": 0.11214829981327057
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.555143415927887,
+          "base_impostor_mean": -0.00035736715653911233,
+          "supplement_genuine_mean": 0.14199580252170563,
+          "supplement_impostor_mean": 0.12060687690973282
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.7256947159767151,
+          "base_impostor_mean": -0.012628876604139805,
+          "supplement_genuine_mean": 0.14497457444667816,
+          "supplement_impostor_mean": 0.1194097101688385
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7310249209403992,
+          "base_impostor_mean": -0.0805368646979332,
+          "supplement_genuine_mean": 0.13155455887317657,
+          "supplement_impostor_mean": 0.1053067222237587
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.4857352375984192,
+          "base_impostor_mean": 0.04882387816905975,
+          "supplement_genuine_mean": 0.14625394344329834,
+          "supplement_impostor_mean": 0.13030430674552917
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.744300127029419,
+          "base_impostor_mean": -0.13211125135421753,
+          "supplement_genuine_mean": 0.12393458187580109,
+          "supplement_impostor_mean": 0.026388157159090042
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.6194218397140503,
+          "base_impostor_mean": 0.013779335655272007,
+          "supplement_genuine_mean": 0.08732016384601593,
+          "supplement_impostor_mean": 0.0843815878033638
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5387169718742371,
+          "base_impostor_mean": 0.029284965246915817,
+          "supplement_genuine_mean": 0.15868742763996124,
+          "supplement_impostor_mean": 0.12263273447751999
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6520264148712158,
+          "base_impostor_mean": -0.022442318499088287,
+          "supplement_genuine_mean": 0.1318235993385315,
+          "supplement_impostor_mean": 0.06922315061092377
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5514262914657593,
+          "base_impostor_mean": -0.00023152626818045974,
+          "supplement_genuine_mean": 0.11325912922620773,
+          "supplement_impostor_mean": 0.09029941260814667
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.6837305426597595,
+          "base_impostor_mean": -0.04023893177509308,
+          "supplement_genuine_mean": 0.1480809897184372,
+          "supplement_impostor_mean": 0.11297444999217987
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.5493811368942261,
+          "base_impostor_mean": -0.04619375988841057,
+          "supplement_genuine_mean": 0.1603638082742691,
+          "supplement_impostor_mean": 0.11462000757455826
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7141072750091553,
+          "base_impostor_mean": -0.04608393460512161,
+          "supplement_genuine_mean": 0.12613460421562195,
+          "supplement_impostor_mean": 0.11640457063913345
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7162829637527466,
+          "base_impostor_mean": -0.0677509754896164,
+          "supplement_genuine_mean": 0.1316201537847519,
+          "supplement_impostor_mean": 0.09968066215515137
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.4559668302536011,
+          "base_impostor_mean": 0.06004829704761505,
+          "supplement_genuine_mean": 0.14291730523109436,
+          "supplement_impostor_mean": 0.1267031729221344
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.7172277569770813,
+          "base_impostor_mean": -0.17214758694171906,
+          "supplement_genuine_mean": 0.11197119206190109,
+          "supplement_impostor_mean": 0.030856601893901825
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.7627347111701965,
+          "base_impostor_mean": 0.01695079170167446,
+          "supplement_genuine_mean": 0.07556059211492538,
+          "supplement_impostor_mean": 0.08477339148521423
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.5050134658813477,
+          "base_impostor_mean": -0.01985192485153675,
+          "supplement_genuine_mean": 0.16007396578788757,
+          "supplement_impostor_mean": 0.11792978644371033
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.7075133323669434,
+          "base_impostor_mean": -0.0013581671519204974,
+          "supplement_genuine_mean": 0.13412024080753326,
+          "supplement_impostor_mean": 0.07787095010280609
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.5047926902770996,
+          "base_impostor_mean": -0.026909057050943375,
+          "supplement_genuine_mean": 0.12199970334768295,
+          "supplement_impostor_mean": 0.09178300201892853
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.7362771034240723,
+          "base_impostor_mean": 0.042507369071245193,
+          "supplement_genuine_mean": 0.13647229969501495,
+          "supplement_impostor_mean": 0.11288958787918091
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.3505156338214874,
+          "base_impostor_mean": -0.11940871179103851,
+          "supplement_genuine_mean": 0.15036793053150177,
+          "supplement_impostor_mean": 0.1090969517827034
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7387741208076477,
+          "base_impostor_mean": -0.02404172159731388,
+          "supplement_genuine_mean": 0.13158641755580902,
+          "supplement_impostor_mean": 0.11333755403757095
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.6867629885673523,
+          "base_impostor_mean": -0.006382280960679054,
+          "supplement_genuine_mean": 0.1373671293258667,
+          "supplement_impostor_mean": 0.10589220374822617
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.3920254111289978,
+          "base_impostor_mean": 0.05257796123623848,
+          "supplement_genuine_mean": 0.13047708570957184,
+          "supplement_impostor_mean": 0.1235434040427208
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6626889705657959,
+          "base_impostor_mean": -0.23863142728805542,
+          "supplement_genuine_mean": 0.09900414198637009,
+          "supplement_impostor_mean": 0.01825503632426262
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.7108975052833557,
+          "base_impostor_mean": 0.017415333539247513,
+          "supplement_genuine_mean": 0.08627724647521973,
+          "supplement_impostor_mean": 0.08410494029521942
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "arm": "A3",
+      "gamma0_max_absolute_error": 2.9802322387695312e-08,
+      "soft_route_distribution": [
+        0.2536961062761221,
+        0.23897074501840457,
+        0.2945490254770177,
+        0.17753324158096878,
+        0.03525088164748686
+      ],
+      "hard_route_distribution": [
+        0.27250221308646794,
+        0.26542783837716993,
+        0.34446128223979355,
+        0.11056429953937794,
+        0.0070443667571906555
+      ],
+      "route_entropy": 1.1642181076422753,
+      "mean_support": [
+        1.0,
+        0.9996569195817361,
+        1.0,
+        1.0,
+        0.7866462005581809
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6381438970565796,
+          "base_impostor_mean": 0.045718055218458176,
+          "supplement_genuine_mean": 0.16440922021865845,
+          "supplement_impostor_mean": 0.10950253158807755
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6654722094535828,
+          "base_impostor_mean": -0.06857214868068695,
+          "supplement_genuine_mean": 0.17356638610363007,
+          "supplement_impostor_mean": 0.08428873866796494
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.7020421028137207,
+          "base_impostor_mean": 0.028420479968190193,
+          "supplement_genuine_mean": 0.1563519686460495,
+          "supplement_impostor_mean": 0.09188373386859894
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.5794001817703247,
+          "base_impostor_mean": -0.09350553154945374,
+          "supplement_genuine_mean": 0.11103358864784241,
+          "supplement_impostor_mean": 0.07172534614801407
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5411975979804993,
+          "base_impostor_mean": -0.000348403089446947,
+          "supplement_genuine_mean": 0.1540469229221344,
+          "supplement_impostor_mean": 0.10725634545087814
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.7554716467857361,
+          "base_impostor_mean": -0.013147063553333282,
+          "supplement_genuine_mean": 0.09014835953712463,
+          "supplement_impostor_mean": 0.04756183922290802
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7435582280158997,
+          "base_impostor_mean": -0.0819176733493805,
+          "supplement_genuine_mean": 0.13808806240558624,
+          "supplement_impostor_mean": 0.03885562717914581
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.47394299507141113,
+          "base_impostor_mean": 0.04763857275247574,
+          "supplement_genuine_mean": 0.16131681203842163,
+          "supplement_impostor_mean": 0.12748786807060242
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.701099693775177,
+          "base_impostor_mean": -0.12444330751895905,
+          "supplement_genuine_mean": 0.18395298719406128,
+          "supplement_impostor_mean": 0.10076452046632767
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.6121097803115845,
+          "base_impostor_mean": 0.01361666526645422,
+          "supplement_genuine_mean": 0.08219508081674576,
+          "supplement_impostor_mean": 0.06733566522598267
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.541280210018158,
+          "base_impostor_mean": 0.029424291104078293,
+          "supplement_genuine_mean": 0.15801820158958435,
+          "supplement_impostor_mean": 0.09331248700618744
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6273337006568909,
+          "base_impostor_mean": -0.021592408418655396,
+          "supplement_genuine_mean": 0.16143643856048584,
+          "supplement_impostor_mean": 0.07049516588449478
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5316067337989807,
+          "base_impostor_mean": -0.00022319535491988063,
+          "supplement_genuine_mean": 0.15807121992111206,
+          "supplement_impostor_mean": 0.07421130686998367
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.6868934631347656,
+          "base_impostor_mean": -0.040425073355436325,
+          "supplement_genuine_mean": 0.1278214305639267,
+          "supplement_impostor_mean": 0.06913027167320251
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.535580039024353,
+          "base_impostor_mean": -0.045033328235149384,
+          "supplement_genuine_mean": 0.16208335757255554,
+          "supplement_impostor_mean": 0.09055989235639572
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.743408739566803,
+          "base_impostor_mean": -0.04797486588358879,
+          "supplement_genuine_mean": 0.1087900698184967,
+          "supplement_impostor_mean": 0.045566804707050323
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.728563666343689,
+          "base_impostor_mean": -0.0689125657081604,
+          "supplement_genuine_mean": 0.11379218101501465,
+          "supplement_impostor_mean": 0.03571835160255432
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.44489720463752747,
+          "base_impostor_mean": 0.058590490370988846,
+          "supplement_genuine_mean": 0.18118029832839966,
+          "supplement_impostor_mean": 0.10377757996320724
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.675598680973053,
+          "base_impostor_mean": -0.1621558666229248,
+          "supplement_genuine_mean": 0.18864010274410248,
+          "supplement_impostor_mean": 0.07579320669174194
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.7537307143211365,
+          "base_impostor_mean": 0.016750691458582878,
+          "supplement_genuine_mean": 0.05895707383751869,
+          "supplement_impostor_mean": 0.06784743070602417
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.507416307926178,
+          "base_impostor_mean": -0.01994638331234455,
+          "supplement_genuine_mean": 0.14204582571983337,
+          "supplement_impostor_mean": 0.07786305993795395
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.680719256401062,
+          "base_impostor_mean": -0.0013067300897091627,
+          "supplement_genuine_mean": 0.15208806097507477,
+          "supplement_impostor_mean": 0.06442881375551224
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.4866493344306946,
+          "base_impostor_mean": -0.025941886007785797,
+          "supplement_genuine_mean": 0.10631038248538971,
+          "supplement_impostor_mean": 0.06776048988103867
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.7396829724311829,
+          "base_impostor_mean": 0.04270400106906891,
+          "supplement_genuine_mean": 0.10690859705209732,
+          "supplement_impostor_mean": 0.06478434801101685
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.34171032905578613,
+          "base_impostor_mean": -0.11640902608633041,
+          "supplement_genuine_mean": 0.12825390696525574,
+          "supplement_impostor_mean": 0.06541351974010468
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7690877318382263,
+          "base_impostor_mean": -0.02502821572124958,
+          "supplement_genuine_mean": 0.0911339744925499,
+          "supplement_impostor_mean": 0.044224873185157776
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.6985374093055725,
+          "base_impostor_mean": -0.0064917257986962795,
+          "supplement_genuine_mean": 0.12436549365520477,
+          "supplement_impostor_mean": 0.03612909093499184
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.38250812888145447,
+          "base_impostor_mean": 0.05130152776837349,
+          "supplement_genuine_mean": 0.19049493968486786,
+          "supplement_impostor_mean": 0.08039353042840958
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6242254376411438,
+          "base_impostor_mean": -0.22478087246418,
+          "supplement_genuine_mean": 0.18560682237148285,
+          "supplement_impostor_mean": 0.045103516429662704
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.7025055289268494,
+          "base_impostor_mean": 0.017209749668836594,
+          "supplement_genuine_mean": 0.07951312512159348,
+          "supplement_impostor_mean": 0.05760863423347473
+        }
+      ]
+    },
+    {
+      "seed": 43,
+      "arm": "A4",
+      "gamma0_max_absolute_error": 2.9802322387695312e-08,
+      "soft_route_distribution": [
+        0.3689326926547361,
+        0.18600564904321118,
+        0.22967711822543266,
+        0.1655712131443482,
+        0.04981332693227184
+      ],
+      "hard_route_distribution": [
+        0.523428708607781,
+        0.1749838707257423,
+        0.21951567165298805,
+        0.06684271331902954,
+        0.015229035694459032
+      ],
+      "route_entropy": 1.1667899781528042,
+      "mean_support": [
+        1.0,
+        0.9886352146311631,
+        0.9948404318401091,
+        0.999592090619224,
+        0.8834369864155663
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6690750122070312,
+          "base_impostor_mean": 0.04793404042720795,
+          "supplement_genuine_mean": 0.11500959098339081,
+          "supplement_impostor_mean": 0.07220373302698135
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6607636213302612,
+          "base_impostor_mean": -0.06808696687221527,
+          "supplement_genuine_mean": 0.18932229280471802,
+          "supplement_impostor_mean": 0.06209484860301018
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.7295170426368713,
+          "base_impostor_mean": 0.02953273430466652,
+          "supplement_genuine_mean": 0.10384266078472137,
+          "supplement_impostor_mean": 0.07020507007837296
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.5758664011955261,
+          "base_impostor_mean": -0.0929352343082428,
+          "supplement_genuine_mean": 0.12589186429977417,
+          "supplement_impostor_mean": 0.09370312839746475
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5514322519302368,
+          "base_impostor_mean": -0.000354980758856982,
+          "supplement_genuine_mean": 0.11469125002622604,
+          "supplement_impostor_mean": 0.08913981169462204
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.7388985753059387,
+          "base_impostor_mean": -0.012858650647103786,
+          "supplement_genuine_mean": 0.11635550111532211,
+          "supplement_impostor_mean": 0.08244001120328903
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7398659586906433,
+          "base_impostor_mean": -0.08151088654994965,
+          "supplement_genuine_mean": 0.13283829391002655,
+          "supplement_impostor_mean": 0.0625140368938446
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.48534512519836426,
+          "base_impostor_mean": 0.048784658312797546,
+          "supplement_genuine_mean": 0.15970909595489502,
+          "supplement_impostor_mean": 0.09684665501117706
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.718061089515686,
+          "base_impostor_mean": -0.12745389342308044,
+          "supplement_genuine_mean": 0.17039328813552856,
+          "supplement_impostor_mean": -0.012762881815433502
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.5958452224731445,
+          "base_impostor_mean": 0.0132548613473773,
+          "supplement_genuine_mean": 0.09413359314203262,
+          "supplement_impostor_mean": 0.09303083270788193
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5675163269042969,
+          "base_impostor_mean": 0.030850499868392944,
+          "supplement_genuine_mean": 0.11236434429883957,
+          "supplement_impostor_mean": 0.08022980391979218
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6228949427604675,
+          "base_impostor_mean": -0.021439626812934875,
+          "supplement_genuine_mean": 0.19067145884037018,
+          "supplement_impostor_mean": 0.07773908227682114
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5524115562438965,
+          "base_impostor_mean": -0.00023193359083961695,
+          "supplement_genuine_mean": 0.12435194104909897,
+          "supplement_impostor_mean": 0.0781223252415657
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.682703971862793,
+          "base_impostor_mean": -0.04017852246761322,
+          "supplement_genuine_mean": 0.15460312366485596,
+          "supplement_impostor_mean": 0.10339026898145676
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.5457085371017456,
+          "base_impostor_mean": -0.04588494449853897,
+          "supplement_genuine_mean": 0.1376422941684723,
+          "supplement_impostor_mean": 0.09469442814588547
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7271001935005188,
+          "base_impostor_mean": -0.046922408044338226,
+          "supplement_genuine_mean": 0.12798060476779938,
+          "supplement_impostor_mean": 0.09172207862138748
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7249456644058228,
+          "base_impostor_mean": -0.06857036799192429,
+          "supplement_genuine_mean": 0.11491870135068893,
+          "supplement_impostor_mean": 0.07618779689073563
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.45560064911842346,
+          "base_impostor_mean": 0.06000007688999176,
+          "supplement_genuine_mean": 0.1478455811738968,
+          "supplement_impostor_mean": 0.11303722113370895
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.6919431090354919,
+          "base_impostor_mean": -0.1660788208246231,
+          "supplement_genuine_mean": 0.15163841843605042,
+          "supplement_impostor_mean": -0.020580656826496124
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.7337031960487366,
+          "base_impostor_mean": 0.016305608674883842,
+          "supplement_genuine_mean": 0.12901635468006134,
+          "supplement_impostor_mean": 0.10398013889789581
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.5320109724998474,
+          "base_impostor_mean": -0.020913202315568924,
+          "supplement_genuine_mean": 0.11655065417289734,
+          "supplement_impostor_mean": 0.08196434378623962
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.6759026646614075,
+          "base_impostor_mean": -0.0012974877608940005,
+          "supplement_genuine_mean": 0.19521132111549377,
+          "supplement_impostor_mean": 0.09427361935377121
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.5056947469711304,
+          "base_impostor_mean": -0.026957139372825623,
+          "supplement_genuine_mean": 0.12669983506202698,
+          "supplement_impostor_mean": 0.08540422469377518
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.7351714968681335,
+          "base_impostor_mean": 0.04244353994727135,
+          "supplement_genuine_mean": 0.15892848372459412,
+          "supplement_impostor_mean": 0.10404171049594879
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.3481724262237549,
+          "base_impostor_mean": -0.1186104565858841,
+          "supplement_genuine_mean": 0.11345896124839783,
+          "supplement_impostor_mean": 0.0873119980096817
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7522158622741699,
+          "base_impostor_mean": -0.024479156360030174,
+          "supplement_genuine_mean": 0.07649616152048111,
+          "supplement_impostor_mean": 0.09679920971393585
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.6950687766075134,
+          "base_impostor_mean": -0.006459488533437252,
+          "supplement_genuine_mean": 0.12922467291355133,
+          "supplement_impostor_mean": 0.08462144434452057
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.39171063899993896,
+          "base_impostor_mean": 0.05253574624657631,
+          "supplement_genuine_mean": 0.12301851063966751,
+          "supplement_impostor_mean": 0.12453320622444153
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6393269300460815,
+          "base_impostor_mean": -0.23021888732910156,
+          "supplement_genuine_mean": 0.14246748387813568,
+          "supplement_impostor_mean": -0.04028458520770073
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.6838390827178955,
+          "base_impostor_mean": 0.016752466559410095,
+          "supplement_genuine_mean": 0.1445649415254593,
+          "supplement_impostor_mean": 0.1040763109922409
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "arm": "A0",
+      "gamma0_max_absolute_error": 0.0
+    },
+    {
+      "seed": 44,
+      "arm": "A1",
+      "gamma0_max_absolute_error": 2.9802322387695312e-08,
+      "soft_route_distribution": [
+        0.30817187842226124,
+        0.1248402244585306,
+        0.19438812189129845,
+        0.06396021671551186,
+        0.3086395585123979
+      ],
+      "hard_route_distribution": [
+        0.44630076970397153,
+        0.0001500397605365422,
+        0.041485993788353916,
+        0.0008327206709778091,
+        0.5112304760761602
+      ],
+      "route_entropy": 1.4652847189075417,
+      "mean_support": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6593071818351746,
+          "base_impostor_mean": 0.05504584312438965,
+          "supplement_genuine_mean": 0.1334589272737503,
+          "supplement_impostor_mean": 0.03151675686240196
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6650151014328003,
+          "base_impostor_mean": -0.09287215024232864,
+          "supplement_genuine_mean": 0.1782226264476776,
+          "supplement_impostor_mean": 0.03669092804193497
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.6805779337882996,
+          "base_impostor_mean": -0.028758514672517776,
+          "supplement_genuine_mean": 0.19619134068489075,
+          "supplement_impostor_mean": 0.05248034745454788
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.6064854264259338,
+          "base_impostor_mean": -0.08649956434965134,
+          "supplement_genuine_mean": 0.1064165011048317,
+          "supplement_impostor_mean": -0.04799715429544449
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5605407953262329,
+          "base_impostor_mean": 0.01097356341779232,
+          "supplement_genuine_mean": 0.08194226026535034,
+          "supplement_impostor_mean": -0.01629071682691574
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.688441276550293,
+          "base_impostor_mean": -0.00044461849029175937,
+          "supplement_genuine_mean": 0.20548780262470245,
+          "supplement_impostor_mean": 0.05145025998353958
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7438480854034424,
+          "base_impostor_mean": -0.08988379687070847,
+          "supplement_genuine_mean": 0.12740156054496765,
+          "supplement_impostor_mean": -0.01949864625930786
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.4884639084339142,
+          "base_impostor_mean": 0.004992910195142031,
+          "supplement_genuine_mean": 0.20493127405643463,
+          "supplement_impostor_mean": 0.07037290930747986
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.7425687313079834,
+          "base_impostor_mean": -0.08756978064775467,
+          "supplement_genuine_mean": 0.16782471537590027,
+          "supplement_impostor_mean": -0.06358577311038971
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.5248476266860962,
+          "base_impostor_mean": -0.013964051380753517,
+          "supplement_genuine_mean": 0.16842493414878845,
+          "supplement_impostor_mean": 0.0593680739402771
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5843791961669922,
+          "base_impostor_mean": 0.024079415947198868,
+          "supplement_genuine_mean": 0.11401902884244919,
+          "supplement_impostor_mean": 0.028330275788903236
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6405373215675354,
+          "base_impostor_mean": -0.03421153873205185,
+          "supplement_genuine_mean": 0.1691102236509323,
+          "supplement_impostor_mean": 0.038793422281742096
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5151098370552063,
+          "base_impostor_mean": -0.06304382532835007,
+          "supplement_genuine_mean": 0.18630054593086243,
+          "supplement_impostor_mean": 0.0383232906460762
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.7418457269668579,
+          "base_impostor_mean": -0.04241076111793518,
+          "supplement_genuine_mean": 0.18101954460144043,
+          "supplement_impostor_mean": -0.04598163440823555
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.5609615445137024,
+          "base_impostor_mean": -0.023515870794653893,
+          "supplement_genuine_mean": 0.061276037245988846,
+          "supplement_impostor_mean": -0.00939074158668518
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.6917591094970703,
+          "base_impostor_mean": -0.03617674484848976,
+          "supplement_genuine_mean": 0.2070353776216507,
+          "supplement_impostor_mean": 0.04137248918414116
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7543905377388,
+          "base_impostor_mean": -0.08127579838037491,
+          "supplement_genuine_mean": 0.1407916396856308,
+          "supplement_impostor_mean": -0.014476727694272995
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.480960488319397,
+          "base_impostor_mean": 0.028190171346068382,
+          "supplement_genuine_mean": 0.2001023292541504,
+          "supplement_impostor_mean": 0.05473301187157631
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.7300972938537598,
+          "base_impostor_mean": -0.13513627648353577,
+          "supplement_genuine_mean": 0.15311883389949799,
+          "supplement_impostor_mean": -0.055531080812215805
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.6752169132232666,
+          "base_impostor_mean": -0.040690816938877106,
+          "supplement_genuine_mean": 0.21469011902809143,
+          "supplement_impostor_mean": 0.0414966456592083
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.5693251490592957,
+          "base_impostor_mean": 0.011594699695706367,
+          "supplement_genuine_mean": 0.1299637407064438,
+          "supplement_impostor_mean": 0.030906032770872116
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.6705424189567566,
+          "base_impostor_mean": 0.010593784973025322,
+          "supplement_genuine_mean": 0.1760343760251999,
+          "supplement_impostor_mean": 0.050782930105924606
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.4915417432785034,
+          "base_impostor_mean": -0.0800531655550003,
+          "supplement_genuine_mean": 0.19607144594192505,
+          "supplement_impostor_mean": 0.045229196548461914
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.7443019151687622,
+          "base_impostor_mean": 0.0563821904361248,
+          "supplement_genuine_mean": 0.17012429237365723,
+          "supplement_impostor_mean": -0.050087299197912216
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.3590810298919678,
+          "base_impostor_mean": -0.09210480749607086,
+          "supplement_genuine_mean": 0.00601984141394496,
+          "supplement_impostor_mean": -0.006999978795647621
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7042879462242126,
+          "base_impostor_mean": -0.033394381403923035,
+          "supplement_genuine_mean": 0.20582172274589539,
+          "supplement_impostor_mean": 0.04841801896691322
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.7384509444236755,
+          "base_impostor_mean": -0.002774718450382352,
+          "supplement_genuine_mean": 0.13593296706676483,
+          "supplement_impostor_mean": -0.01084014680236578
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.45168644189834595,
+          "base_impostor_mean": 0.036540307104587555,
+          "supplement_genuine_mean": 0.15232007205486298,
+          "supplement_impostor_mean": 0.0685805082321167
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6720316410064697,
+          "base_impostor_mean": -0.23516814410686493,
+          "supplement_genuine_mean": 0.1459735631942749,
+          "supplement_impostor_mean": -0.057047925889492035
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.5916387438774109,
+          "base_impostor_mean": -0.06281004846096039,
+          "supplement_genuine_mean": 0.17794965207576752,
+          "supplement_impostor_mean": 0.05467977747321129
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "arm": "A2",
+      "gamma0_max_absolute_error": 2.9802322387695312e-08,
+      "soft_route_distribution": [
+        0.2883896510777723,
+        0.14136862827268826,
+        0.23664853360199437,
+        0.27698495516584076,
+        0.05660823188170425
+      ],
+      "hard_route_distribution": [
+        0.29415295053189094,
+        0.13373043856622005,
+        0.25064141997629374,
+        0.2784362856156882,
+        0.04303890530990712
+      ],
+      "route_entropy": 1.055000546824596,
+      "mean_support": [
+        1.0,
+        0.9859841337339771,
+        0.9960303290911338,
+        1.0,
+        0.8884878169014838
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6175549626350403,
+          "base_impostor_mean": 0.051559928804636,
+          "supplement_genuine_mean": 0.18413996696472168,
+          "supplement_impostor_mean": 0.1536337435245514
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6635020971298218,
+          "base_impostor_mean": -0.09266084432601929,
+          "supplement_genuine_mean": 0.1794557273387909,
+          "supplement_impostor_mean": 0.11708161979913712
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.7069400548934937,
+          "base_impostor_mean": -0.029872484505176544,
+          "supplement_genuine_mean": 0.15127551555633545,
+          "supplement_impostor_mean": 0.11758273839950562
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.6027511358261108,
+          "base_impostor_mean": -0.08596695959568024,
+          "supplement_genuine_mean": 0.17559711635112762,
+          "supplement_impostor_mean": 0.133733868598938
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5190878510475159,
+          "base_impostor_mean": 0.010162041522562504,
+          "supplement_genuine_mean": 0.19719237089157104,
+          "supplement_impostor_mean": 0.16405238211154938
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.7174748182296753,
+          "base_impostor_mean": -0.00046337704407051206,
+          "supplement_genuine_mean": 0.12398172169923782,
+          "supplement_impostor_mean": 0.10743092745542526
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7306109070777893,
+          "base_impostor_mean": -0.08828426152467728,
+          "supplement_genuine_mean": 0.14054420590400696,
+          "supplement_impostor_mean": 0.09564083814620972
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.49969443678855896,
+          "base_impostor_mean": 0.005107725039124489,
+          "supplement_genuine_mean": 0.18421895802021027,
+          "supplement_impostor_mean": 0.15878739953041077
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.7163839340209961,
+          "base_impostor_mean": -0.08448188006877899,
+          "supplement_genuine_mean": 0.1538768708705902,
+          "supplement_impostor_mean": 0.12558013200759888
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.5505135655403137,
+          "base_impostor_mean": -0.014646913856267929,
+          "supplement_genuine_mean": 0.12100003659725189,
+          "supplement_impostor_mean": 0.11010833084583282
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5473721027374268,
+          "base_impostor_mean": 0.02255452424287796,
+          "supplement_genuine_mean": 0.17267972230911255,
+          "supplement_impostor_mean": 0.15142716467380524
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6390799880027771,
+          "base_impostor_mean": -0.034133702516555786,
+          "supplement_genuine_mean": 0.1901325136423111,
+          "supplement_impostor_mean": 0.11617635935544968
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5350626111030579,
+          "base_impostor_mean": -0.06548583507537842,
+          "supplement_genuine_mean": 0.13891679048538208,
+          "supplement_impostor_mean": 0.11681432276964188
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.7372779846191406,
+          "base_impostor_mean": -0.0421496257185936,
+          "supplement_genuine_mean": 0.13435101509094238,
+          "supplement_impostor_mean": 0.13595174252986908
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.5194774866104126,
+          "base_impostor_mean": -0.02177683264017105,
+          "supplement_genuine_mean": 0.20993132889270782,
+          "supplement_impostor_mean": 0.15670865774154663
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7209326028823853,
+          "base_impostor_mean": -0.03770240396261215,
+          "supplement_genuine_mean": 0.11342068761587143,
+          "supplement_impostor_mean": 0.10965907573699951
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7409657835960388,
+          "base_impostor_mean": -0.07982944697141647,
+          "supplement_genuine_mean": 0.15431436896324158,
+          "supplement_impostor_mean": 0.09334471821784973
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.49201837182044983,
+          "base_impostor_mean": 0.028838293626904488,
+          "supplement_genuine_mean": 0.1941581815481186,
+          "supplement_impostor_mean": 0.15721823275089264
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.7043523192405701,
+          "base_impostor_mean": -0.13037104904651642,
+          "supplement_genuine_mean": 0.17049621045589447,
+          "supplement_impostor_mean": 0.1141054779291153
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.7082360982894897,
+          "base_impostor_mean": -0.04268066585063934,
+          "supplement_genuine_mean": 0.12685367465019226,
+          "supplement_impostor_mean": 0.10944726318120956
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.533271312713623,
+          "base_impostor_mean": 0.010860443115234375,
+          "supplement_genuine_mean": 0.19587603211402893,
+          "supplement_impostor_mean": 0.1475117802619934
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.6690168380737305,
+          "base_impostor_mean": 0.010569676756858826,
+          "supplement_genuine_mean": 0.1674983948469162,
+          "supplement_impostor_mean": 0.11807508766651154
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.5105816721916199,
+          "base_impostor_mean": -0.08315403759479523,
+          "supplement_genuine_mean": 0.15416434407234192,
+          "supplement_impostor_mean": 0.11705309897661209
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.7397191524505615,
+          "base_impostor_mean": 0.056035030633211136,
+          "supplement_genuine_mean": 0.14115118980407715,
+          "supplement_impostor_mean": 0.13433486223220825
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.33252638578414917,
+          "base_impostor_mean": -0.08529350161552429,
+          "supplement_genuine_mean": 0.19936075806617737,
+          "supplement_impostor_mean": 0.15144893527030945
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7339896559715271,
+          "base_impostor_mean": -0.034802716225385666,
+          "supplement_genuine_mean": 0.1091141551733017,
+          "supplement_impostor_mean": 0.11096137017011642
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.7253098487854004,
+          "base_impostor_mean": -0.0027253367006778717,
+          "supplement_genuine_mean": 0.1394786685705185,
+          "supplement_impostor_mean": 0.0929177775979042
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.4620714485645294,
+          "base_impostor_mean": 0.03738042339682579,
+          "supplement_genuine_mean": 0.17836782336235046,
+          "supplement_impostor_mean": 0.15747055411338806
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6483342051506042,
+          "base_impostor_mean": -0.22687558829784393,
+          "supplement_genuine_mean": 0.16429546475410461,
+          "supplement_impostor_mean": 0.10814673453569412
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.620570719242096,
+          "base_impostor_mean": -0.06588156521320343,
+          "supplement_genuine_mean": 0.1356247365474701,
+          "supplement_impostor_mean": 0.10626676678657532
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "arm": "A3",
+      "gamma0_max_absolute_error": 2.9802322387695312e-08,
+      "soft_route_distribution": [
+        0.22993191925488213,
+        0.23284557162244984,
+        0.27157421576449225,
+        0.20415178978517987,
+        0.06149650357299591
+      ],
+      "hard_route_distribution": [
+        0.21490194901648937,
+        0.2678809884619424,
+        0.32429593842368226,
+        0.16919983795705862,
+        0.02372128614082732
+      ],
+      "route_entropy": 1.2070708698742667,
+      "mean_support": [
+        1.0,
+        0.9999337671620431,
+        1.0,
+        1.0,
+        0.9663379665011252
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6074078679084778,
+          "base_impostor_mean": 0.050712745636701584,
+          "supplement_genuine_mean": 0.20855246484279633,
+          "supplement_impostor_mean": 0.17298434674739838
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.660210371017456,
+          "base_impostor_mean": -0.09220116585493088,
+          "supplement_genuine_mean": 0.1885513961315155,
+          "supplement_impostor_mean": 0.12925885617733002
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.6852680444717407,
+          "base_impostor_mean": -0.028956705704331398,
+          "supplement_genuine_mean": 0.1962309628725052,
+          "supplement_impostor_mean": 0.15465982258319855
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.6006436347961426,
+          "base_impostor_mean": -0.08566638082265854,
+          "supplement_genuine_mean": 0.1562412977218628,
+          "supplement_impostor_mean": 0.15316538512706757
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.521589457988739,
+          "base_impostor_mean": 0.010211026296019554,
+          "supplement_genuine_mean": 0.20777280628681183,
+          "supplement_impostor_mean": 0.17228806018829346
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.6972627639770508,
+          "base_impostor_mean": -0.00045031614718027413,
+          "supplement_genuine_mean": 0.17546026408672333,
+          "supplement_impostor_mean": 0.13513393700122833
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7130472660064697,
+          "base_impostor_mean": -0.08616193383932114,
+          "supplement_genuine_mean": 0.19426769018173218,
+          "supplement_impostor_mean": 0.10095089673995972
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.489766925573349,
+          "base_impostor_mean": 0.005006236024200916,
+          "supplement_genuine_mean": 0.21451899409294128,
+          "supplement_impostor_mean": 0.1833116114139557
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.714805543422699,
+          "base_impostor_mean": -0.08429572731256485,
+          "supplement_genuine_mean": 0.19382132589817047,
+          "supplement_impostor_mean": 0.13333898782730103
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.5325804948806763,
+          "base_impostor_mean": -0.014169781468808651,
+          "supplement_genuine_mean": 0.17691689729690552,
+          "supplement_impostor_mean": 0.14483842253684998
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5383781790733337,
+          "base_impostor_mean": 0.022183934226632118,
+          "supplement_genuine_mean": 0.20546990633010864,
+          "supplement_impostor_mean": 0.16848556697368622
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6359094977378845,
+          "base_impostor_mean": -0.033964358270168304,
+          "supplement_genuine_mean": 0.1873127818107605,
+          "supplement_impostor_mean": 0.13291151821613312
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5186597108840942,
+          "base_impostor_mean": -0.06347829848527908,
+          "supplement_genuine_mean": 0.19891221821308136,
+          "supplement_impostor_mean": 0.15451572835445404
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.7347002029418945,
+          "base_impostor_mean": -0.04200226441025734,
+          "supplement_genuine_mean": 0.17556633055210114,
+          "supplement_impostor_mean": 0.15032729506492615
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.5219810605049133,
+          "base_impostor_mean": -0.02188178338110447,
+          "supplement_genuine_mean": 0.2142343670129776,
+          "supplement_impostor_mean": 0.1661291867494583
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7006231546401978,
+          "base_impostor_mean": -0.03664029762148857,
+          "supplement_genuine_mean": 0.1813364028930664,
+          "supplement_impostor_mean": 0.1372271031141281
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7231532335281372,
+          "base_impostor_mean": -0.07791036367416382,
+          "supplement_genuine_mean": 0.184315487742424,
+          "supplement_impostor_mean": 0.1088780090212822
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.4822433888912201,
+          "base_impostor_mean": 0.028265370056033134,
+          "supplement_genuine_mean": 0.21685825288295746,
+          "supplement_impostor_mean": 0.1825563609600067
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.7028003931045532,
+          "base_impostor_mean": -0.1300838142633438,
+          "supplement_genuine_mean": 0.19404374063014984,
+          "supplement_impostor_mean": 0.12442856281995773
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.6851652264595032,
+          "base_impostor_mean": -0.04129032790660858,
+          "supplement_genuine_mean": 0.17459866404533386,
+          "supplement_impostor_mean": 0.14973624050617218
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.5245091319084167,
+          "base_impostor_mean": 0.010681998915970325,
+          "supplement_genuine_mean": 0.2096571922302246,
+          "supplement_impostor_mean": 0.1565624326467514
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.6656977534294128,
+          "base_impostor_mean": 0.010517236776649952,
+          "supplement_genuine_mean": 0.18650341033935547,
+          "supplement_impostor_mean": 0.1349220722913742
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.49492907524108887,
+          "base_impostor_mean": -0.08060485124588013,
+          "supplement_genuine_mean": 0.18798735737800598,
+          "supplement_impostor_mean": 0.15315549075603485
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.7371327877044678,
+          "base_impostor_mean": 0.05583910644054413,
+          "supplement_genuine_mean": 0.18012475967407227,
+          "supplement_impostor_mean": 0.1420147866010666
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.33412888646125793,
+          "base_impostor_mean": -0.08570456504821777,
+          "supplement_genuine_mean": 0.19520701467990875,
+          "supplement_impostor_mean": 0.15483318269252777
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7133126258850098,
+          "base_impostor_mean": -0.03382229059934616,
+          "supplement_genuine_mean": 0.14320991933345795,
+          "supplement_impostor_mean": 0.13370583951473236
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.707873523235321,
+          "base_impostor_mean": -0.0026598223485052586,
+          "supplement_genuine_mean": 0.18167060613632202,
+          "supplement_impostor_mean": 0.11717087775468826
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.45289134979248047,
+          "base_impostor_mean": 0.03663778305053711,
+          "supplement_genuine_mean": 0.21489457786083221,
+          "supplement_impostor_mean": 0.17425496876239777
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6469058394432068,
+          "base_impostor_mean": -0.22637569904327393,
+          "supplement_genuine_mean": 0.19174887239933014,
+          "supplement_impostor_mean": 0.11093946546316147
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.6003555655479431,
+          "base_impostor_mean": -0.0637354627251625,
+          "supplement_genuine_mean": 0.17604747414588928,
+          "supplement_impostor_mean": 0.14864248037338257
+        }
+      ]
+    },
+    {
+      "seed": 44,
+      "arm": "A4",
+      "gamma0_max_absolute_error": 2.9802322387695312e-08,
+      "soft_route_distribution": [
+        0.30156038153524295,
+        0.19530243268430997,
+        0.22799550006817346,
+        0.22357050112418794,
+        0.051571184588085676
+      ],
+      "hard_route_distribution": [
+        0.32428843643565547,
+        0.2016309321970322,
+        0.23749793695329263,
+        0.21229125718315353,
+        0.02429143723086618
+      ],
+      "route_entropy": 1.1584278476374363,
+      "mean_support": [
+        1.0,
+        0.9955621491648412,
+        0.9970196518161603,
+        1.0,
+        0.8745411374613332
+      ],
+      "score_contribution_per_family_user": [
+        {
+          "family": "english_short",
+          "user": 1,
+          "base_genuine_mean": 0.6248937845230103,
+          "base_impostor_mean": 0.05217263847589493,
+          "supplement_genuine_mean": 0.12292777001857758,
+          "supplement_impostor_mean": 0.11680812388658524
+        },
+        {
+          "family": "english_short",
+          "user": 2,
+          "base_genuine_mean": 0.6809684038162231,
+          "base_impostor_mean": -0.09510008245706558,
+          "supplement_genuine_mean": 0.1480952799320221,
+          "supplement_impostor_mean": 0.06413310021162033
+        },
+        {
+          "family": "english_short",
+          "user": 3,
+          "base_genuine_mean": 0.7171481251716614,
+          "base_impostor_mean": -0.03030383586883545,
+          "supplement_genuine_mean": 0.11386959999799728,
+          "supplement_impostor_mean": 0.08523000031709671
+        },
+        {
+          "family": "english_short",
+          "user": 4,
+          "base_genuine_mean": 0.6249055862426758,
+          "base_impostor_mean": -0.08912672847509384,
+          "supplement_genuine_mean": 0.13390374183654785,
+          "supplement_impostor_mean": 0.08838989585638046
+        },
+        {
+          "family": "english_short",
+          "user": 5,
+          "base_genuine_mean": 0.5673211216926575,
+          "base_impostor_mean": 0.011106298305094242,
+          "supplement_genuine_mean": 0.09444991499185562,
+          "supplement_impostor_mean": 0.06546495854854584
+        },
+        {
+          "family": "english_short",
+          "user": 6,
+          "base_genuine_mean": 0.7238820791244507,
+          "base_impostor_mean": -0.0004675155505537987,
+          "supplement_genuine_mean": 0.1123613491654396,
+          "supplement_impostor_mean": 0.07134909182786942
+        },
+        {
+          "family": "english_short",
+          "user": 7,
+          "base_genuine_mean": 0.7506163716316223,
+          "base_impostor_mean": -0.0907016471028328,
+          "supplement_genuine_mean": 0.10436886548995972,
+          "supplement_impostor_mean": 0.07021703571081161
+        },
+        {
+          "family": "english_short",
+          "user": 8,
+          "base_genuine_mean": 0.5061860084533691,
+          "base_impostor_mean": 0.005174082703888416,
+          "supplement_genuine_mean": 0.15775476396083832,
+          "supplement_impostor_mean": 0.11791656911373138
+        },
+        {
+          "family": "english_short",
+          "user": 9,
+          "base_genuine_mean": 0.7353622317314148,
+          "base_impostor_mean": -0.08671993762254715,
+          "supplement_genuine_mean": 0.14196571707725525,
+          "supplement_impostor_mean": 0.032937560230493546
+        },
+        {
+          "family": "english_short",
+          "user": 10,
+          "base_genuine_mean": 0.5620439648628235,
+          "base_impostor_mean": -0.014953690581023693,
+          "supplement_genuine_mean": 0.09269072115421295,
+          "supplement_impostor_mean": 0.0735408291220665
+        },
+        {
+          "family": "english_long",
+          "user": 1,
+          "base_genuine_mean": 0.5538768768310547,
+          "base_impostor_mean": 0.022822558879852295,
+          "supplement_genuine_mean": 0.1543874889612198,
+          "supplement_impostor_mean": 0.11003287881612778
+        },
+        {
+          "family": "english_long",
+          "user": 2,
+          "base_genuine_mean": 0.6559033393859863,
+          "base_impostor_mean": -0.0350322462618351,
+          "supplement_genuine_mean": 0.15516452491283417,
+          "supplement_impostor_mean": 0.06602291017770767
+        },
+        {
+          "family": "english_long",
+          "user": 3,
+          "base_genuine_mean": 0.5427887439727783,
+          "base_impostor_mean": -0.066431425511837,
+          "supplement_genuine_mean": 0.10559730976819992,
+          "supplement_impostor_mean": 0.0837920531630516
+        },
+        {
+          "family": "english_long",
+          "user": 4,
+          "base_genuine_mean": 0.7643771171569824,
+          "base_impostor_mean": -0.043698862195014954,
+          "supplement_genuine_mean": 0.13022354245185852,
+          "supplement_impostor_mean": 0.08688220381736755
+        },
+        {
+          "family": "english_long",
+          "user": 5,
+          "base_genuine_mean": 0.5677469968795776,
+          "base_impostor_mean": -0.023800315335392952,
+          "supplement_genuine_mean": 0.09606222063302994,
+          "supplement_impostor_mean": 0.061376407742500305
+        },
+        {
+          "family": "english_long",
+          "user": 6,
+          "base_genuine_mean": 0.7273706197738647,
+          "base_impostor_mean": -0.03803910315036774,
+          "supplement_genuine_mean": 0.12325641512870789,
+          "supplement_impostor_mean": 0.07091100513935089
+        },
+        {
+          "family": "english_long",
+          "user": 7,
+          "base_genuine_mean": 0.7612547874450684,
+          "base_impostor_mean": -0.08201532810926437,
+          "supplement_genuine_mean": 0.09296508133411407,
+          "supplement_impostor_mean": 0.07146342843770981
+        },
+        {
+          "family": "english_long",
+          "user": 8,
+          "base_genuine_mean": 0.4984104037284851,
+          "base_impostor_mean": 0.029212946072220802,
+          "supplement_genuine_mean": 0.14575637876987457,
+          "supplement_impostor_mean": 0.11785084009170532
+        },
+        {
+          "family": "english_long",
+          "user": 9,
+          "base_genuine_mean": 0.7230116724967957,
+          "base_impostor_mean": -0.13382479548454285,
+          "supplement_genuine_mean": 0.13851770758628845,
+          "supplement_impostor_mean": 0.026466751471161842
+        },
+        {
+          "family": "english_long",
+          "user": 10,
+          "base_genuine_mean": 0.723069965839386,
+          "base_impostor_mean": -0.043574605137109756,
+          "supplement_genuine_mean": 0.08977963775396347,
+          "supplement_impostor_mean": 0.07788585126399994
+        },
+        {
+          "family": "chinese",
+          "user": 1,
+          "base_genuine_mean": 0.5396085977554321,
+          "base_impostor_mean": 0.010989503003656864,
+          "supplement_genuine_mean": 0.1516457200050354,
+          "supplement_impostor_mean": 0.12652751803398132
+        },
+        {
+          "family": "chinese",
+          "user": 2,
+          "base_genuine_mean": 0.6866282820701599,
+          "base_impostor_mean": 0.01084791962057352,
+          "supplement_genuine_mean": 0.15364742279052734,
+          "supplement_impostor_mean": 0.08512985706329346
+        },
+        {
+          "family": "chinese",
+          "user": 3,
+          "base_genuine_mean": 0.5179542303085327,
+          "base_impostor_mean": -0.08435475081205368,
+          "supplement_genuine_mean": 0.1188625767827034,
+          "supplement_impostor_mean": 0.09831154346466064
+        },
+        {
+          "family": "chinese",
+          "user": 4,
+          "base_genuine_mean": 0.7669078707695007,
+          "base_impostor_mean": 0.058094631880521774,
+          "supplement_genuine_mean": 0.13926970958709717,
+          "supplement_impostor_mean": 0.0955629050731659
+        },
+        {
+          "family": "chinese",
+          "user": 5,
+          "base_genuine_mean": 0.36342447996139526,
+          "base_impostor_mean": -0.09321892261505127,
+          "supplement_genuine_mean": 0.08378013968467712,
+          "supplement_impostor_mean": 0.05510041117668152
+        },
+        {
+          "family": "chinese",
+          "user": 6,
+          "base_genuine_mean": 0.7405446767807007,
+          "base_impostor_mean": -0.03511352092027664,
+          "supplement_genuine_mean": 0.07930552214384079,
+          "supplement_impostor_mean": 0.07860295474529266
+        },
+        {
+          "family": "chinese",
+          "user": 7,
+          "base_genuine_mean": 0.7451701164245605,
+          "base_impostor_mean": -0.0027999693993479013,
+          "supplement_genuine_mean": 0.12821438908576965,
+          "supplement_impostor_mean": 0.08316595107316971
+        },
+        {
+          "family": "chinese",
+          "user": 8,
+          "base_genuine_mean": 0.4680742919445038,
+          "base_impostor_mean": 0.03786604478955269,
+          "supplement_genuine_mean": 0.14710812270641327,
+          "supplement_impostor_mean": 0.13394442200660706
+        },
+        {
+          "family": "chinese",
+          "user": 9,
+          "base_genuine_mean": 0.6655096411705017,
+          "base_impostor_mean": -0.23288585245609283,
+          "supplement_genuine_mean": 0.12856560945510864,
+          "supplement_impostor_mean": 0.016406390815973282
+        },
+        {
+          "family": "chinese",
+          "user": 10,
+          "base_genuine_mean": 0.633568525314331,
+          "base_impostor_mean": -0.06726144254207611,
+          "supplement_genuine_mean": 0.09243863821029663,
+          "supplement_impostor_mean": 0.0827343687415123
+        }
+      ]
+    }
+  ],
+  "query_Audio_reads": 0
+}

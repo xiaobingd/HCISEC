@@ -1,0 +1,148 @@
+{
+  "status": "PASS",
+  "models": 15,
+  "metric_fields_checked": 17100,
+  "independent_metric_max_absolute_error": 1.1102230246251565e-16,
+  "original_A0_metric_max_absolute_error": 0.0,
+  "all_base_checkpoints_unchanged": true,
+  "identical_initializations_and_batches_per_seed": true,
+  "registration_K": 12,
+  "query_windows": 913,
+  "thresholds_locked_before_queries": 150,
+  "all_scores_and_thresholds_replayed": true,
+  "replay": [
+    {
+      "seed": 42,
+      "arm": "A0",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 42,
+      "arm": "A1",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 42,
+      "arm": "A2",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 42,
+      "arm": "A3",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 42,
+      "arm": "A4",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 43,
+      "arm": "A0",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 43,
+      "arm": "A1",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 43,
+      "arm": "A2",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 43,
+      "arm": "A3",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 43,
+      "arm": "A4",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 44,
+      "arm": "A0",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 44,
+      "arm": "A1",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 44,
+      "arm": "A2",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 44,
+      "arm": "A3",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    },
+    {
+      "seed": 44,
+      "arm": "A4",
+      "score_max_absolute_error": 0.0,
+      "threshold_max_absolute_error": 0.0,
+      "query_windows": 913,
+      "registration_windows": 120
+    }
+  ],
+  "source_nonoverlap_audit_reused": true,
+  "source_data_sha256": "f47ef556aa86240948e9f76c59c8f2d1cb8053c6ce323c9cffdb3ec0d1eaad3f",
+  "source_verification_sha256": "605beb3c7dc881e9049f7bd1ec227ae241701aa9dfdb19137c5d426581160c1a",
+  "protocol_sha256": "4716f18babb6b861e517b20d4e8085309d3a15aae1fd2fe976f38a5af66e6f73",
+  "no_query_Audio_reads": true,
+  "runtime": {
+    "python": "3.10.3",
+    "torch": "2.5.0+cpu",
+    "numpy": "1.23.4",
+    "logical_processors": 8,
+    "torch_threads": 4,
+    "device": "cpu"
+  }
+}

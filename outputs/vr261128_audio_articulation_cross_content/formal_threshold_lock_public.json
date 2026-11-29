@@ -1,0 +1,89 @@
+{
+  "status": "LOCKED",
+  "count": 150,
+  "models": [
+    {
+      "seed": 42,
+      "arm": "A0"
+    },
+    {
+      "seed": 42,
+      "arm": "A1"
+    },
+    {
+      "seed": 42,
+      "arm": "A2"
+    },
+    {
+      "seed": 42,
+      "arm": "A3"
+    },
+    {
+      "seed": 42,
+      "arm": "A4"
+    },
+    {
+      "seed": 43,
+      "arm": "A0"
+    },
+    {
+      "seed": 43,
+      "arm": "A1"
+    },
+    {
+      "seed": 43,
+      "arm": "A2"
+    },
+    {
+      "seed": 43,
+      "arm": "A3"
+    },
+    {
+      "seed": 43,
+      "arm": "A4"
+    },
+    {
+      "seed": 44,
+      "arm": "A0"
+    },
+    {
+      "seed": 44,
+      "arm": "A1"
+    },
+    {
+      "seed": 44,
+      "arm": "A2"
+    },
+    {
+      "seed": 44,
+      "arm": "A3"
+    },
+    {
+      "seed": 44,
+      "arm": "A4"
+    }
+  ],
+  "checkpoint_sha256": [
+    "4bd29e4687f361a70c0ac70551aed762a98059223eed328a22584ad481f33fce",
+    "53cef90173174367a7b7b4181b09d4f3c26b40c8dd409a7cdd14b55f0e6c993d",
+    "9ead0a8cae435d0cb193368db4a4ab48976c79061d0d5df469f4f48e2579cf0e",
+    "df4295de5e35f73fae435461232f52eb31c2f77b83c0b991ab61c2d3cd3b83a7",
+    "0cf9d90961cc0fce980407ad0be6b669d4b3221fbd1def4af45fabd73d32c6f2",
+    "ac0f35f281e6999f784ac301016762fd53f01ddc8513f4a61c539a30eb27e860",
+    "88bfa62379282a173ef100cfb6f2d01b42f088f77e250bba8775e616a5e31022",
+    "5ef86f238c9b69b16ef25f4a94e017f3e4186ad1b8aabe519016455ad9585d9c",
+    "ece967f495fb240b292b89465287add16edff3b95b174c7edb3603f0335521c5",
+    "10747e3e27bff9b52d523370c2de390e1c7943a682ef3172cd9000028fe0caa0",
+    "9cdce9b88eedbefbed3c688584e2f4d3b47575cfae458e799ac77c80ed7f8956",
+    "6937650b2dece265556abd1c1cffae5a18a0482d9927dc6c3986661056e53ba9",
+    "2124e4a1887ec372770c971a5b7ff0fc6107f0b49beff71f85253281122789b4",
+    "8b5919e60e159e17d5cb5eb117547ff5650df7b4a8df2eb5ac7cd74771f84323",
+    "f358be96dbbaffb6304f1df9b9edc9fe7793db4380c509563b2f4811ff4fe9f2"
+  ],
+  "lock_sha256": "0cb0c46dd24a42164da380f17c8a8de00b446611b4a6dba15a3ee01a806fb3d4",
+  "protocol_sha256": "4716f18babb6b861e517b20d4e8085309d3a15aae1fd2fe976f38a5af66e6f73",
+  "formula": "(genuineCalQ10+all9ImpostorCalQ95)/2;linearQuantiles",
+  "locked_unix": 1795969677.9791145,
+  "query_scores_computed_before_lock": 0,
+  "query_Audio_reads": 0
+}

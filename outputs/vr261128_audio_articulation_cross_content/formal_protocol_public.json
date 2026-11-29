@@ -1,0 +1,125 @@
+{
+  "status": "LOCKED_BEFORE_FORMAL_TRAINING_AND_QUERY_SCORING",
+  "study": "articulation_complement_formal",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "arms": {
+    "A0": "frozen pureACC192",
+    "A1": "same256 complement,noAudio",
+    "A2": "dictionary fixed-time manner",
+    "A3": "correctAudio manner",
+    "A4": "joint time-permuted Audio manner and weights"
+  },
+  "fit_words": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    33,
+    34
+  ],
+  "registration_words": [
+    20,
+    21,
+    22,
+    23
+  ],
+  "calibration_words": [
+    8,
+    18,
+    24,
+    30,
+    31
+  ],
+  "query_words": {
+    "english_short": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "english_long": [
+      3,
+      9,
+      12,
+      19,
+      32
+    ],
+    "chinese": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "users": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "K": 12,
+  "query_windows": 913,
+  "query_families": {
+    "english_short": 241,
+    "english_long": 333,
+    "chinese": 339
+  },
+  "frontend": "immutable rawhardwareACC147x146 logpower10..490Hz;3second nonoverlap IMU-origin windows;training-only channel normalization",
+  "model": "frozen192base + self-routed five-manner residual64;concat thenL2",
+  "gamma": 0.5,
+  "stage1": {
+    "steps": 500,
+    "identity": "CEscale16+.1crosswordSupCon",
+    "auxiliary_weight": 1.0
+  },
+  "stage2": {
+    "steps": 1000,
+    "identity": "hardestImpostorHingeMargin.2+.1crosswordSupCon",
+    "auxiliary_weight": 0.1,
+    "support": "2words x2windows",
+    "query": "different2words x2windows;all9identities negatives"
+  },
+  "batch": "80=10users x4commonwords x2distinctwindows;identical per seed across arms",
+  "optimizer": "AdamW lr.0003 wd.01 clip1 float32 CPU;no augmentation",
+  "centers": "EMA.95 detached,equal-user;final reestimate fit only",
+  "teacher": "frozen allowed16word cache;nonblank conditional whole-token5manner;exclude mixedIPA el;confidence=mass*maxConditional*mappedMass*valid*(mass>=.001)",
+  "balancing": "trainingonly frequency floor.01 inverse sqrt,maxratio5,mean1",
+  "thresholds": "all150 locked before any formal query; (genuineCalQ10+all9ImpostorCalQ95)/2;linear quantiles",
+  "primary": "English short/long equal-family,then equal-user,then seed mean",
+  "statistics": "A3-A0/A1/A2/A4;10user clusters;10000bootstrap;1024exactsignflips;Holm4;other metrics descriptive",
+  "scope": "closedset10knownidentities;historical query pool exploratory,not new blind test",
+  "query_Audio_reads": 0,
+  "Audio_registration_reads": 0,
+  "all_users_and_queries_retained": true,
+  "data_sha256": "f47ef556aa86240948e9f76c59c8f2d1cb8053c6ce323c9cffdb3ec0d1eaad3f",
+  "teacher_sha256": "b67c300e343a69f7cf8fa9306a88d1762dc54310f58f15b972bb42fc6e64a85e",
+  "mapping_sha256": "86713c12e163ecfc027f8dd1d8f63b0698f873ddf13a7dee05d6941d436bd2b4",
+  "development_sha256": "778623fb4d848659401e290f27ced4a7dda9e48582ce4bbb68dfe1ca956c0c59",
+  "baseline_checkpoints": {
+    "42": "4bd29e4687f361a70c0ac70551aed762a98059223eed328a22584ad481f33fce",
+    "43": "ac0f35f281e6999f784ac301016762fd53f01ddc8513f4a61c539a30eb27e860",
+    "44": "9cdce9b88eedbefbed3c688584e2f4d3b47575cfae458e799ac77c80ed7f8956"
+  }
+}
