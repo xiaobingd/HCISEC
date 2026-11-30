@@ -1,0 +1,22 @@
+# 补充分支独立身份监督优化
+
+目标：检验冻结主干是否掩盖了Audio补充分支自身的身份学习不足。新目录执行，不更改既有正式结果和创新点一。
+
+先用已有正式模型的训练词做梯度/间隔审计，再在12训练词上从头训练1000步纯ACC主干；比较融合身份监督F与分支独立身份监督S，各含无Audio、正确Audio、错时Audio三组。推理架构与gamma0.5不变，各候选1500步。只用4留出开发词（K4）评估；不读取或重评原913查询分数。
+
+在仓库根目录执行：
+
+```powershell
+python experiments/audio_articulation_branch_identity_20261130/audit_gradient.py
+python experiments/audio_articulation_branch_identity_20261130/test_objective.py
+python experiments/audio_articulation_branch_identity_20261130/train_candidate.py
+python experiments/audio_articulation_branch_identity_20261130/evaluate_development.py
+python experiments/audio_articulation_branch_identity_20261130/verify_development.py
+python experiments/audio_articulation_branch_identity_20261130/report.py
+```
+
+依赖：numpy、torch、scipy、scikit-learn、threadpoolctl、pandas（旧独立验证模块）；源缓存与旧正式检查点均为私有，不上传。依赖的公共工具保留在audio_articulation_cross_content_20261128与audio_phonetic_cross_content_20261127中。
+
+新私有输出：outputs/vr261119_10x40_raw_acc/articulation_branch_identity_20261130/；公开输出：outputs/vr261130_audio_articulation_branch_identity/。
+
+protocol_public.json在结果产生前锁定。只有S1的EER和HTER同时至少改善0.1个百分点并超过BASE、F1、S0、S2，才继续43/44确认；未通过则停止此候选，不到913窗口筛选。历史开发词已被使用，本研究属于有界探索，不是新增盲测。

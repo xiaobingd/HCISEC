@@ -1,0 +1,18 @@
+{
+  "locked_unix": 1796014220.674426,
+  "threshold_count": 280,
+  "models": 7,
+  "checkpoint_sha256": {
+    "BASE": "fae63725f19d5f53763f6b49803bb40093fcb24e79078f60e43e1bbb4b0b6917",
+    "F0": "5cecbc2ece67d249774f528a9b10efe6b831264d5e15a13a6bcd4347cc774158",
+    "F1": "683111f4d5023859dadf197ebf92c37a8d9fc6be2274251933729b824284b314",
+    "F2": "2974512d3bd639eb0ebfdbfecedd7044713e2682b3d5162235fb7c9f40a578bb",
+    "S0": "7d55e1f23a81156d25ed92fa145c18283d2f4844d7304c5b1985e9cb264a94ff",
+    "S1": "9bd51f7e4a9be1adaa59807ea9d9321166ad3e17b8bc6aa36cbed9cb5366c7aa",
+    "S2": "d1097dd3e5ab6cba8f0cfe4f3c4525efcc25d4116a9fb5c08c4d8357746870f6"
+  },
+  "lock_sha256": "ac10d1767436e29c0861ab2135ea3f2c2a4819e9d2c4534db79f9c66d1b7fd2e",
+  "protocol_sha256": "7c399267e4e9385cd99cdc1812dbbfd5b8265f906ce662dc8fa8b959e1c277fc",
+  "transformed_query_scores_computed_before_lock": 0,
+  "formal913query_scores_read": 0
+}

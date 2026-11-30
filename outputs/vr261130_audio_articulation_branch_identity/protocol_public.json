@@ -1,0 +1,59 @@
+{
+  "status": "LOCKED_BEFORE_NEW_DEVELOPMENT_RESULTS",
+  "study": "standalone_branch_identity",
+  "rationale": "fit-only audit found fused hinge satisfied while supplement alone violated;test shortcut removal",
+  "fit_words": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13,
+    14,
+    15
+  ],
+  "development_words": [
+    16,
+    17,
+    33,
+    34
+  ],
+  "source_data_sha256": "f47ef556aa86240948e9f76c59c8f2d1cb8053c6ce323c9cffdb3ec0d1eaad3f",
+  "source_teacher_sha256": "b67c300e343a69f7cf8fa9306a88d1762dc54310f58f15b972bb42fc6e64a85e",
+  "audit_sha256": "3c5bece8b75ca1e790023a04bea91d5092df0929a3805eb713bc3d78b84b2cd5",
+  "baseline": "new pureACC12word1000steps per seed;no DEV training;same frontend and optimizer as previous baseline",
+  "candidate_steps": 1500,
+  "stage1_steps": 500,
+  "stage2_steps": 1000,
+  "arms": {
+    "F0": "identity loss on fused256,noAudio",
+    "F1": "identity on fused256,correctAudio",
+    "F2": "identity on fused256,time-shuffledAudio",
+    "S0": "identity loss on standalone64,noAudio",
+    "S1": "identity on standalone64,correctAudio",
+    "S2": "identity on standalone64,time-shuffledAudio"
+  },
+  "model": "same Complement inference architecture;both temporary256and64 identity heads instantiated identically for all arms",
+  "identity": "stage1 normalized CEscale16+.1crosswordSupCon;stage2 hingeMargin.2+.1crosswordSupCon",
+  "teacher": "same5way confidence weighted manner CE;weights1 then.1;same mapping;no lambda scan",
+  "optimizer": "AdamWlr.0003wd.01clip1;CPU4threads;batch80=10usersx4wordsx2windows;matchedinitandbatchesperseed",
+  "centers": "EMA.95,final equal-user reestimate fit only",
+  "fusion_gamma": 0.5,
+  "evaluation": "4development word folds;1queryword,1calword,2registrationwords x2windows/person;K4;closedset10identities",
+  "thresholds": "(genuineCalQ10+all9impostorCalQ95)/2;all folds/models locked before development query scoring",
+  "primary": "user-macro development crossword EER and HTER",
+  "round1_seed": 42,
+  "confirmation_seeds": [
+    43,
+    44
+  ],
+  "continuation_gate": "S1 EER and HTER each at least.001 lower than BASE,S0,S2,F1 on seed42;only then run independent seeds43/44;no913-query rescore this study",
+  "historical_development_reused": true,
+  "formal_query_scores_read": 0,
+  "register_cal_query_Audio_reads": 0,
+  "scope": "bounded exploratory development,not blind or unseen-user validation"
+}

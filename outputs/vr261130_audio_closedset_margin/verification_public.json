@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "models": 15,
+  "metric_fields_checked": 17100,
+  "independent_metric_max_absolute_error": 1.1102230246251565e-16,
+  "raw_cosine_reextraction_max_absolute_error": 0.0,
+  "source_weights_templates_and_windows_unchanged": true,
+  "independent_direct_loop_transform": true,
+  "all150thresholds_locked_before_scoring": true,
+  "query_Audio_reads": 0,
+  "all15models_scores_and_thresholds_independently_replayed": true,
+  "replay_score_max_absolute_error": 0.0,
+  "replay_threshold_max_absolute_error": 0.0,
+  "source_registration_templates_exactly_unchanged": true
+}

@@ -1,0 +1,160 @@
+{
+  "status": "COMPLETE",
+  "scope": "fit818 windows only;no registration/calibration/query scores or Audio read",
+  "rows": [
+    {
+      "seed": 42,
+      "arm": "A1",
+      "training_batches": 8,
+      "mean": {
+        "fused_identity_loss": 0.18034744635224342,
+        "standalone_identity_loss": 0.3067692667245865,
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.6281249970197678,
+        "fused_identity_gradient": 0.048417329555377364,
+        "standalone_identity_gradient": 5.280167728662491,
+        "weighted_Audio_gradient": 0.7147541120648384,
+        "weighted_Audio_to_fused_identity_gradient_ratio": 17.249238193035126,
+        "fused_Audio_gradient_cosine": 0.02816000918392092,
+        "standalone_Audio_gradient_cosine": 0.03560244513209909
+      }
+    },
+    {
+      "seed": 42,
+      "arm": "A3",
+      "training_batches": 8,
+      "mean": {
+        "fused_identity_loss": 0.18121389485895634,
+        "standalone_identity_loss": 0.5611593574285507,
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 1.0,
+        "fused_identity_gradient": 0.010468217427842319,
+        "standalone_identity_gradient": 1.412652999162674,
+        "weighted_Audio_gradient": 0.22742351703345776,
+        "weighted_Audio_to_fused_identity_gradient_ratio": 22.884821891784668,
+        "fused_Audio_gradient_cosine": 0.05931546201463789,
+        "standalone_Audio_gradient_cosine": 0.049415937159210443
+      }
+    },
+    {
+      "seed": 42,
+      "arm": "A4",
+      "training_batches": 8,
+      "mean": {
+        "fused_identity_loss": 0.2014693319797516,
+        "standalone_identity_loss": 0.9637041911482811,
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.9437500014901161,
+        "fused_identity_gradient": 1.3174539059400558,
+        "standalone_identity_gradient": 25.30554699897766,
+        "weighted_Audio_gradient": 0.8468742221593857,
+        "weighted_Audio_to_fused_identity_gradient_ratio": 0.6557965353131294,
+        "fused_Audio_gradient_cosine": -0.05084128212183714,
+        "standalone_Audio_gradient_cosine": -0.01816285401582718
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "A1",
+      "training_batches": 8,
+      "mean": {
+        "fused_identity_loss": 0.18033334240317345,
+        "standalone_identity_loss": 0.34115951880812645,
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.7374999970197678,
+        "fused_identity_gradient": 0.07193526905030012,
+        "standalone_identity_gradient": 5.138324201107025,
+        "weighted_Audio_gradient": 1.8742046058177948,
+        "weighted_Audio_to_fused_identity_gradient_ratio": 29.741853833198547,
+        "fused_Audio_gradient_cosine": 0.3308268338441849,
+        "standalone_Audio_gradient_cosine": 0.472445260733366
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "A3",
+      "training_batches": 8,
+      "mean": {
+        "fused_identity_loss": 0.18969761580228806,
+        "standalone_identity_loss": 0.6848767176270485,
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.8875000029802322,
+        "fused_identity_gradient": 0.6362114436924458,
+        "standalone_identity_gradient": 12.931864857673645,
+        "weighted_Audio_gradient": 0.5929471794515848,
+        "weighted_Audio_to_fused_identity_gradient_ratio": 0.9089713841676712,
+        "fused_Audio_gradient_cosine": 0.011610715184360743,
+        "standalone_Audio_gradient_cosine": 0.06891751103103161
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "A4",
+      "training_batches": 8,
+      "mean": {
+        "fused_identity_loss": 0.1940950993448496,
+        "standalone_identity_loss": 0.8109303787350655,
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.9406250193715096,
+        "fused_identity_gradient": 1.2065029218792915,
+        "standalone_identity_gradient": 21.85566473007202,
+        "weighted_Audio_gradient": 0.979143388569355,
+        "weighted_Audio_to_fused_identity_gradient_ratio": 0.7991693429648876,
+        "fused_Audio_gradient_cosine": 0.1823561042547226,
+        "standalone_Audio_gradient_cosine": 0.12518642283976078
+      }
+    },
+    {
+      "seed": 44,
+      "arm": "A1",
+      "training_batches": 8,
+      "mean": {
+        "fused_identity_loss": 0.1800958849489689,
+        "standalone_identity_loss": 0.368619155138731,
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.671875,
+        "fused_identity_gradient": 0.024430323275737464,
+        "standalone_identity_gradient": 1.6298024356365204,
+        "weighted_Audio_gradient": 1.2266454547643661,
+        "weighted_Audio_to_fused_identity_gradient_ratio": 60.54546356201172,
+        "fused_Audio_gradient_cosine": 0.26828016713261604,
+        "standalone_Audio_gradient_cosine": 0.29281710740178823
+      }
+    },
+    {
+      "seed": 44,
+      "arm": "A3",
+      "training_batches": 8,
+      "mean": {
+        "fused_identity_loss": 0.18160406313836575,
+        "standalone_identity_loss": 0.511097140610218,
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.9562500044703484,
+        "fused_identity_gradient": 0.08511457918211818,
+        "standalone_identity_gradient": 2.4043721705675125,
+        "weighted_Audio_gradient": 0.30954471975564957,
+        "weighted_Audio_to_fused_identity_gradient_ratio": 4.241733089089394,
+        "fused_Audio_gradient_cosine": -0.05321293429005891,
+        "standalone_Audio_gradient_cosine": -0.041790482588112354
+      }
+    },
+    {
+      "seed": 44,
+      "arm": "A4",
+      "training_batches": 8,
+      "mean": {
+        "fused_identity_loss": 0.20099789090454578,
+        "standalone_identity_loss": 0.9370358660817146,
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.9031250104308128,
+        "fused_identity_gradient": 1.4873605221509933,
+        "standalone_identity_gradient": 29.660838842391968,
+        "weighted_Audio_gradient": 0.6870089396834373,
+        "weighted_Audio_to_fused_identity_gradient_ratio": 0.4833841808140278,
+        "fused_Audio_gradient_cosine": 0.022856987547129393,
+        "standalone_Audio_gradient_cosine": 0.012126160319894552
+      }
+    }
+  ],
+  "warning": "post-training diagnostic,not a causal proof;Audio gradient forA4 also evaluated against correct targets for comparability"
+}

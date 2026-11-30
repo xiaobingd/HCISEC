@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "seed": 42,
+  "models": 7,
+  "developer_words": [
+    16,
+    17,
+    33,
+    34
+  ],
+  "registration_K": 4,
+  "developer_windows": 197,
+  "identical_initialization_and_batches": true,
+  "all_bases_frozen": true,
+  "initial_fingerprint_format": "concatenated model and temporary-art-head SHA256 pair",
+  "score_max_absolute_error": 0.0,
+  "threshold_max_absolute_error": 0.0,
+  "independent_metric_fields_checked": 3120,
+  "independent_metric_max_absolute_error": 1.1102230246251565e-16,
+  "formal913_query_scores_read": 0,
+  "training_only_identity_diagnostic": [
+    {
+      "arm": "F0",
+      "fit_only_batches": 8,
+      "mean": {
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.5187499932944775,
+        "fused_identity_loss": 0.17989914305508137,
+        "standalone_identity_loss": 0.27105892822146416
+      }
+    },
+    {
+      "arm": "F1",
+      "fit_only_batches": 8,
+      "mean": {
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.9031250029802322,
+        "fused_identity_loss": 0.1834375225007534,
+        "standalone_identity_loss": 0.5618231669068336
+      }
+    },
+    {
+      "arm": "F2",
+      "fit_only_batches": 8,
+      "mean": {
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.9187500029802322,
+        "fused_identity_loss": 0.19680064544081688,
+        "standalone_identity_loss": 0.8462264090776443
+      }
+    },
+    {
+      "arm": "S0",
+      "fit_only_batches": 8,
+      "mean": {
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.0031250000465661287,
+        "fused_identity_loss": 0.18009333685040474,
+        "standalone_identity_loss": 0.18940050154924393
+      }
+    },
+    {
+      "arm": "S1",
+      "fit_only_batches": 8,
+      "mean": {
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.04687500116415322,
+        "fused_identity_loss": 0.18005000986158848,
+        "standalone_identity_loss": 0.19304038397967815
+      }
+    },
+    {
+      "arm": "S2",
+      "fit_only_batches": 8,
+      "mean": {
+        "fused_hinge_violation_fraction": 0.0,
+        "standalone_hinge_violation_fraction": 0.0,
+        "fused_identity_loss": 0.17987061850726604,
+        "standalone_identity_loss": 0.18511267006397247
+      }
+    }
+  ]
+}

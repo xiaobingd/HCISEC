@@ -1,0 +1,33 @@
+{
+  "method": "s_target-max(s_other9registered)",
+  "coefficient": 1.0,
+  "models": 15,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "arms": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "K": 12,
+  "query_windows": 913,
+  "scope": "closedset all10registered identities;requires other9templates at inference;not open-set evidence",
+  "unchanged": "all model weights,ACC-only enrollment/query features,registered samples,querywindows,calibrationwords,threshold formula",
+  "no_query_Audio": true,
+  "no_hyperparameter_scan": true,
+  "thresholds": "all150 locked before any transformed formalquery score",
+  "source_protocol_sha256": "10a62fabf0c90f3c4e8d99f4edfadab6faa81bc6782acf1262cfc6071465c5c1",
+  "source_results_sha256": "51cf03f3a5f328e7d7f1750a9d9d86a539cbbe2380f50b7101f7011669c016fb",
+  "source_threshold_lock_sha256": "e6c4423954949078dc6d6e7a3e429aee9223f6d5052739963ee13c58bc96f5ef",
+  "development_gate_sha256": "a3fce5530b0e23f0ff3084d4b12220b0cf0778f52d5cc742958ac0224aa95611",
+  "development_results_sha256": "fe144cb27da165e19253bdb9c341ef81caaa18eb308331a1eea2b42e73c453a6",
+  "primary": "English equal-short/long family,user macro,then3seedmean",
+  "backend_statistics": "margin-rawcosine perarm;10userclusters,10000bootstrap,1024signflips,Holm5 withinmetric;EERprimary,otherssecondary",
+  "Audio_statistics": "A3-A0/A1/A2/A4 onmargin;Holm4;do not attribute shared backend gain to Audio",
+  "interpretation": "fixed rule developed on4historicaldeveloperwords;913querypool historically evaluated;exploratory3seed validation,not newblindtest"
+}

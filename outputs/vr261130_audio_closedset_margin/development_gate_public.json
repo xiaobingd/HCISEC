@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "arm": "BASE",
+      "metric": "EER",
+      "improvement": 0.02748743861127402,
+      "passed": true
+    },
+    {
+      "arm": "BASE",
+      "metric": "HTER",
+      "improvement": 0.02651342069289242,
+      "passed": true
+    },
+    {
+      "arm": "F1",
+      "metric": "EER",
+      "improvement": 0.027825602196332025,
+      "passed": true
+    },
+    {
+      "arm": "F1",
+      "metric": "HTER",
+      "improvement": 0.023151491838529326,
+      "passed": true
+    }
+  ],
+  "coefficient_selected_on_queries": false
+}

@@ -1,0 +1,11 @@
+{
+  "status": "LOCKED_BEFORE_READING_COHORT_DEVELOPMENT_RESULTS",
+  "candidate": "target cosine minus maximum other registered-template cosine; coefficient fixed1",
+  "no_hyperparameter_scan": true,
+  "gate": "Both BASE and F1 must lower both developer EER and HTER by at least0.001 versus their own raw cosine;otherwise stop",
+  "if_passed": "Start a separate frozen-model formal-backend study on all15 existing16word42/43/44 models,K12,all913queries;lock all150margin thresholds before marginquery scores;no model or identity selection",
+  "original_study_no_formal_rescore_unchanged": true,
+  "standalone_identity_training_gate_unchanged": "failed;do not train43/44standalone variants",
+  "formal_backend_scope": "closedset all10registered identities;no open-set claims;existing historical query pool is exploratory",
+  "prohibited": "No user exclusions,no test-selected coefficients,no queryAudio,no private signals/embeddings/scores uploaded"
+}

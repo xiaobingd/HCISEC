@@ -1,0 +1,27 @@
+{
+  "status": "LOCKED_BEFORE_TRANSFORMED_DEVELOPMENT_SCORES",
+  "method": "targetCosine-maxCosineOfOther9RegisteredTemplates",
+  "coefficient": 1.0,
+  "models": [
+    "BASE",
+    "F0",
+    "F1",
+    "F2",
+    "S0",
+    "S1",
+    "S2"
+  ],
+  "seed": 42,
+  "development_words": [
+    16,
+    17,
+    33,
+    34
+  ],
+  "registration_K": 4,
+  "thresholds": "same(genuineCalQ10+all9ImpostorCalQ95)/2,computed on margin scores",
+  "rationale": "closedset competition may reduce absolute cosine shift;not an Audio-specific gain assumption",
+  "constraints": "no tuning,no user filtering,no913query rescore,no queryAudio,no queryidentity labels in scoring",
+  "scope": "closedset known10registered users;cannot claim open-set/unseen-attacker performance",
+  "current_candidate_gate": "originalS1rawcosine gate unchanged and failed;this is a separate bounded score comparison,not a replacement gate"
+}
