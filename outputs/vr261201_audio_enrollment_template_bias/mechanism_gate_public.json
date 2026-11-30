@@ -1,0 +1,32 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "control": "R0",
+      "relative_error_reduction": -0.049879740589990895,
+      "passed": false
+    },
+    {
+      "control": "R1",
+      "relative_error_reduction": -0.008018021069363668,
+      "passed": false
+    },
+    {
+      "control": "R3",
+      "relative_error_reduction": -0.011868393504555597,
+      "passed": false
+    },
+    {
+      "control": "R5",
+      "relative_error_reduction": -0.0032169928551248894,
+      "passed": false
+    },
+    {
+      "metric": "users_improved_over_R1",
+      "value": 1,
+      "passed": false
+    }
+  ],
+  "development_allowed": false,
+  "formal_allowed": false
+}

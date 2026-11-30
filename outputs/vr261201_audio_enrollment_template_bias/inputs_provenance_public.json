@@ -1,0 +1,22 @@
+{
+  "reference_embeddings_sha256": "bd7d66e5af2b2cf7751b1a0e72d20b6b9721d223059030cb87e0aa1d3b74322a",
+  "reference_model_sha256": [
+    "0413141dc537b69680f17ff40aaa74bd0a8b0a8427797ee62ee43c72a9888fda",
+    "0f41c71197e475545a34d8a2375883521dbb3f23c36340187b49d56a3de06049",
+    "d28ab1771ca93cfdf3439d55d87f4ae8a6d4d57f624dd533a72be2a7cf27151d"
+  ],
+  "reference_normalization_sha256": [
+    "9c3427ef7c084f46da5ac470a5d19ca771f72c9a9ed9739cebb349fbcb188905",
+    "b6f7388a4646e5d8d159d29676e725cadb322073df4a15f68f0b9ef02a70688a",
+    "5d182b37c7877f48796bd773ed546882e151c41ac5aa641377c3c777704807ae"
+  ],
+  "source_ACC_sha256": "f47ef556aa86240948e9f76c59c8f2d1cb8053c6ce323c9cffdb3ec0d1eaad3f",
+  "Audio_cache_sha256": "44be4f11343d54eeac183ccf68ac70f08428c48d465d780672d9cdcca55319e6",
+  "extra_ACC_cache_sha256": "214fcdcffe8cfcd092a60be1848e9344d03f39c62e81c8f12e527817d5c6ff7d",
+  "R5_negative_peak_boundary_fix": true,
+  "NPZ_arrays_cached_once": true,
+  "reference_replay_CPU_threads": 4,
+  "corrector_CPU_threads_per_fold": 2,
+  "folds_parallel": 3,
+  "raw_Audio_files_opened": 0
+}

@@ -1,0 +1,230 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_enrollment_template_bias_20261201/correction.py",
+      "bytes": 689,
+      "sha256": "6bb8bd21c13b04e2be5bb1d69f47a150b16255a179a9b2aa816adce8eb00712f"
+    },
+    {
+      "path": "experiments/audio_enrollment_template_bias_20261201/evaluate_mechanism.py",
+      "bytes": 7032,
+      "sha256": "3c953409da06ae1493f2fc519a5f4661af67baad4466d668f6885415d7cd0c8a"
+    },
+    {
+      "path": "experiments/audio_enrollment_template_bias_20261201/prepare.py",
+      "bytes": 4718,
+      "sha256": "10d1234a1740f35d503589174dad142476410c334791cf8c116b7b931e9d8a43"
+    },
+    {
+      "path": "experiments/audio_enrollment_template_bias_20261201/README.md",
+      "bytes": 417,
+      "sha256": "c006d581dd4d77514f2f4630a5533ab671872f52e0756ececfc8c0d48f08cda0"
+    },
+    {
+      "path": "experiments/audio_enrollment_template_bias_20261201/report.py",
+      "bytes": 9234,
+      "sha256": "a662759d2b7db3187a07b602345b6a43a75f66263b1b2e05e3c06a2747a0f45f"
+    },
+    {
+      "path": "experiments/audio_enrollment_template_bias_20261201/test_objective.py",
+      "bytes": 1639,
+      "sha256": "ac56f4dbf601208144544ce6302c6cb721f27a88d5729aa20e6a3fb97a83df32"
+    },
+    {
+      "path": "experiments/audio_enrollment_template_bias_20261201/train_correction.py",
+      "bytes": 5789,
+      "sha256": "c2a98cac0ae9c36a4c0edb6177dfdd6d3e551c230b17df82b6f47bdf87e034c2"
+    },
+    {
+      "path": "experiments/audio_enrollment_template_bias_20261201/verify_replay.py",
+      "bytes": 7159,
+      "sha256": "cfab08f013b05d154092b6d9af104ab10ff21bf00233e4d8e39d6749491f87bf"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u01_training_public.json",
+      "bytes": 5870,
+      "sha256": "98890c16d000f4bd52c25f99a22a14e881f0e1b4717fb0fa13c866e4743b31e6"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u02_training_public.json",
+      "bytes": 5872,
+      "sha256": "07de58208db7f8c3faebbe826a22d6967eb943eb3c217249c25562135dc9d7c2"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u03_training_public.json",
+      "bytes": 5873,
+      "sha256": "51d4234a2e5b1b8695c5e659997a1cd211210c37b8065cf4a4b92c8a3a4af3cd"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u04_training_public.json",
+      "bytes": 5875,
+      "sha256": "d7d0090937b905643c1ec70517db4d21e5099d1f28c78f9be109fc2238afdef0"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u05_training_public.json",
+      "bytes": 5866,
+      "sha256": "f284a61cbdf1cdf133987cc6ceb8b9d05db90ec9784032e08a08b3b8033e3295"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u06_training_public.json",
+      "bytes": 5863,
+      "sha256": "88fd3c781b29fce47bdeec69793026d43664c7c7628ca6f78037247b0a088dac"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u07_training_public.json",
+      "bytes": 5871,
+      "sha256": "1eaae9ba016463712413637bc30ca6c6d02e30aaf905b556bc5bea6617fc4c6d"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u08_training_public.json",
+      "bytes": 5875,
+      "sha256": "aaf1a28e5eab4a5c1abd978bde75d9621eab513ab911c50fa8123cbd544df395"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u09_training_public.json",
+      "bytes": 5868,
+      "sha256": "da3bacb0e1254a94310feab60982252ddec17e1691970c51ffb97eab8f9e81fd"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f0_u10_training_public.json",
+      "bytes": 5867,
+      "sha256": "70314d702cc561db54d412c3c7295d2ccac924a657422e56ec41a46c3c980825"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u01_training_public.json",
+      "bytes": 5864,
+      "sha256": "1f1f5aeadf21cd58e760864ef94a2fe17f9c56a7e08030c0c3fcf55f225c9c1c"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u02_training_public.json",
+      "bytes": 5873,
+      "sha256": "9f6a4747ab96ddca71a1a39a54705bf9687b6f7461010d8f46a6ad602e656555"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u03_training_public.json",
+      "bytes": 5870,
+      "sha256": "0d29ed0aa9837300090da892690b14d9d29be12136309af0b8b69f4c415e9f94"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u04_training_public.json",
+      "bytes": 5861,
+      "sha256": "b02a770624c9f7713847a4e21eb0e448ddcd28c73949c4018a4497a1ae37a29f"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u05_training_public.json",
+      "bytes": 5868,
+      "sha256": "87189acde4734eb1448b45f81781efb27e8efe08b96ccbe0a2be41726ab6ec18"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u06_training_public.json",
+      "bytes": 5866,
+      "sha256": "101b6c2995f8f8c735e290404c810ce007dc3d658a27a11b6b37462ff4965886"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u07_training_public.json",
+      "bytes": 5873,
+      "sha256": "95a04394d22d148eebf5bed5f0d360f942a56ddd6036e6d6a313a142880905f8"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u08_training_public.json",
+      "bytes": 5876,
+      "sha256": "0bd3a9ca44b44945cbe1fe0b36f782c7df4b1e844c3f2dc3cf711f5d7c5057ce"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u09_training_public.json",
+      "bytes": 5872,
+      "sha256": "9a63b857351d62aa1aa31030c8285a3e47734c577f6313a73ec172855095cac2"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f1_u10_training_public.json",
+      "bytes": 5872,
+      "sha256": "3327d11e9b8e47c28056d592d7c4e363a15c464a8b91fc3911aa4237d2801128"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u01_training_public.json",
+      "bytes": 5876,
+      "sha256": "e340f7bd7006a85565508c1644a09e554f443f21fb6992dfe7526e51f8380093"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u02_training_public.json",
+      "bytes": 5867,
+      "sha256": "1635db811088ba0ec4053fd45def9ecaf47edfdd9bf996f6f13d260e45d07e40"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u03_training_public.json",
+      "bytes": 5868,
+      "sha256": "24e52583500541364f8cbe984424fb0f9d44602f3ebb214b710c0a25317411b0"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u04_training_public.json",
+      "bytes": 5866,
+      "sha256": "620ac674fc396ec1249689acd59ac533a2a32b544aee298e03ad392414733953"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u05_training_public.json",
+      "bytes": 5876,
+      "sha256": "effe0fdaf4b30f471654dec083757cb42b95d7da23a1ef5e7bd57379b4c26cf0"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u06_training_public.json",
+      "bytes": 5871,
+      "sha256": "723277505dddfcf40eca5c4a6adb2d2210982eed42857d2cd680245f243bd589"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u07_training_public.json",
+      "bytes": 5868,
+      "sha256": "92e03c7de764f8eafd411f3e31fcefd8b48f2d0db820a5a162e20d929e66e817"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u08_training_public.json",
+      "bytes": 5871,
+      "sha256": "273379bf6d81ac5e5864f808d267893c3d2ca2efc84f51917d1e5423bc484bfb"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u09_training_public.json",
+      "bytes": 5874,
+      "sha256": "e605496f7bad8f43b0f2887065526876a94f6f9a724dfe464d33e50a1ae2fa4e"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/f2_u10_training_public.json",
+      "bytes": 5873,
+      "sha256": "f53acbae1f6f6a59ff0ddcf7d715312183dc164195f7ee719c186ed1c029bfdd"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/input_audit_public.json",
+      "bytes": 9079,
+      "sha256": "c4939536f0805f02a6ab65b2b68b5d7e7daa02cb42a072361b881cf8bf594e71"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/inputs_provenance_public.json",
+      "bytes": 1116,
+      "sha256": "92cd4a08a3c07a364b3f1e5cece9f2ff11439f53eba5813beb5dd48dd219fdf9"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/mechanism_gate_public.json",
+      "bytes": 685,
+      "sha256": "28ecb240ae98070ad550f77fc000ff0a3f72a4e60255bff640fcfab2ea857e1f"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/mechanism_results_public.json",
+      "bytes": 691320,
+      "sha256": "7b9e68745be1c27be865c2893478b987111233033b4cc1b1e30677248c4ca651"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/protocol_public.json",
+      "bytes": 1289,
+      "sha256": "3990cc1fc3ebb987c950c4bcf9e845ad295291091407c6fcdab9d480b2f75ab8"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/report.md",
+      "bytes": 7501,
+      "sha256": "03a9abc687b43e0db10ff19a52a1ec5855ec9521ce17cc88f6b8cf12b7446af5"
+    },
+    {
+      "path": "outputs/vr261201_audio_enrollment_template_bias/verification_public.json",
+      "bytes": 9133,
+      "sha256": "25ff683960d5afb583909b92fbb442d4c1edd07fc1471091911c6e2cd0715964"
+    }
+  ],
+  "privacy": "anonymous aggregate metrics, code, protocol and hashes; no private data, mappings, vectors, models, per-sample scores or thresholds"
+}
