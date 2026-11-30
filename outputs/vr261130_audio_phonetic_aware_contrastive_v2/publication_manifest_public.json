@@ -1,0 +1,145 @@
+{
+  "status": "COMPLETE_V2_AT_PREDECLARED_CANDIDATE_STOP",
+  "source_plan_commit": "fc61adc63064773fb008c10a92ee90cd501bb4c3",
+  "trained_models": 1,
+  "auxiliary_models_trained": 0,
+  "formal_queries_scored": 0,
+  "private_data_uploaded": false,
+  "files": [
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_20261130/README.md",
+      "bytes": 505,
+      "sha256": "e0b2366d0c39740c72a162d437cf5b52e75f72bebcb39d6ee9a65715037ee91f"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/audit_candidates.py",
+      "bytes": 10043,
+      "sha256": "90034c420a7ac8b22b59f17cd6c8645b99cbba7d99d1262ffe2ccef59f6dc052"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/audit_teacher.py",
+      "bytes": 4619,
+      "sha256": "6aed7138941977336ef8ae9be4e8db9a714e583c7b28f3e4f3dd8e8a2dfe1910"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/context.py",
+      "bytes": 7326,
+      "sha256": "bbbe884d98cb494bdc11df1344a66f406a00b25e8590a56fffff907bf22131a4"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/evaluate_development.py",
+      "bytes": 7354,
+      "sha256": "26351f95486bb05a6b8a4b051f5efffa7c438135d17d2e177b6d385242a834f2"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/objective.py",
+      "bytes": 1692,
+      "sha256": "fdb64bfac6276152c5bcc81a8c116c887b4e128a8e30fcb0e36b2b916be974d1"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/PLAN_SOURCE.md",
+      "bytes": 16447,
+      "sha256": "87f82c2731813d6c6aeec9e0fc90797780e7e1742f46efa049a1f8fcb762c1b1"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/README.md",
+      "bytes": 2091,
+      "sha256": "9499a92ca121b06fe1f302a9a0029c0a3c6bc66035dcedebf86efbcc1fe39c11"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/report.py",
+      "bytes": 10039,
+      "sha256": "090db3058c7ae1512293c7eab85420bab3cf47be4f08e76f44a1999f81ca598b"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/test_objective.py",
+      "bytes": 2120,
+      "sha256": "a45e847c002d001ce04d9c6e43e2aa6a8b1996fbe546656f5fecf6fe70cf7327"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/train_development.py",
+      "bytes": 5986,
+      "sha256": "2cb4d4b2ec68741133b42cad650570e7260d99e3c74effffb55eb78cd476704f"
+    },
+    {
+      "path": "experiments/audio_phonetic_aware_contrastive_v2_20261130/verify_replay.py",
+      "bytes": 6474,
+      "sha256": "9c23527838f810348d5d3d81d4b7c3fb8a061395e6031ef8a041b57c6c043a4b"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive/README.md",
+      "bytes": 246,
+      "sha256": "4de2438bad6b976605fbb4acec4c6542a3599a13233aa409555116cb3b8701db"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/candidate_audit_public.json",
+      "bytes": 10545,
+      "sha256": "2d861c7457068cfdbf464fcb982f24ec3a1a957de08084ba2c4878c97551cb1b"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/candidate_audit_seed42_public.json",
+      "bytes": 10545,
+      "sha256": "2d861c7457068cfdbf464fcb982f24ec3a1a957de08084ba2c4878c97551cb1b"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/candidate_gate_public.json",
+      "bytes": 541,
+      "sha256": "039db02fa3dc93edca28d0e0f8b0a16094611f2ac966ad1c2def5985b490c430"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/candidate_gate_seed42_public.json",
+      "bytes": 541,
+      "sha256": "039db02fa3dc93edca28d0e0f8b0a16094611f2ac966ad1c2def5985b490c430"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/development_42_B0_training_public.json",
+      "bytes": 4954,
+      "sha256": "6168cea1a4925b2290e46c40b07dbbbcb91d916d1e7993551083ec28e9112b68"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/development_42_results_public.json",
+      "bytes": 29157,
+      "sha256": "54177f532f6b8471e7cb0a25ede131817721e2a5578367d2f7032b5539f15a81"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/development_42_threshold_lock_public.json",
+      "bytes": 402,
+      "sha256": "782ed60facb39c0747d8a7182191890439720eec72e4c7b0884b32e6a0fe4a63"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/development_gate_public.json",
+      "bytes": 267,
+      "sha256": "ed2a5b1efbb790b54550c1e0a51e64a808b14e9f2fd39f26efa0750a1f497532"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/development_results_public.json",
+      "bytes": 29157,
+      "sha256": "54177f532f6b8471e7cb0a25ede131817721e2a5578367d2f7032b5539f15a81"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/protocol_public.json",
+      "bytes": 3873,
+      "sha256": "0abef8a968a13e147fb322275e215c152c8e62f204c2c90c887f7dc84da77008"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/report.md",
+      "bytes": 7243,
+      "sha256": "70d58644f306559d6a82141c86723f4b4a76cf3cb9c743eedd6447443c1d266b"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/teacher_audit_public.json",
+      "bytes": 23962,
+      "sha256": "a5ce02d020ba0ec9e2a87df147bde72436e6bb247f020c05da5e9d67d2742a82"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/training_audit_public.json",
+      "bytes": 833,
+      "sha256": "973455520ce611de3fd85146af88ba73d1138c55224bcd9ec29a3affcc65ae6a"
+    },
+    {
+      "path": "outputs/vr261130_audio_phonetic_aware_contrastive_v2/verification_public.json",
+      "bytes": 879,
+      "sha256": "e02e0592797a2457bc8e6ada1c1ecf160f7512b2659584a7b080fe7622ca8d77"
+    }
+  ]
+}

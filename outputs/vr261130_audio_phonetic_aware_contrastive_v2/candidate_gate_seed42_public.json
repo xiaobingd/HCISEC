@@ -1,0 +1,12 @@
+{
+  "passed": false,
+  "seed": 42,
+  "stop_reasons": [
+    "B3_no_active_hinge_on_frozen_B0"
+  ],
+  "reference_checkpoint_sha256": "f9ac2e83b1583e12d7f3b62408f7628b9367a82d7c6ad6e58b48972113fcd78c",
+  "shared_hard16_sha256": "cc0ee07617b8ca0c8182b99e56c2d15e6350fb9b19bd27e4137f4524639a02d2",
+  "private_selection_cache_sha256": "2666e75b74fa01e82797f13340b8308f187210c0c40121bd3af5daf6bbb35b8f",
+  "protocol_sha256": "66afd09e1771e6ed32621cf71f95f563371bc2d3f433cdb3dd5a205a468fd9ee",
+  "audited_all1000_training_batches": true
+}

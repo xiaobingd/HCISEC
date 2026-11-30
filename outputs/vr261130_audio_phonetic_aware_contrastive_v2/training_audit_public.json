@@ -1,0 +1,25 @@
+{
+  "status": "STOPPED_AT_CANDIDATE_GATE",
+  "source_plan_commit": "fc61adc63064773fb008c10a92ee90cd501bb4c3",
+  "trained_arms": [
+    "B0"
+  ],
+  "not_trained": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+  ],
+  "B0_reference_training_steps": 1000,
+  "B0_reference_training_elapsed_s": 71.80526450002799,
+  "B0_reference_parameters": 98689,
+  "B0_initial_sha256": "c5649038e920c8129144709f1e677053d046f90d66298a3257bfcdc6f89817af",
+  "B0_batch_sha256": "ce6d94c3cc701f0660319535e953e12ecc29ddb250ab373467cb4c96588f2dd0",
+  "B0_checkpoint_sha256": "f9ac2e83b1583e12d7f3b62408f7628b9367a82d7c6ad6e58b48972113fcd78c",
+  "B0_reference_cost_separate": true,
+  "auxiliary_training_steps": 0,
+  "seeds43_44_run": false,
+  "formal16word_models_run": false,
+  "formal913queries_scored": false,
+  "query_Audio_reads": 0
+}

@@ -1,0 +1,14 @@
+{
+  "locked_unix": 1796019424.5599377,
+  "threshold_count": 80,
+  "backends": [
+    "cosine",
+    "margin"
+  ],
+  "checkpoint_sha256": {
+    "B0": "f9ac2e83b1583e12d7f3b62408f7628b9367a82d7c6ad6e58b48972113fcd78c"
+  },
+  "lock_sha256": "5cf03887ae8e8f5ce3945ded22869af69f64a1312f46a3b84fb2c8722a45d172",
+  "developer_query_scores_computed_before_lock": 0,
+  "formal_query_scores_read": 0
+}

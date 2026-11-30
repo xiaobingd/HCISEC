@@ -1,0 +1,370 @@
+{
+  "status": "STOP",
+  "seed": 42,
+  "training_windows": 621,
+  "batches_audited": 1000,
+  "summary": [
+    {
+      "arm": "hard16",
+      "count": 1280000,
+      "sameword_fraction": 0.252365625,
+      "crossword_fraction": 0.747634375,
+      "mean_reference_ACC_cosine": 0.18826896331310272,
+      "mean_ranking_cosine": 0.18826896331310272,
+      "reference_hinge_active_fraction": 0.0,
+      "reference_hinge_mean": 0.0,
+      "sameword_mean_reference_ACC_cosine": 0.18923196873259268,
+      "crossword_mean_reference_ACC_cosine": 0.18794389905394734,
+      "sameword_hinge_fraction": 0.0,
+      "crossword_hinge_fraction": 0.0,
+      "negative_user_counts": [
+        134908,
+        89762,
+        148567,
+        92538,
+        143753,
+        126635,
+        175094,
+        150394,
+        154041,
+        64308
+      ],
+      "negative_word_counts": {
+        "0": 103447,
+        "1": 103019,
+        "2": 102797,
+        "4": 106829,
+        "5": 109230,
+        "6": 113287,
+        "7": 106873,
+        "10": 106542,
+        "11": 105909,
+        "13": 98690,
+        "14": 114311,
+        "15": 109066
+      }
+    },
+    {
+      "arm": "B1",
+      "count": 640000,
+      "sameword_fraction": 0.258840625,
+      "crossword_fraction": 0.741159375,
+      "mean_reference_ACC_cosine": 0.2211522652387619,
+      "mean_ranking_cosine": 0.2211522652387619,
+      "reference_hinge_active_fraction": 0.0,
+      "reference_hinge_mean": 0.0,
+      "sameword_mean_reference_ACC_cosine": 0.22060134382102506,
+      "crossword_mean_reference_ACC_cosine": 0.2213446684209492,
+      "sameword_hinge_fraction": 0.0,
+      "crossword_hinge_fraction": 0.0,
+      "negative_user_counts": [
+        60179,
+        32638,
+        77649,
+        38592,
+        74489,
+        66092,
+        100406,
+        73624,
+        91391,
+        24940
+      ],
+      "negative_word_counts": {
+        "0": 52307,
+        "1": 50167,
+        "2": 54394,
+        "4": 54251,
+        "5": 55463,
+        "6": 58278,
+        "7": 49600,
+        "10": 52353,
+        "11": 52817,
+        "13": 48873,
+        "14": 57976,
+        "15": 53521
+      }
+    },
+    {
+      "arm": "B2",
+      "count": 640000,
+      "sameword_fraction": 0.504728125,
+      "crossword_fraction": 0.495271875,
+      "mean_reference_ACC_cosine": 0.18870819568634034,
+      "mean_ranking_cosine": 0.6413117946624756,
+      "reference_hinge_active_fraction": 0.0,
+      "reference_hinge_mean": 0.0,
+      "sameword_mean_reference_ACC_cosine": 0.1892322464751191,
+      "crossword_mean_reference_ACC_cosine": 0.1881741388574579,
+      "sameword_hinge_fraction": 0.0,
+      "crossword_hinge_fraction": 0.0,
+      "negative_user_counts": [
+        66778,
+        45315,
+        74864,
+        46034,
+        71550,
+        64329,
+        86472,
+        75036,
+        76860,
+        32762
+      ],
+      "negative_word_counts": {
+        "0": 47390,
+        "1": 62902,
+        "2": 53703,
+        "4": 48957,
+        "5": 41773,
+        "6": 57272,
+        "7": 37223,
+        "10": 44753,
+        "11": 40601,
+        "13": 56738,
+        "14": 82128,
+        "15": 66560
+      }
+    },
+    {
+      "arm": "B3",
+      "count": 640000,
+      "sameword_fraction": 0.5047109375,
+      "crossword_fraction": 0.4952890625,
+      "mean_reference_ACC_cosine": 0.1888052850484848,
+      "mean_ranking_cosine": 0.6300394959449768,
+      "reference_hinge_active_fraction": 0.0,
+      "reference_hinge_mean": 0.0,
+      "sameword_mean_reference_ACC_cosine": 0.18923486532715547,
+      "crossword_mean_reference_ACC_cosine": 0.18836753245063567,
+      "sameword_hinge_fraction": 0.0,
+      "crossword_hinge_fraction": 0.0,
+      "negative_user_counts": [
+        65386,
+        45467,
+        74868,
+        46577,
+        71866,
+        64873,
+        86023,
+        74926,
+        77239,
+        32775
+      ],
+      "negative_word_counts": {
+        "0": 49077,
+        "1": 61154,
+        "2": 55455,
+        "4": 51185,
+        "5": 43598,
+        "6": 59752,
+        "7": 37259,
+        "10": 43355,
+        "11": 39434,
+        "13": 57100,
+        "14": 78386,
+        "15": 64245
+      }
+    },
+    {
+      "arm": "B4",
+      "count": 640000,
+      "sameword_fraction": 0.256440625,
+      "crossword_fraction": 0.743559375,
+      "mean_reference_ACC_cosine": 0.18794588894844055,
+      "mean_ranking_cosine": 0.3914927211284637,
+      "reference_hinge_active_fraction": 0.0,
+      "reference_hinge_mean": 0.0,
+      "sameword_mean_reference_ACC_cosine": 0.18875067662960898,
+      "crossword_mean_reference_ACC_cosine": 0.1876683322644415,
+      "sameword_hinge_fraction": 0.0,
+      "crossword_hinge_fraction": 0.0,
+      "negative_user_counts": [
+        65859,
+        44583,
+        75092,
+        46640,
+        72555,
+        62479,
+        87779,
+        75435,
+        77903,
+        31675
+      ],
+      "negative_word_counts": {
+        "0": 50813,
+        "1": 48751,
+        "2": 47771,
+        "4": 50638,
+        "5": 61582,
+        "6": 60686,
+        "7": 52815,
+        "10": 53732,
+        "11": 57320,
+        "13": 48683,
+        "14": 52764,
+        "15": 54445
+      }
+    }
+  ],
+  "top8_overlap": {
+    "B1-B2": 0.504109375,
+    "B1-B3": 0.505184375,
+    "B1-B4": 0.497353125,
+    "B2-B3": 0.9170671875,
+    "B2-B4": 0.524846875,
+    "B3-B4": 0.515196875
+  },
+  "intra_sameuser_sameword_permutation_Top8_overlap": 0.9234515625,
+  "within_fixed_identity_word_repeatability": [
+    {
+      "user": 1,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.015621304812898248,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    },
+    {
+      "user": 2,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.016598192517595173,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    },
+    {
+      "user": 3,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.015737524468505276,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    },
+    {
+      "user": 4,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.016804940016948388,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    },
+    {
+      "user": 5,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.015985408633769335,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    },
+    {
+      "user": 6,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.016301921524930627,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    },
+    {
+      "user": 7,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.016022363818469054,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    },
+    {
+      "user": 8,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.01629063701794722,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    },
+    {
+      "user": 9,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.015416409042689023,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    },
+    {
+      "user": 10,
+      "compared_fixed_identity_word_groups": 1296,
+      "rank_comparable_groups": 648,
+      "mean_within_group_cosine_std": 0.016511516887161924,
+      "median_two_anchor_repeat_rank_correlation": 0.9999999999999999
+    }
+  ],
+  "per_user_anchors": [
+    {
+      "user": 1,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    },
+    {
+      "user": 2,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    },
+    {
+      "user": 3,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    },
+    {
+      "user": 4,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    },
+    {
+      "user": 5,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    },
+    {
+      "user": 6,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    },
+    {
+      "user": 7,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    },
+    {
+      "user": 8,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    },
+    {
+      "user": 9,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    },
+    {
+      "user": 10,
+      "valid_anchors": 8000,
+      "B3_selected": 64000,
+      "B3_active_hinge": 0
+    }
+  ],
+  "usable_anchors": 80000,
+  "near_tied_fraction": 8.75e-05,
+  "incomplete_Top16_fraction": 0.0,
+  "incomplete_Top8_fraction": 0.0,
+  "shared_hard16_sha256": "cc0ee07617b8ca0c8182b99e56c2d15e6350fb9b19bd27e4137f4524639a02d2",
+  "reference_checkpoint_sha256": "f9ac2e83b1583e12d7f3b62408f7628b9367a82d7c6ad6e58b48972113fcd78c",
+  "reference_model_state_sha256": "e1c86087dde1326a7d5f7d12e51c6b1325fec48b3faf6c6e961a1c84a06cab2e",
+  "selected_index_sha256": {
+    "B1": "1164061107ebae3e473304f5d9f31bd04c8d56ebfe4f0e16ba4f505d83472c95",
+    "B2": "cdff38c8bff39e414200996424a36d3245ad2d38a5c323f7a394b9c03fe808a1",
+    "B3": "7d969a5d149ffff195544ab36eee2c23981dfbc98033d0e8df5686520e5fbdde",
+    "B4": "e68f10e03b59f44ce31f8d18b1b1dc4c2369be7a59d596f3712288edaaa74dcc"
+  },
+  "stop_reasons": [
+    "B3_no_active_hinge_on_frozen_B0"
+  ],
+  "query_Audio_reads": 0,
+  "developer_ACC_scores_used_for_gate": 0,
+  "interpretation": "selection variation/repeatability is not identity benefit;cannot separate pronunciation detail from recording noise without independent recordings"
+}

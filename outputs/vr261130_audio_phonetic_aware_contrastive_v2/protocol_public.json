@@ -1,0 +1,108 @@
+{
+  "source_plan_commit": "fc61adc63064773fb008c10a92ee90cd501bb4c3",
+  "source_plan_path": "docs/experiments/2026-11-30-audio-phonetic-aware-contrastive-identity-plan.md",
+  "data_sha256": "f47ef556aa86240948e9f76c59c8f2d1cb8053c6ce323c9cffdb3ec0d1eaad3f",
+  "teacher_cache_sha256": "b67c300e343a69f7cf8fa9306a88d1762dc54310f58f15b972bb42fc6e64a85e",
+  "vocab_sha256": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0",
+  "lexicon_sha256": "b5c2a7dcf4bc1859aad851ea7c03ccb401d383775d46e81c184ed2ad71902901",
+  "encoder": "single trainable147->64conv5GN8GELU->64conv3d2GELU->64conv3d3GELU;attention mean/std128->192L2;identity10scale16;no phoneme/GRL/supplement heads",
+  "development": {
+    "fit_words": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      15
+    ],
+    "dev_words": [
+      16,
+      17,
+      33,
+      34
+    ],
+    "seed": 42,
+    "K": 4,
+    "folds": 4,
+    "steps": 1000
+  },
+  "formal": {
+    "fit_words": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      33,
+      34
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "K": 12,
+    "query_windows": 913,
+    "steps": 1000
+  },
+  "arms": {
+    "B0": "CE+.1crosswordSupCon",
+    "B1": "sharedfrozenB0Top16->ACCtop8",
+    "B2": "sharedfrozenB0Top16->dictionaryTop8",
+    "B3": "sharedfrozenB0Top16->AudioTop8",
+    "B4": "sharedfrozenB0Top16->crossword-permutedAudioTop8"
+  },
+  "triplet": {
+    "initial_topk": 16,
+    "topk": 8,
+    "margin": 0.2,
+    "weight": 0.1,
+    "equal_selected_weights": true,
+    "negative": "different user AND commoneligibility;retain both sameword and crossword",
+    "positive": "same user different word,one shared pregenerated positive peranchor",
+    "ties": "shared pregenerated random candidate order,stable descending sort",
+    "invalid": "same eligibility for all4auxiliary groups;retain all ACC inCE/SupCon/registration/query",
+    "ranking_detached": true
+  },
+  "descriptor": "full391nonblank CTC tokens;mass*maxConditional*valid*(mass>=.001);weighted mean thenL2;eps1e-8;wholeIPA tokens retained",
+  "permutation": "peruser VALIDrows minimumrandomcost bipartite perfectmatching differentword;invalid rows fixed;validity mask unchanged;fail if impossible",
+  "optimizer": "AdamWlr.0003wd.01clip1,CPU4,float32,noaugmentation;80=10usersx4commonwordsx2windows",
+  "sampling_rng": {
+    "batch": "seed",
+    "positive": "seed+5000",
+    "ties": "seed+6000",
+    "permutation": "seed+4000"
+  },
+  "reference": "B0 frozen after1000steps samefitwords;all auxiliary students start from sameINITIALstate asB0,not its finalweights;reference onlytraining",
+  "audit_guard": {
+    "near_tie_tolerance": 1e-06,
+    "almost_all_tied_anchor_fraction": 0.99,
+    "maximum_B3_B2_or_B4_overlap": 0.95,
+    "require_each_user_valid_anchor": true,
+    "require_B3_reference_active_hinge": true,
+    "matching_required": true
+  },
+  "development_gate": "B3 marginEER<=eachB0/B1/B2/B4-.001 and HTER<=eachcontrol;then seeds43/44 average samegate and >=2/3B3EERbetterthanB1andB4",
+  "formal_gate": "only after development confirmation;retrain all5fromscratch16words;noquery model selection",
+  "scoring": "primary targetCosine-maxOther9registered;coefficient1;secondary rawcosine;separatecalibration;all thresholds lockbeforequery",
+  "thresholds": "(genuineCalQ10+all9ImpostorCalQ95)/2;linearquantiles",
+  "stats": "B3-vsB0/B1/B2/B4;10userclusters,10000bootstrap,1024signflips,Holm4;EERprimary",
+  "scope": "closedset known10identities,historical developer/query pool exploratory;noqueryAudio/wordlabels in inference",
+  "private_files_uploaded": false,
+  "frozen_innovation1_modified": false
+}

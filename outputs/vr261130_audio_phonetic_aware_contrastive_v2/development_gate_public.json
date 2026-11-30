@@ -1,0 +1,12 @@
+{
+  "seed42_passed": false,
+  "seed": 42,
+  "candidate_passed": false,
+  "checks": [],
+  "stopped_before_auxiliary_training": true,
+  "stop_reasons": [
+    "B3_no_active_hinge_on_frozen_B0"
+  ],
+  "further_seeds_allowed": false,
+  "formal_allowed": false
+}

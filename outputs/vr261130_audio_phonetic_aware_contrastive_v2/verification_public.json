@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "all1000_batches_checked": true,
+  "anchors_independently_checked": 80000,
+  "selected_negative_instances_checked": 2560000,
+  "exact_shared_Top16_and_secondary_Top8_replay": true,
+  "B3_active_hinge_independent_count": 0,
+  "shared_hard16_sha256": "cc0ee07617b8ca0c8182b99e56c2d15e6350fb9b19bd27e4137f4524639a02d2",
+  "B0_fresh_initial_state_and_all_arm_initialization_batch_positive_ties_verified": true,
+  "developer_models_replayed": [
+    "B0"
+  ],
+  "developer_metric_fields_independently_checked": 480,
+  "developer_metric_max_error": 1.1102230246251565e-16,
+  "score_replay_max_error": 0.0,
+  "threshold_replay_max_error": 0.0,
+  "stop_condition_independently_reproduced": true,
+  "formal_query_scores_read": 0,
+  "query_Audio_reads": 0,
+  "protocol_sha256": "66afd09e1771e6ed32621cf71f95f563371bc2d3f433cdb3dd5a205a468fd9ee"
+}

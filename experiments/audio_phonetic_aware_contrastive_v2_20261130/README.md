@@ -1,0 +1,25 @@
+# Audio发音引导难负采样 v2
+
+按fc61adc执行：冻结B0统一ACC Top16，再在共享候选内依据参考ACC、词典、正确Audio、跨词置换Audio选Top8；保留同词和异词异人，正样本固定同人异词。主干为单192维ACC编码器，所有辅助学生从同一随机初始化训练1000步，参考不加入部署。
+
+独立v2目录用于保留旧版已运行记录；旧版B1–B4不能当作v2结果。方案完整快照见PLAN_SOURCE.md。
+
+仓库根目录依次执行：
+
+```powershell
+python experiments/audio_phonetic_aware_contrastive_v2_20261130/audit_teacher.py
+python experiments/audio_phonetic_aware_contrastive_v2_20261130/test_objective.py
+python experiments/audio_phonetic_aware_contrastive_v2_20261130/train_development.py --arms B0
+python experiments/audio_phonetic_aware_contrastive_v2_20261130/audit_candidates.py
+# 只有candidate_gate_seed42_public.json的passed=true才运行：
+python experiments/audio_phonetic_aware_contrastive_v2_20261130/train_development.py --arms B1 B2 B3 B4
+python experiments/audio_phonetic_aware_contrastive_v2_20261130/evaluate_development.py
+python experiments/audio_phonetic_aware_contrastive_v2_20261130/verify_replay.py
+python experiments/audio_phonetic_aware_contrastive_v2_20261130/report.py
+```
+
+本次候选门槛失败，因此辅助训练命令会拒绝执行，evaluate_development仅生成B0参考结果，未进入43/44及正式阶段。不是完成了五组认证。
+
+依赖numpy、scipy、torch、scikit-learn、threadpoolctl、pandas（旧独立指标验证模块）；复用audio_phonetic_cross_content_20261127公共工具和已有私有ACC/教师缓存。没有私有缓存就不能产生真实实验数值。所有新模型、索引、阈值和分数仅存outputs/vr261119_10x40_raw_acc/phonetic_aware_contrastive_v2_20261130/，公开输出在outputs/vr261130_audio_phonetic_aware_contrastive_v2/。
+
+报告包括实际阶段、所有用户覆盖、真实停止原因和独立复核。正式训练入口本轮未实现/执行，因为按预设候选门槛已停止；不编造正式结果。

@@ -1,0 +1,1263 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "66afd09e1771e6ed32621cf71f95f563371bc2d3f433cdb3dd5a205a468fd9ee",
+  "training_windows": 621,
+  "dimensions": 391,
+  "fit_words": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13,
+    14,
+    15
+  ],
+  "Audio_invalid": 0,
+  "dictionary_invalid": 0,
+  "all_ACC_retained": true,
+  "per_user_word_coverage": [
+    {
+      "user": 1,
+      "word": 0,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 1,
+      "word": 1,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 1,
+      "word": 2,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 1,
+      "word": 4,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 1,
+      "word": 5,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 1,
+      "word": 6,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 1,
+      "word": 7,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 1,
+      "word": 10,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 1,
+      "word": 11,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 1,
+      "word": 13,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 1,
+      "word": 14,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 1,
+      "word": 15,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 2,
+      "word": 0,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 2,
+      "word": 1,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 2,
+      "word": 2,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 2,
+      "word": 4,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 2,
+      "word": 5,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 2,
+      "word": 6,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 2,
+      "word": 7,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 2,
+      "word": 10,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 2,
+      "word": 11,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 2,
+      "word": 13,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 2,
+      "word": 14,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 2,
+      "word": 15,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 3,
+      "word": 0,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 3,
+      "word": 1,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 3,
+      "word": 2,
+      "ACC_windows": 7,
+      "eligible_windows": 7
+    },
+    {
+      "user": 3,
+      "word": 4,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 3,
+      "word": 5,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 3,
+      "word": 6,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 3,
+      "word": 7,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 3,
+      "word": 10,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 3,
+      "word": 11,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 3,
+      "word": 13,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 3,
+      "word": 14,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 3,
+      "word": 15,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 4,
+      "word": 0,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 4,
+      "word": 1,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 4,
+      "word": 2,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 4,
+      "word": 4,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 4,
+      "word": 5,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 4,
+      "word": 6,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 4,
+      "word": 7,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 4,
+      "word": 10,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 4,
+      "word": 11,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 4,
+      "word": 13,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 4,
+      "word": 14,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 4,
+      "word": 15,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 5,
+      "word": 0,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 5,
+      "word": 1,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 5,
+      "word": 2,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 5,
+      "word": 4,
+      "ACC_windows": 7,
+      "eligible_windows": 7
+    },
+    {
+      "user": 5,
+      "word": 5,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 5,
+      "word": 6,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 5,
+      "word": 7,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 5,
+      "word": 10,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 5,
+      "word": 11,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 5,
+      "word": 13,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 5,
+      "word": 14,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 5,
+      "word": 15,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 6,
+      "word": 0,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 6,
+      "word": 1,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 6,
+      "word": 2,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 6,
+      "word": 4,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 6,
+      "word": 5,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 6,
+      "word": 6,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 6,
+      "word": 7,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 6,
+      "word": 10,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 6,
+      "word": 11,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 6,
+      "word": 13,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 6,
+      "word": 14,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 6,
+      "word": 15,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 7,
+      "word": 0,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 7,
+      "word": 1,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 7,
+      "word": 2,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 7,
+      "word": 4,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 7,
+      "word": 5,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 7,
+      "word": 6,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 7,
+      "word": 7,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 7,
+      "word": 10,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 7,
+      "word": 11,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 7,
+      "word": 13,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 7,
+      "word": 14,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 7,
+      "word": 15,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 8,
+      "word": 0,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 8,
+      "word": 1,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 8,
+      "word": 2,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 8,
+      "word": 4,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 8,
+      "word": 5,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 8,
+      "word": 6,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 8,
+      "word": 7,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 8,
+      "word": 10,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 8,
+      "word": 11,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 8,
+      "word": 13,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 8,
+      "word": 14,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 8,
+      "word": 15,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 9,
+      "word": 0,
+      "ACC_windows": 7,
+      "eligible_windows": 7
+    },
+    {
+      "user": 9,
+      "word": 1,
+      "ACC_windows": 7,
+      "eligible_windows": 7
+    },
+    {
+      "user": 9,
+      "word": 2,
+      "ACC_windows": 9,
+      "eligible_windows": 9
+    },
+    {
+      "user": 9,
+      "word": 4,
+      "ACC_windows": 9,
+      "eligible_windows": 9
+    },
+    {
+      "user": 9,
+      "word": 5,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 9,
+      "word": 6,
+      "ACC_windows": 8,
+      "eligible_windows": 8
+    },
+    {
+      "user": 9,
+      "word": 7,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 9,
+      "word": 10,
+      "ACC_windows": 7,
+      "eligible_windows": 7
+    },
+    {
+      "user": 9,
+      "word": 11,
+      "ACC_windows": 8,
+      "eligible_windows": 8
+    },
+    {
+      "user": 9,
+      "word": 13,
+      "ACC_windows": 6,
+      "eligible_windows": 6
+    },
+    {
+      "user": 9,
+      "word": 14,
+      "ACC_windows": 8,
+      "eligible_windows": 8
+    },
+    {
+      "user": 9,
+      "word": 15,
+      "ACC_windows": 7,
+      "eligible_windows": 7
+    },
+    {
+      "user": 10,
+      "word": 0,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 10,
+      "word": 1,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 10,
+      "word": 2,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 10,
+      "word": 4,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 10,
+      "word": 5,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 10,
+      "word": 6,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 10,
+      "word": 7,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 10,
+      "word": 10,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 10,
+      "word": 11,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 10,
+      "word": 13,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    },
+    {
+      "user": 10,
+      "word": 14,
+      "ACC_windows": 5,
+      "eligible_windows": 5
+    },
+    {
+      "user": 10,
+      "word": 15,
+      "ACC_windows": 4,
+      "eligible_windows": 4
+    }
+  ],
+  "dictionary_mapping": [
+    {
+      "word": 0,
+      "mapped_token_count": 3,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 1,
+      "mapped_token_count": 5,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 2,
+      "mapped_token_count": 6,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 4,
+      "mapped_token_count": 3,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 5,
+      "mapped_token_count": 2,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 6,
+      "mapped_token_count": 5,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 7,
+      "mapped_token_count": 3,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 10,
+      "mapped_token_count": 4,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 11,
+      "mapped_token_count": 4,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 13,
+      "mapped_token_count": 5,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 14,
+      "mapped_token_count": 5,
+      "missing_tokens": [],
+      "valid": true
+    },
+    {
+      "word": 15,
+      "mapped_token_count": 3,
+      "missing_tokens": [],
+      "valid": true
+    }
+  ],
+  "pair_conditions": [
+    {
+      "sameword": true,
+      "sameuser": true,
+      "pairs": 1364,
+      "cosine_mean": 0.970129132270813,
+      "cosine_std": 0.04126827418804169
+    },
+    {
+      "sameword": true,
+      "sameuser": false,
+      "pairs": 14446,
+      "cosine_mean": 0.9701642990112305,
+      "cosine_std": 0.03928813710808754
+    },
+    {
+      "sameword": false,
+      "sameuser": true,
+      "pairs": 18175,
+      "cosine_mean": 0.1438041627407074,
+      "cosine_std": 0.1902187019586563
+    },
+    {
+      "sameword": false,
+      "sameuser": false,
+      "pairs": 158525,
+      "cosine_mean": 0.14355136454105377,
+      "cosine_std": 0.18997982144355774
+    }
+  ],
+  "wordpair_Audio_dictionary_Spearman": 0.9874864005171877,
+  "wordpair_values": [
+    {
+      "word_a": 0,
+      "word_b": 1,
+      "Audio": 0.5444083213806152,
+      "dictionary": 0.5163978338241577
+    },
+    {
+      "word_a": 0,
+      "word_b": 2,
+      "Audio": 0.2305738776922226,
+      "dictionary": 0.2357022613286972
+    },
+    {
+      "word_a": 0,
+      "word_b": 4,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 0,
+      "word_b": 5,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 0,
+      "word_b": 6,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 0,
+      "word_b": 7,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 0,
+      "word_b": 10,
+      "Audio": 0.49363744258880615,
+      "dictionary": 0.5773501992225647
+    },
+    {
+      "word_a": 0,
+      "word_b": 11,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 0,
+      "word_b": 13,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 0,
+      "word_b": 14,
+      "Audio": 0.24695302546024323,
+      "dictionary": 0.25819891691207886
+    },
+    {
+      "word_a": 0,
+      "word_b": 15,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 1,
+      "word_b": 2,
+      "Audio": 0.2771277129650116,
+      "dictionary": 0.3651483654975891
+    },
+    {
+      "word_a": 1,
+      "word_b": 4,
+      "Audio": 0.28273093700408936,
+      "dictionary": 0.25819894671440125
+    },
+    {
+      "word_a": 1,
+      "word_b": 5,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 1,
+      "word_b": 6,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 1,
+      "word_b": 7,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 1,
+      "word_b": 10,
+      "Audio": 0.15047520399093628,
+      "dictionary": 0.22360679507255554
+    },
+    {
+      "word_a": 1,
+      "word_b": 11,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 1,
+      "word_b": 13,
+      "Audio": 0.15020407736301422,
+      "dictionary": 0.20000000298023224
+    },
+    {
+      "word_a": 1,
+      "word_b": 14,
+      "Audio": 0.5121678709983826,
+      "dictionary": 0.5999999046325684
+    },
+    {
+      "word_a": 1,
+      "word_b": 15,
+      "Audio": 0.37231096625328064,
+      "dictionary": 0.40000003576278687
+    },
+    {
+      "word_a": 2,
+      "word_b": 4,
+      "Audio": 0.20562593638896942,
+      "dictionary": 0.235702246427536
+    },
+    {
+      "word_a": 2,
+      "word_b": 5,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 2,
+      "word_b": 6,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 2,
+      "word_b": 7,
+      "Audio": 0.17928551137447357,
+      "dictionary": 0.235702246427536
+    },
+    {
+      "word_a": 2,
+      "word_b": 10,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 2,
+      "word_b": 11,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 2,
+      "word_b": 13,
+      "Audio": 0.5013970732688904,
+      "dictionary": 0.36514830589294434
+    },
+    {
+      "word_a": 2,
+      "word_b": 14,
+      "Audio": 0.2484796643257141,
+      "dictionary": 0.36514830589294434
+    },
+    {
+      "word_a": 2,
+      "word_b": 15,
+      "Audio": 0.2707761228084564,
+      "dictionary": 0.36514830589294434
+    },
+    {
+      "word_a": 4,
+      "word_b": 5,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 4,
+      "word_b": 6,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 4,
+      "word_b": 7,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 4,
+      "word_b": 10,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 4,
+      "word_b": 11,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 4,
+      "word_b": 13,
+      "Audio": 0.2663317024707794,
+      "dictionary": 0.25819891691207886
+    },
+    {
+      "word_a": 4,
+      "word_b": 14,
+      "Audio": 0.33254244923591614,
+      "dictionary": 0.25819891691207886
+    },
+    {
+      "word_a": 4,
+      "word_b": 15,
+      "Audio": 0.6601566076278687,
+      "dictionary": 0.5163978338241577
+    },
+    {
+      "word_a": 5,
+      "word_b": 6,
+      "Audio": 0.4287380576133728,
+      "dictionary": 0.3162277638912201
+    },
+    {
+      "word_a": 5,
+      "word_b": 7,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 5,
+      "word_b": 10,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 5,
+      "word_b": 11,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 5,
+      "word_b": 13,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 5,
+      "word_b": 14,
+      "Audio": 0.3981487452983856,
+      "dictionary": 0.3162277638912201
+    },
+    {
+      "word_a": 5,
+      "word_b": 15,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 6,
+      "word_b": 7,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 6,
+      "word_b": 10,
+      "Audio": 0.15413974225521088,
+      "dictionary": 0.22360679507255554
+    },
+    {
+      "word_a": 6,
+      "word_b": 11,
+      "Audio": 0.14859572052955627,
+      "dictionary": 0.22360680997371674
+    },
+    {
+      "word_a": 6,
+      "word_b": 13,
+      "Audio": 0.20100875198841095,
+      "dictionary": 0.20000000298023224
+    },
+    {
+      "word_a": 6,
+      "word_b": 14,
+      "Audio": 0.5169559717178345,
+      "dictionary": 0.4000000059604645
+    },
+    {
+      "word_a": 6,
+      "word_b": 15,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 7,
+      "word_b": 10,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 7,
+      "word_b": 11,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 7,
+      "word_b": 13,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 7,
+      "word_b": 14,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 7,
+      "word_b": 15,
+      "Audio": 0.16839681565761566,
+      "dictionary": 0.25819891691207886
+    },
+    {
+      "word_a": 10,
+      "word_b": 11,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 10,
+      "word_b": 13,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 10,
+      "word_b": 14,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 10,
+      "word_b": 15,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 11,
+      "word_b": 13,
+      "Audio": 0.13843294978141785,
+      "dictionary": 0.22360679507255554
+    },
+    {
+      "word_a": 11,
+      "word_b": 14,
+      "Audio": 0.11410312354564667,
+      "dictionary": 0.22360679507255554
+    },
+    {
+      "word_a": 11,
+      "word_b": 15,
+      "Audio": 0.0,
+      "dictionary": 0.0
+    },
+    {
+      "word_a": 13,
+      "word_b": 14,
+      "Audio": 0.33101686835289,
+      "dictionary": 0.4000000059604645
+    },
+    {
+      "word_a": 13,
+      "word_b": 15,
+      "Audio": 0.3507157862186432,
+      "dictionary": 0.4000000059604645
+    },
+    {
+      "word_a": 14,
+      "word_b": 15,
+      "Audio": 0.4379046559333801,
+      "dictionary": 0.4000000059604645
+    }
+  ],
+  "crossword_permutation_relation_mean_absolute_change": 0.2482673078775406,
+  "descriptor_sha256": "87f05f58f7f5609781019ad0a3abbad13e5b7625a662db0756f1d3433a585b9e",
+  "sampling_sha256": "c8b3f61c408a966a0fc25ca4c91d01e64b262aa12b599e26722a53ef51b4dd98",
+  "model": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+  "model_revision": "ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4",
+  "teacher_weights_sha256": "3173bde9e9ce490fa0f989e413c42f25bc1820c020adc1e6b9b87025b3cfcc5e",
+  "vocab_sha256": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0",
+  "teacher_cache_sha256": "b67c300e343a69f7cf8fa9306a88d1762dc54310f58f15b972bb42fc6e64a85e",
+  "selected_posterior_rows": 621,
+  "unselected_posterior_rows_not_materialized": 197,
+  "permutation_validity_mask_exactly_preserved": true,
+  "invalid_rows_fixed": true,
+  "query_Audio_reads": 0,
+  "development_Audio_descriptors_used": 0,
+  "note": "all relational statistics descriptive;automatic phone proxies,not human truth;candidate gate still required"
+}
