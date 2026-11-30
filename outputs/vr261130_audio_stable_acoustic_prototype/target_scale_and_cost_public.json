@@ -1,0 +1,58 @@
+{
+  "target_groups": {
+    "E2": {
+      "valid_targets": 620,
+      "pitch7_mean_square": 0.33865887219612795,
+      "lowfreq32_mean_square": 0.2833131711883199,
+      "mean_variance": 0.29315452615688486
+    },
+    "E3": {
+      "valid_targets": 620,
+      "pitch7_mean_square": 0.30419921471478556,
+      "lowfreq32_mean_square": 0.27257961435825717,
+      "mean_variance": 0.2766266312730757
+    },
+    "E4": {
+      "valid_targets": 620,
+      "pitch7_mean_square": 0.30860002998786623,
+      "lowfreq32_mean_square": 0.27273457340322876,
+      "mean_variance": 0.2782221939458269
+    },
+    "E5": {
+      "valid_targets": 620,
+      "pitch7_mean_square": 0.9999999999999993,
+      "lowfreq32_mean_square": 1.0000000000000002,
+      "mean_variance": 1.0
+    },
+    "E6": {
+      "valid_targets": 620,
+      "pitch7_mean_square": 0.9999999999999993,
+      "lowfreq32_mean_square": 1.0000000000000002,
+      "mean_variance": 1.0
+    }
+  },
+  "deploy_cost": {
+    "base_deployed_parameters": 96769,
+    "branch_deployed_parameters": 82727,
+    "classifier_deployed": false,
+    "feature_dimensions": {
+      "E0": 192,
+      "E1_to_E6": 231
+    }
+  },
+  "reference_hashes": [
+    "0413141dc537b69680f17ff40aaa74bd0a8b0a8427797ee62ee43c72a9888fda",
+    "0f41c71197e475545a34d8a2375883521dbb3f23c36340187b49d56a3de06049",
+    "d28ab1771ca93cfdf3439d55d87f4ae8a6d4d57f624dd533a72be2a7cf27151d"
+  ],
+  "readout_hashes": [
+    "19f6fe92288fc358b660ded9fc1ed14ca4ed82a3b199195d360539a170aa309d",
+    "ffdd92f0a7c69ff2a68293038227ce66223ede6fe6768caed5838fec90b84e41",
+    "52c5fe89d30916a4bb607bebdb941bc787c7505a73a056b1b4ef324288972c63"
+  ],
+  "prototype_cache_hashes": [
+    "544ecf85d56823ee2d0393e2b90d9ade21db618e843af0be2c0e56c6dd4b47ce",
+    "5a924eade9f39093ad75c2064489dc62351616f6defaec5ee8f21e50a465d067",
+    "a97cbf0f217d5b85af09e1969cf3841c6215a6cc314a74551927c0c71ff8967d"
+  ]
+}

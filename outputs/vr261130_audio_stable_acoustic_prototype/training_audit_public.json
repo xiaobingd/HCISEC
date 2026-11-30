@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE_SEED42",
+  "models": 6,
+  "frozen_E0": true,
+  "frozen_backbone_unchanged": true,
+  "matched_initialization": true,
+  "matched_batches": true,
+  "seed": 42,
+  "random_code_rank": 9,
+  "prototype_rank": 10,
+  "targets_sha256": "8d42a5f6060712653f1c93dec682b38d70eefe2567fbd623a53fa658b3526588",
+  "formal_query_scores_read": 0
+}

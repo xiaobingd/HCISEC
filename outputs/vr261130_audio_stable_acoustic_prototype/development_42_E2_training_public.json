@@ -1,0 +1,122 @@
+{
+  "arm": "E2",
+  "seed": 42,
+  "steps": 1000,
+  "initial_sha256": "614f30214f557b2e2264a2b1430d9953d60d87cb68120f75940957c2ea9e924e47cba1471b1f3d3b7637b774b53685a9d0e225078e04d1e6c5997d9be9411be9",
+  "batch_sha256": "f86f6148c2dbc4ba0ecbb6907499853cd22135ceaf2ff15f0fbb97d5d95dbc60",
+  "base_sha256": "f9ac2e83b1583e12d7f3b62408f7628b9367a82d7c6ad6e58b48972113fcd78c",
+  "checkpoint_sha256": "9e8d5a7fca0febec4e848c3f2ca3fb5df86492ea480d9a9bbaf1819fad9779a9",
+  "trainable_parameters": 85037,
+  "trace": [
+    {
+      "step": 100,
+      "CE": 0.011800205335021019,
+      "SupCon": 1.8146101236343384,
+      "Huber": 0.1456020474433899,
+      "auxiliary_gradient_norm": 0.003673322033137083,
+      "identity_auxiliary_gradient_cosine": 0.028422294184565544,
+      "output_variance": 0.0030142725445330143,
+      "regression_MSE": 0.28547000885009766,
+      "elapsed_s": 8.88619650003966
+    },
+    {
+      "step": 200,
+      "CE": 0.003823955077677965,
+      "SupCon": 1.8032701015472412,
+      "Huber": 0.14496570825576782,
+      "auxiliary_gradient_norm": 0.0034685437567532063,
+      "identity_auxiliary_gradient_cosine": -0.11665966361761093,
+      "output_variance": 0.0017240720335394144,
+      "regression_MSE": 0.2811104655265808,
+      "elapsed_s": 17.83952199999476
+    },
+    {
+      "step": 300,
+      "CE": 0.0023146099410951138,
+      "SupCon": 1.8014856576919556,
+      "Huber": 0.14112325012683868,
+      "auxiliary_gradient_norm": 0.0032878040801733732,
+      "identity_auxiliary_gradient_cosine": -0.29305917024612427,
+      "output_variance": 0.0017156795365735888,
+      "regression_MSE": 0.27480626106262207,
+      "elapsed_s": 26.47297649999382
+    },
+    {
+      "step": 400,
+      "CE": 0.0015823704889044166,
+      "SupCon": 1.8002278804779053,
+      "Huber": 0.14182531833648682,
+      "auxiliary_gradient_norm": 0.003261185484007001,
+      "identity_auxiliary_gradient_cosine": -0.3058149814605713,
+      "output_variance": 0.0016372847603634,
+      "regression_MSE": 0.27872633934020996,
+      "elapsed_s": 35.06602920003934
+    },
+    {
+      "step": 500,
+      "CE": 0.0012803671415895224,
+      "SupCon": 1.7984644174575806,
+      "Huber": 0.14130142331123352,
+      "auxiliary_gradient_norm": 0.003509395755827427,
+      "identity_auxiliary_gradient_cosine": -0.33619803190231323,
+      "output_variance": 0.0018960214219987392,
+      "regression_MSE": 0.28297102451324463,
+      "elapsed_s": 43.78574970003683
+    },
+    {
+      "step": 600,
+      "CE": 0.0010401627514511347,
+      "SupCon": 1.8000452518463135,
+      "Huber": 0.13464903831481934,
+      "auxiliary_gradient_norm": 0.004717845469713211,
+      "identity_auxiliary_gradient_cosine": -0.5144571661949158,
+      "output_variance": 0.004317909479141235,
+      "regression_MSE": 0.2697632908821106,
+      "elapsed_s": 53.57061860000249
+    },
+    {
+      "step": 700,
+      "CE": 0.0010689054615795612,
+      "SupCon": 1.7990624904632568,
+      "Huber": 0.11852681636810303,
+      "auxiliary_gradient_norm": 0.006568150594830513,
+      "identity_auxiliary_gradient_cosine": -0.3530092239379883,
+      "output_variance": 0.016978975385427475,
+      "regression_MSE": 0.2536027431488037,
+      "elapsed_s": 62.214965799998026
+    },
+    {
+      "step": 800,
+      "CE": 0.00127650226932019,
+      "SupCon": 1.8005033731460571,
+      "Huber": 0.0853356420993805,
+      "auxiliary_gradient_norm": 0.01692996174097061,
+      "identity_auxiliary_gradient_cosine": -0.2980503439903259,
+      "output_variance": 0.071804940700531,
+      "regression_MSE": 0.20032407343387604,
+      "elapsed_s": 70.91460290004034
+    },
+    {
+      "step": 900,
+      "CE": 0.0011726933298632503,
+      "SupCon": 1.7992881536483765,
+      "Huber": 0.05839775502681732,
+      "auxiliary_gradient_norm": 0.011629828251898289,
+      "identity_auxiliary_gradient_cosine": -0.3436601758003235,
+      "output_variance": 0.11983571946620941,
+      "regression_MSE": 0.1498025506734848,
+      "elapsed_s": 80.04200260003563
+    },
+    {
+      "step": 1000,
+      "CE": 0.001027754507958889,
+      "SupCon": 1.798384666442871,
+      "Huber": 0.04224436357617378,
+      "auxiliary_gradient_norm": 0.007153977639973164,
+      "identity_auxiliary_gradient_cosine": -0.3346138596534729,
+      "output_variance": 0.15584556758403778,
+      "regression_MSE": 0.11039276421070099,
+      "elapsed_s": 90.46380950004095
+    }
+  ]
+}

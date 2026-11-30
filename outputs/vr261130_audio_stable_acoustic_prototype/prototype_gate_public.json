@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "top1": 0.7666666666666667,
+  "identity_permutation": 0.03333333333333333,
+  "minimum_top1": 0.3,
+  "stage_B_allowed": true
+}

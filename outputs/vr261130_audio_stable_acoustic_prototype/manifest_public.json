@@ -1,0 +1,120 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_stable_acoustic_prototype_20261130/audit_prototypes.py",
+      "bytes": 7365,
+      "sha256": "2f8ac02ff017a0dab7cd218819db3acf144e28020d3bc5b67e6f64b295146658"
+    },
+    {
+      "path": "experiments/audio_stable_acoustic_prototype_20261130/evaluate_development.py",
+      "bytes": 6011,
+      "sha256": "3eba7aca58af6b3fa8b3d5d29d5f3bfb63f0cfdf020adf7097dd109f2e2bc247"
+    },
+    {
+      "path": "experiments/audio_stable_acoustic_prototype_20261130/README.md",
+      "bytes": 396,
+      "sha256": "6e6e8428545a27c69de3f2a01f2e7904c720048412a7d23b559566d811efee74"
+    },
+    {
+      "path": "experiments/audio_stable_acoustic_prototype_20261130/report.py",
+      "bytes": 8533,
+      "sha256": "4feffb5f2f5c728ab0586b9c364fe92e7193d5f07daa472fff4272413decc228"
+    },
+    {
+      "path": "experiments/audio_stable_acoustic_prototype_20261130/test_objective.py",
+      "bytes": 1071,
+      "sha256": "fde71066094acaea4121be58175cd030ee2109a0599b5da6478541d157b96c59"
+    },
+    {
+      "path": "experiments/audio_stable_acoustic_prototype_20261130/train_development.py",
+      "bytes": 5912,
+      "sha256": "7b7f8280d9d6b59e822486c6245854dcee2161422da7ec5752bdead881fde191"
+    },
+    {
+      "path": "experiments/audio_stable_acoustic_prototype_20261130/verify_replay.py",
+      "bytes": 7568,
+      "sha256": "91eb78a416e39f1a9a4d01d53a69383d03838768a4f30c36126c3d67d72fe318"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/development_42_E1_training_public.json",
+      "bytes": 4019,
+      "sha256": "7c9ff7d717af7a30ad3eb3a4b021e71f977849a5770bbf9ce60df99028b76512"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/development_42_E2_training_public.json",
+      "bytes": 4504,
+      "sha256": "081a343001d0b22a68c5f1a2533fc29c32dab3e6a0020eba5149217f7847dd38"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/development_42_E3_training_public.json",
+      "bytes": 4504,
+      "sha256": "e966271e3b516e3d1ef9eb97222e57d4fb63045f10df81d7fd6b205199ed3476"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/development_42_E4_training_public.json",
+      "bytes": 4505,
+      "sha256": "e8fa764d9f57b228c586296799fb346c1a8c49385db31dc1cafefc774c5e8fac"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/development_42_E5_training_public.json",
+      "bytes": 4497,
+      "sha256": "d875d8d4fe8f25870735f5ffdde06bd675461963a0c1f1e6355d4ad078918a89"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/development_42_E6_training_public.json",
+      "bytes": 4489,
+      "sha256": "1ecee65cc6f91734c36338ac91c7316975f8d16e24391029a2e8704ac98bc204"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/development_gate_public.json",
+      "bytes": 908,
+      "sha256": "9002bf1fc7b4d802f570c02cfe34205a8dec8aceb0cf739907db770175791b16"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/development_results_public.json",
+      "bytes": 429804,
+      "sha256": "e3ddc583b7128f91525347829c21ec8b755e421497850ff5d8148be068d2d5c1"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/protocol_public.json",
+      "bytes": 1064,
+      "sha256": "1894f1d137d6f234293d775d30e7ea9e36ae5567285b1c53ddf5ada78bdef50f"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/prototype_audit_public.json",
+      "bytes": 176214,
+      "sha256": "fc624424a290802f1ce4a74dccf1acc77f9bd709d3d96ea93ac2df84ffc53125"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/prototype_gate_public.json",
+      "bytes": 153,
+      "sha256": "57e97f36bd8aea7854783a9876b3a24cf697f22351e383c5630deaab6204f1c1"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/report.md",
+      "bytes": 6499,
+      "sha256": "4d6dd0c59d1660b38efcb420e2286597200c5f92be187d62dbe95c59a8e1fe2a"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/target_scale_and_cost_public.json",
+      "bytes": 1947,
+      "sha256": "a86b093043fdf3907953e977fd6cd5aec9afaa370ed0afd296d98e476b8647cc"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/threshold_lock_public.json",
+      "bytes": 782,
+      "sha256": "2b4eb94be4e16f44a8e109c9546bd84a6cdb041ce34e06e41096478afd9b2b83"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/training_audit_public.json",
+      "bytes": 363,
+      "sha256": "4e2f4baae23b2fb9c13573d5c4bf96f1cee1b1132a0032cce5f54bc89970d6be"
+    },
+    {
+      "path": "outputs/vr261130_audio_stable_acoustic_prototype/verification_public.json",
+      "bytes": 487,
+      "sha256": "924f79f9f96f40af5d361dcede17a9e102b73f31756f3fd680545fe6c6813d59"
+    }
+  ],
+  "privacy": "anonymous metrics, protocol, source and hashes only; no private vectors, mapping, raw signals, models, score or threshold values"
+}

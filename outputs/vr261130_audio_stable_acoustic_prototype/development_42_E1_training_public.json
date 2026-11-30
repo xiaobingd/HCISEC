@@ -1,0 +1,122 @@
+{
+  "arm": "E1",
+  "seed": 42,
+  "steps": 1000,
+  "initial_sha256": "614f30214f557b2e2264a2b1430d9953d60d87cb68120f75940957c2ea9e924e47cba1471b1f3d3b7637b774b53685a9d0e225078e04d1e6c5997d9be9411be9",
+  "batch_sha256": "f86f6148c2dbc4ba0ecbb6907499853cd22135ceaf2ff15f0fbb97d5d95dbc60",
+  "base_sha256": "f9ac2e83b1583e12d7f3b62408f7628b9367a82d7c6ad6e58b48972113fcd78c",
+  "checkpoint_sha256": "f620f4a2b6c33cf1bc5f6550adcc577ecb37c6c5c595da907e6f5e3773ce1d69",
+  "trainable_parameters": 85037,
+  "trace": [
+    {
+      "step": 100,
+      "CE": 0.011791345663368702,
+      "SupCon": 1.8145363330841064,
+      "Huber": 0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.003226730739697814,
+      "regression_MSE": 1.0841363668441772,
+      "elapsed_s": 9.508723300008569
+    },
+    {
+      "step": 200,
+      "CE": 0.0038017667829990387,
+      "SupCon": 1.8031858205795288,
+      "Huber": -0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.0019063892541453242,
+      "regression_MSE": 1.0166515111923218,
+      "elapsed_s": 18.69513740000548
+    },
+    {
+      "step": 300,
+      "CE": 0.002263745293021202,
+      "SupCon": 1.8015304803848267,
+      "Huber": 0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.001744996290653944,
+      "regression_MSE": 1.1018006801605225,
+      "elapsed_s": 29.964945400017314
+    },
+    {
+      "step": 400,
+      "CE": 0.0014828112907707691,
+      "SupCon": 1.7998170852661133,
+      "Huber": 0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.0013351473025977612,
+      "regression_MSE": 1.032977819442749,
+      "elapsed_s": 40.51972229999956
+    },
+    {
+      "step": 500,
+      "CE": 0.0011100016999989748,
+      "SupCon": 1.7979580163955688,
+      "Huber": 0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.0008598828571848571,
+      "regression_MSE": 1.0093225240707397,
+      "elapsed_s": 49.807984700019006
+    },
+    {
+      "step": 600,
+      "CE": 0.0007936535403132439,
+      "SupCon": 1.7986913919448853,
+      "Huber": 0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.000935800839215517,
+      "regression_MSE": 0.9876505732536316,
+      "elapsed_s": 60.27995330002159
+    },
+    {
+      "step": 700,
+      "CE": 0.000623013183940202,
+      "SupCon": 1.7970106601715088,
+      "Huber": 0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.0008492883644066751,
+      "regression_MSE": 0.9553825259208679,
+      "elapsed_s": 69.69851439999184
+    },
+    {
+      "step": 800,
+      "CE": 0.0005086400778964162,
+      "SupCon": 1.7969398498535156,
+      "Huber": 0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.0007585022249259055,
+      "regression_MSE": 0.9903817772865295,
+      "elapsed_s": 78.66121710004518
+    },
+    {
+      "step": 900,
+      "CE": 0.0003951759426854551,
+      "SupCon": 1.7963712215423584,
+      "Huber": 0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.0006634611054323614,
+      "regression_MSE": 0.8928732872009277,
+      "elapsed_s": 87.7752667000168
+    },
+    {
+      "step": 1000,
+      "CE": 0.00034638139186426997,
+      "SupCon": 1.796034812927246,
+      "Huber": 0.0,
+      "auxiliary_gradient_norm": 0.0,
+      "identity_auxiliary_gradient_cosine": 0.0,
+      "output_variance": 0.0006188993575051427,
+      "regression_MSE": 1.0486149787902832,
+      "elapsed_s": 98.77537119999761
+    }
+  ]
+}

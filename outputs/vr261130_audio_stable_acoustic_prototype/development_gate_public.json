@@ -1,0 +1,37 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "control": "E0",
+      "EER_improvement": 0.0017626262626262712,
+      "HTER_improvement": 0.004069876194190636,
+      "passed": true
+    },
+    {
+      "control": "E1",
+      "EER_improvement": -0.008623680796429244,
+      "HTER_improvement": 0.0006727907583431447,
+      "passed": false
+    },
+    {
+      "control": "E3",
+      "EER_improvement": -0.008894409604813323,
+      "HTER_improvement": -0.016861202639537026,
+      "passed": false
+    },
+    {
+      "control": "E4",
+      "EER_improvement": -0.01181209275541574,
+      "HTER_improvement": -0.01563278875943655,
+      "passed": false
+    },
+    {
+      "control": "E5",
+      "EER_improvement": -0.0007423900719708137,
+      "HTER_improvement": -0.003912493938552822,
+      "passed": false
+    }
+  ],
+  "further_seeds_allowed": false,
+  "formal_allowed": false
+}

@@ -1,0 +1,15 @@
+{
+  "locked_unix": 1796055194.0047584,
+  "threshold_count": 1040,
+  "checkpoint_sha256": {
+    "E0": "f9ac2e83b1583e12d7f3b62408f7628b9367a82d7c6ad6e58b48972113fcd78c",
+    "E1": "f620f4a2b6c33cf1bc5f6550adcc577ecb37c6c5c595da907e6f5e3773ce1d69",
+    "E2": "9e8d5a7fca0febec4e848c3f2ca3fb5df86492ea480d9a9bbaf1819fad9779a9",
+    "E3": "22cbb704b947f1cd7c6b933ad967ae67bfc55a68ab28b5e3218563effed6ec3a",
+    "E4": "b9989e0c6ae13abdc38b782fc8f0dee13284b67f0420985d19b96ec2ab1058ee",
+    "E5": "05372e1d1857df8470ce5c4c38c733cfbb31eaff3d830be3e24f1945f4065af4",
+    "E6": "f3d789154349a30ad6e085b7dcd082d61e1a7b04487a311b9b69b9521b7bc41a"
+  },
+  "lock_sha256": "ff18aba776072dc6820f65a7f3277dea92f1676565c632be87fa0766f214d1b5",
+  "query_scores_computed_before_lock": 0
+}
