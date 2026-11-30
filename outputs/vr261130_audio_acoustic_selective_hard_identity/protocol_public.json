@@ -1,0 +1,71 @@
+{
+  "source_plan_commit": "06cd386e23cfc2ddb9e5b996379ab465c99526ee",
+  "source_plan_sha256": "476bd7bc52718b8d50e0a738052a84d0940c34db3202160825a9171e9bd6927d",
+  "data_sha256": "f47ef556aa86240948e9f76c59c8f2d1cb8053c6ce323c9cffdb3ec0d1eaad3f",
+  "acoustic_sha256": "44be4f11343d54eeac183ccf68ac70f08428c48d465d780672d9cdcca55319e6",
+  "CTC_sha256": "87f05f58f7f5609781019ad0a3abbad13e5b7625a662db0756f1d3433a585b9e",
+  "fit_words": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13,
+    14,
+    15
+  ],
+  "dev_words": [
+    16,
+    17,
+    33,
+    34
+  ],
+  "folds": [
+    [
+      0,
+      10,
+      7,
+      13
+    ],
+    [
+      15,
+      4,
+      6,
+      2
+    ],
+    [
+      5,
+      14,
+      1,
+      11
+    ]
+  ],
+  "reference_count": 3,
+  "reference_seed": 42,
+  "reference_fit_words": 8,
+  "reference_steps": 1000,
+  "arms": {
+    "C0": "CE+.1SupCon",
+    "C1": "ACCtop3->ACCtop2",
+    "C2": "ACCtop3->CTC_positive_margin_priority",
+    "C3": "ACCtop3->true_acoustic39_positive_margin_priority",
+    "C4": "ACCtop3->sameword_global_deranged_identity_acoustic39_positive_margin_priority"
+  },
+  "task": "80=10identities*4words*2windows;first2wordssupportK4,last2query40;roundrobin3referenceunseenfolds;all comparisons within one reference space",
+  "selection": "sameTop3;teacherpriority dR<.2,dA>0,validqueryandall4prototypewindows;descendingdA;fillremainingbyreferencehardness;2perquery;sharedrandomties",
+  "permutation": "fixedseed identityderangement,matchedword and withinuserword ordinalrank;cyclic reuse if count differs;invalid teacher relations use ACC fallback",
+  "training": "freshmatchedinitialization1000steps;CEscale16+.1crosswordSupCon(temp.1)+.1prototypehinge(margin.2);C0hingeweight0;AdamWlr.0003wd.01clip1;CPU4;noaugmentation",
+  "teacher_only_selection": true,
+  "query_Audio_reads": 0,
+  "formal_query_scores_read": 0,
+  "development": "197ACCwindows;4rotations2wordsK4registration/1cal/1query;separatelockedcosineandcompetitormarginthresholds",
+  "gate": "C3marginEER<=C1andC4-.001,HTER<=both;then43/44samegateonmeanand2/3EERwins;reportC0/C2unchanged",
+  "candidate_gate": "eachuservalidcandidate;C3priority>0;C3vsC2andC4Top2overlap<.95;otherwise stop beforetraining",
+  "stats": "10userclusters;10000bootstrap;1024signflip;Holm4permetric;no repeatedwords or seeds as independentparticipants",
+  "scope": "closedsethistoricallyexposeddevelopment;notfreshblindconfirmation",
+  "innovation1_modified": false
+}

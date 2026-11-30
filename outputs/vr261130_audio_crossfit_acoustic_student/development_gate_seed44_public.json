@@ -1,0 +1,81 @@
+{
+  "seed42_passed": false,
+  "seed": 44,
+  "candidate_passed": true,
+  "checks": [
+    {
+      "control": "B0",
+      "metric": "EER",
+      "improvement": 0.0,
+      "passed": false
+    },
+    {
+      "control": "B0",
+      "metric": "HTER",
+      "improvement": -0.0002659574468085041,
+      "passed": false
+    },
+    {
+      "control": "B1",
+      "metric": "EER",
+      "improvement": 0.0,
+      "passed": false
+    },
+    {
+      "control": "B1",
+      "metric": "HTER",
+      "improvement": 0.0,
+      "passed": true
+    },
+    {
+      "control": "B2",
+      "metric": "EER",
+      "improvement": 0.0,
+      "passed": false
+    },
+    {
+      "control": "B2",
+      "metric": "HTER",
+      "improvement": 0.0,
+      "passed": true
+    },
+    {
+      "control": "B4",
+      "metric": "EER",
+      "improvement": 0.0,
+      "passed": false
+    },
+    {
+      "control": "B4",
+      "metric": "HTER",
+      "improvement": 0.0,
+      "passed": true
+    },
+    {
+      "control": "B1",
+      "metric": "training_gradient_and_coverage",
+      "passed": true
+    },
+    {
+      "control": "B2",
+      "metric": "training_gradient_and_coverage",
+      "passed": true
+    },
+    {
+      "control": "B3",
+      "metric": "training_gradient_and_coverage",
+      "passed": true
+    },
+    {
+      "control": "B4",
+      "metric": "training_gradient_and_coverage",
+      "passed": true
+    }
+  ],
+  "stopped_before_auxiliary_training": false,
+  "stop_reasons": [
+    "development_metric_or_gradient_gate_failed"
+  ],
+  "further_seeds_allowed": false,
+  "formal_allowed": false
+}

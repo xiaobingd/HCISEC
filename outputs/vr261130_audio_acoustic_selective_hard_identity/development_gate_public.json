@@ -1,0 +1,20 @@
+{
+  "status": "STOP_BEFORE_STUDENT_TRAINING",
+  "passed": false,
+  "reasons": [
+    "teacher_selection_not_distinct"
+  ],
+  "candidate_gate_passed": false,
+  "trained_arms": [],
+  "untrained_arms": [
+    "C0",
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "formal_allowed": false,
+  "query_Audio_reads": 0,
+  "formal_query_scores_read": 0,
+  "reason": "C3-C2 and C3-C4 selected Top2 overlap each exceeds predeclared 95%; preserve stopping rule unchanged"
+}

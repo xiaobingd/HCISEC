@@ -1,0 +1,184 @@
+{
+  "status": "PASS",
+  "seed": 42,
+  "source_plan_commit_verified": "06cd386e23cfc2ddb9e5b996379ab465c99526ee",
+  "plan_content_matches_upstream": true,
+  "plan_local_line_endings": "Windows CRLF; semantic text verified against upstream commit patch",
+  "independent_selected_index_checks": 440000,
+  "reference_embedding_replay_max_error": 0.0,
+  "reference_train_words_isolated": true,
+  "support_query_words_disjoint": true,
+  "global_identity_derangement_sameword_verified": true,
+  "actual_trained_students": 0,
+  "formal_query_scores_read": 0,
+  "query_Audio_reads": 0,
+  "per_user": [
+    {
+      "user": 1,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.272,
+      "overlap_C1": 0.9615,
+      "overlap_C2": 0.9495,
+      "overlap_C4": 0.944625
+    },
+    {
+      "user": 2,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.1715,
+      "overlap_C1": 0.955875,
+      "overlap_C2": 0.958625,
+      "overlap_C4": 0.957125
+    },
+    {
+      "user": 3,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.194125,
+      "overlap_C1": 0.97225,
+      "overlap_C2": 0.980625,
+      "overlap_C4": 0.973625
+    },
+    {
+      "user": 4,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.1115,
+      "overlap_C1": 0.980125,
+      "overlap_C2": 0.98225,
+      "overlap_C4": 0.978625
+    },
+    {
+      "user": 5,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.521,
+      "overlap_C1": 0.946375,
+      "overlap_C2": 0.943875,
+      "overlap_C4": 0.948
+    },
+    {
+      "user": 6,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.01975,
+      "overlap_C1": 0.996125,
+      "overlap_C2": 0.996875,
+      "overlap_C4": 0.9965
+    },
+    {
+      "user": 7,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.057,
+      "overlap_C1": 0.9945,
+      "overlap_C2": 0.995875,
+      "overlap_C4": 0.993625
+    },
+    {
+      "user": 8,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.546375,
+      "overlap_C1": 0.905,
+      "overlap_C2": 0.88725,
+      "overlap_C4": 0.888
+    },
+    {
+      "user": 9,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.13875,
+      "overlap_C1": 0.997375,
+      "overlap_C2": 0.9975,
+      "overlap_C4": 0.99825
+    },
+    {
+      "user": 10,
+      "queries": 4000,
+      "teacher_priority_fraction": 0.196625,
+      "overlap_C1": 0.961,
+      "overlap_C2": 0.95775,
+      "overlap_C4": 0.959625
+    }
+  ],
+  "per_word": [
+    {
+      "word": 0,
+      "queries": 3700,
+      "teacher_priority_fraction": 0.20608108108108109,
+      "overlap_C2": 0.9817567567567568,
+      "overlap_C4": 0.9816216216216216
+    },
+    {
+      "word": 1,
+      "queries": 3440,
+      "teacher_priority_fraction": 0.17747093023255814,
+      "overlap_C2": 0.9819767441860465,
+      "overlap_C4": 0.979360465116279
+    },
+    {
+      "word": 2,
+      "queries": 3280,
+      "teacher_priority_fraction": 0.2635670731707317,
+      "overlap_C2": 0.9446646341463415,
+      "overlap_C4": 0.9448170731707317
+    },
+    {
+      "word": 4,
+      "queries": 3440,
+      "teacher_priority_fraction": 0.2728197674418605,
+      "overlap_C2": 0.9606104651162791,
+      "overlap_C4": 0.951889534883721
+    },
+    {
+      "word": 5,
+      "queries": 3100,
+      "teacher_priority_fraction": 0.2764516129032258,
+      "overlap_C2": 0.9379032258064516,
+      "overlap_C4": 0.9345161290322581
+    },
+    {
+      "word": 6,
+      "queries": 3480,
+      "teacher_priority_fraction": 0.3054597701149425,
+      "overlap_C2": 0.9369252873563219,
+      "overlap_C4": 0.9362068965517242
+    },
+    {
+      "word": 7,
+      "queries": 2940,
+      "teacher_priority_fraction": 0.18503401360544217,
+      "overlap_C2": 0.9659863945578231,
+      "overlap_C4": 0.9625850340136054
+    },
+    {
+      "word": 10,
+      "queries": 3640,
+      "teacher_priority_fraction": 0.13832417582417583,
+      "overlap_C2": 0.9869505494505495,
+      "overlap_C4": 0.9883241758241759
+    },
+    {
+      "word": 11,
+      "queries": 3320,
+      "teacher_priority_fraction": 0.2644578313253012,
+      "overlap_C2": 0.9629518072289157,
+      "overlap_C4": 0.9631024096385542
+    },
+    {
+      "word": 13,
+      "queries": 3080,
+      "teacher_priority_fraction": 0.11948051948051948,
+      "overlap_C2": 0.9795454545454545,
+      "overlap_C4": 0.9767857142857143
+    },
+    {
+      "word": 14,
+      "queries": 3460,
+      "teacher_priority_fraction": 0.16618497109826588,
+      "overlap_C2": 0.9843930635838151,
+      "overlap_C4": 0.986849710982659
+    },
+    {
+      "word": 15,
+      "queries": 3120,
+      "teacher_priority_fraction": 0.30448717948717946,
+      "overlap_C2": 0.950801282051282,
+      "overlap_C4": 0.9533653846153847
+    }
+  ],
+  "stop_rule_independently_confirmed": true
+}

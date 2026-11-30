@@ -1,0 +1,1252 @@
+{
+  "status": "COMPLETE_THREE_SEED_DEVELOPMENT",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": 15,
+  "participants": 10,
+  "fit_words": 12,
+  "development_words": 4,
+  "development_windows": 197,
+  "K": 4,
+  "formal913_queries_evaluated": false,
+  "independent_replay_passed": true,
+  "summary": [
+    {
+      "backend": "cosine",
+      "arm": "B0",
+      "EER": 0.08428018622195642,
+      "HTER": 0.13791217012482043,
+      "FAR": 0.07553664183694249,
+      "FRR": 0.20028769841269842,
+      "AUC": 0.9492725508460822
+    },
+    {
+      "backend": "cosine",
+      "arm": "B1",
+      "EER": 0.08467043053883115,
+      "HTER": 0.13758726933116966,
+      "FAR": 0.07536303072583138,
+      "FRR": 0.19981150793650795,
+      "AUC": 0.9491795279018365
+    },
+    {
+      "backend": "cosine",
+      "arm": "B2",
+      "EER": 0.0843156600074302,
+      "HTER": 0.1378459144558862,
+      "FAR": 0.0758803209752645,
+      "FRR": 0.19981150793650795,
+      "AUC": 0.9492497733913365
+    },
+    {
+      "backend": "cosine",
+      "arm": "B3",
+      "EER": 0.08445473188563252,
+      "HTER": 0.13767407488672523,
+      "FAR": 0.07553664183694249,
+      "FRR": 0.19981150793650795,
+      "AUC": 0.9493817348276459
+    },
+    {
+      "backend": "cosine",
+      "arm": "B4",
+      "EER": 0.08449681942772005,
+      "HTER": 0.1376758464286753,
+      "FAR": 0.07554018492084272,
+      "FRR": 0.19981150793650795,
+      "AUC": 0.9492424766924638
+    },
+    {
+      "backend": "margin",
+      "arm": "B0",
+      "EER": 0.06381495803228325,
+      "HTER": 0.10810901101705747,
+      "FAR": 0.05806326012935304,
+      "FRR": 0.1581547619047619,
+      "AUC": 0.9636112719586052
+    },
+    {
+      "backend": "margin",
+      "arm": "B1",
+      "EER": 0.06424390738980404,
+      "HTER": 0.10846385693322227,
+      "FAR": 0.05877295196168264,
+      "FRR": 0.1581547619047619,
+      "AUC": 0.9633415568206836
+    },
+    {
+      "backend": "margin",
+      "arm": "B2",
+      "EER": 0.06427792099524622,
+      "HTER": 0.10837689569174142,
+      "FAR": 0.0585990294787209,
+      "FRR": 0.1581547619047619,
+      "AUC": 0.9633135818625844
+    },
+    {
+      "backend": "margin",
+      "arm": "B3",
+      "EER": 0.06424390738980404,
+      "HTER": 0.10846192970534684,
+      "FAR": 0.05876909750593178,
+      "FRR": 0.1581547619047619,
+      "AUC": 0.9633475954680267
+    },
+    {
+      "backend": "margin",
+      "arm": "B4",
+      "EER": 0.06424390738980404,
+      "HTER": 0.10849263643248214,
+      "FAR": 0.058830510960202385,
+      "FRR": 0.1581547619047619,
+      "AUC": 0.9633816090734688
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B0",
+      "metric": "EER",
+      "difference": 0.0004289493575207859,
+      "user_cluster_95CI": [
+        -6.802721088435271e-05,
+        0.0011233938019652293
+      ],
+      "exact_signflip_p": 0.5,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": -0.00034013605442176353
+        },
+        {
+          "user": 9,
+          "difference": 0.0023148148148148112
+        },
+        {
+          "user": 10,
+          "difference": 0.0023148148148148112
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B1",
+      "metric": "EER",
+      "difference": 0.0,
+      "user_cluster_95CI": [
+        0.0,
+        0.0
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B2",
+      "metric": "EER",
+      "difference": -3.4013605442176355e-05,
+      "user_cluster_95CI": [
+        -0.00010204081632652906,
+        0.0
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": -0.00034013605442176353
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B4",
+      "metric": "EER",
+      "difference": 0.0,
+      "user_cluster_95CI": [
+        0.0,
+        0.0
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B0",
+      "metric": "HTER",
+      "difference": 0.00035291868828937756,
+      "user_cluster_95CI": [
+        0.0,
+        0.000886996796868611
+      ],
+      "exact_signflip_p": 0.5,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0009057971014492794
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.002623389781444496
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B1",
+      "metric": "HTER",
+      "difference": -1.9272278754256522e-06,
+      "user_cluster_95CI": [
+        -0.0002717391304347838,
+        0.00026595744680850685
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": -0.0009057971014492794
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0008865248226950229
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B2",
+      "metric": "HTER",
+      "difference": 8.503401360544227e-05,
+      "user_cluster_95CI": [
+        0.0,
+        0.0002551020408163268
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0008503401360544227
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B4",
+      "metric": "HTER",
+      "difference": -3.070672713529898e-05,
+      "user_cluster_95CI": [
+        -0.00034722222222222375,
+        0.0002551020408163268
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0008503401360544227
+        },
+        {
+          "user": 9,
+          "difference": -0.0011574074074074125
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B0",
+      "metric": "FAR",
+      "difference": 0.0007058373765787523,
+      "user_cluster_95CI": [
+        0.0,
+        0.0017739935937372108
+      ],
+      "exact_signflip_p": 0.5,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.001811594202898531
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.005246779562888992
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B1",
+      "metric": "FAR",
+      "difference": -3.854455750847141e-06,
+      "user_cluster_95CI": [
+        -0.0005434782608695635,
+        0.000531914893617022
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": -0.001811594202898545
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0017730496453900735
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B2",
+      "metric": "FAR",
+      "difference": 0.00017006802721088453,
+      "user_cluster_95CI": [
+        0.0,
+        0.0005102040816326536
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0017006802721088454
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B4",
+      "metric": "FAR",
+      "difference": -6.141345427059796e-05,
+      "user_cluster_95CI": [
+        -0.0006944444444444475,
+        0.0005102040816326536
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0017006802721088454
+        },
+        {
+          "user": 9,
+          "difference": -0.002314814814814825
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B0",
+      "metric": "FRR",
+      "difference": 0.0,
+      "user_cluster_95CI": [
+        0.0,
+        0.0
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B1",
+      "metric": "FRR",
+      "difference": 0.0,
+      "user_cluster_95CI": [
+        0.0,
+        0.0
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B2",
+      "metric": "FRR",
+      "difference": 0.0,
+      "user_cluster_95CI": [
+        0.0,
+        0.0
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B4",
+      "metric": "FRR",
+      "difference": 0.0,
+      "user_cluster_95CI": [
+        0.0,
+        0.0
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B0",
+      "metric": "AUC",
+      "difference": -0.00026367649057865703,
+      "user_cluster_95CI": [
+        -0.0005888498075997672,
+        -3.3306690738754695e-17
+      ],
+      "exact_signflip_p": 0.25,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": -0.00028812974465142194
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": -1.1102230246251565e-16
+        },
+        {
+          "user": 9,
+          "difference": -0.0011912277537275973
+        },
+        {
+          "user": 10,
+          "difference": -0.0011574074074074403
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B1",
+      "metric": "AUC",
+      "difference": 6.0386473429985266e-06,
+      "user_cluster_95CI": [
+        0.0,
+        1.811594202899558e-05
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 6.0386473429985266e-05
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.0
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B2",
+      "metric": "AUC",
+      "difference": 3.401360544216248e-05,
+      "user_cluster_95CI": [
+        0.0,
+        0.00010204081632648742
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": 0.00034013605442162476
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    },
+    {
+      "seed": "pooled_42_43_44_user_cluster",
+      "comparison": "B3-B4",
+      "metric": "AUC",
+      "difference": -3.401360544218468e-05,
+      "user_cluster_95CI": [
+        -0.00010204081632655403,
+        0.0
+      ],
+      "exact_signflip_p": 1.0,
+      "per_user_difference": [
+        {
+          "user": 1,
+          "difference": 0.0
+        },
+        {
+          "user": 2,
+          "difference": 0.0
+        },
+        {
+          "user": 3,
+          "difference": 0.0
+        },
+        {
+          "user": 4,
+          "difference": 0.0
+        },
+        {
+          "user": 5,
+          "difference": 0.0
+        },
+        {
+          "user": 6,
+          "difference": 0.0
+        },
+        {
+          "user": 7,
+          "difference": 0.0
+        },
+        {
+          "user": 8,
+          "difference": -0.0003401360544218468
+        },
+        {
+          "user": 9,
+          "difference": 0.0
+        },
+        {
+          "user": 10,
+          "difference": 0.0
+        }
+      ],
+      "users": 10,
+      "bootstrap_replicates": 10000,
+      "sign_assignments": 1024,
+      "Holm4_within_metric_p": 1.0
+    }
+  ],
+  "formal_expansion_gate_passed": false,
+  "interpretation": "No independent ACC authentication benefit from acoustic hard-negative selection; historical development exploration, not a new blind confirmation."
+}

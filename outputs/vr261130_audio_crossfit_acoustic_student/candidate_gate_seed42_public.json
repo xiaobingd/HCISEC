@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "seed": 42,
+  "stop_reasons": [],
+  "private_selection_cache_sha256": "adcff35ca2a01fdf8a94f837f69ef8bd37af8f8a2f6a187a0458544044180016",
+  "shared_hard16_sha256": "cc132497d30e32f0f79617f76d49db18b0b48a72120af56f1992cfcbcc1b3bcb",
+  "reference_checkpoint_sha256": "9144cbf2001a711bff053a1e20526ca847a4678d1ad97a823f572b1036e67f5c",
+  "protocol_sha256": "12876b25e12c3a89a2fad7c6d3a1e9d7d08a1ced4eb37f737aac195b060e7af1",
+  "actual_reference_count": 3,
+  "B4_same_word": true,
+  "B4_different_user_on_valid_rows": true,
+  "B4_invalid_rows_fixed": true,
+  "query_Audio_reads": 0
+}

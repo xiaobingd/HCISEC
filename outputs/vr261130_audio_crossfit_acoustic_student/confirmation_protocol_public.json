@@ -1,0 +1,14 @@
+{
+  "status": "LOCKED_BEFORE_INSPECTING_SEED42_DEVELOPMENT_RESULTS",
+  "reason": "User requests stronger evidence;report all three student seeds regardless of favorable or unfavorable firstseed",
+  "seeds": [42,43,44],
+  "arms": ["B0","B1","B2","B3","B4"],
+  "student_initialization_and_batch_sampling": "vary by seed;matched across all5arms withinseed",
+  "crossfit_references": "same three frozen wordcrossfit reference models initialized42;do not mix their spaces",
+  "selection_parameters": "fixed Top16/8,margin.2,lambda.1;no scan",
+  "primary": "margin developer EER,peruser average over4folds and3seeds",
+  "paired_inference": "10userclusters,10000bootstrap,1024exactsignflips,Holm4",
+  "formal_gate": "B3 EER beats all4controls by at least.001,HTER not worse;B3 better thanB1andB4 in at least2/3seeds",
+  "no_formal913_score_selection": true,
+  "limitations": "historical developer words exploratory;multi-seed repeatability is not newblindrecording confirmation"
+}

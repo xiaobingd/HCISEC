@@ -1,0 +1,315 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_crossfit_acoustic_student_20261130/context.py",
+      "bytes": 2184,
+      "sha256": "f5f09c0b41a5a6dfdad9564516f9f92ab7dd7978acc4009b2eff21633e7df0b1"
+    },
+    {
+      "path": "experiments/audio_crossfit_acoustic_student_20261130/evaluate_development.py",
+      "bytes": 7472,
+      "sha256": "d5dd3e09fcf249e8af014b216e2bf6aa7107b975ddb138316b9265da0f477bec"
+    },
+    {
+      "path": "experiments/audio_crossfit_acoustic_student_20261130/finalize.py",
+      "bytes": 4776,
+      "sha256": "ace256e4ba0992f92c4de849dbeed5548fe064ef7db08237e95b1c6c7174c8bf"
+    },
+    {
+      "path": "experiments/audio_crossfit_acoustic_student_20261130/objective.py",
+      "bytes": 1692,
+      "sha256": "fdb64bfac6276152c5bcc81a8c116c887b4e128a8e30fcb0e36b2b916be974d1"
+    },
+    {
+      "path": "experiments/audio_crossfit_acoustic_student_20261130/prepare.py",
+      "bytes": 5213,
+      "sha256": "68c9b51c9c28c8fa85945517c57f692bd717b638eca5bde318d342defc368c96"
+    },
+    {
+      "path": "experiments/audio_crossfit_acoustic_student_20261130/run_confirmation.ps1",
+      "bytes": 675,
+      "sha256": "1e122b80990b8814e4c44cf93eb26b32738edddc1abc35a3ff1bde2a9e689916"
+    },
+    {
+      "path": "experiments/audio_crossfit_acoustic_student_20261130/run_pipeline.ps1",
+      "bytes": 427,
+      "sha256": "04d0d282963048f883af07ac03cb7a4132d838be44a7809aa64a5d5c9d555ac6"
+    },
+    {
+      "path": "experiments/audio_crossfit_acoustic_student_20261130/train_development.py",
+      "bytes": 5993,
+      "sha256": "2e1c80165890e0a08862c0f34c7162b8670290907bd1b2030b8115b9d138686e"
+    },
+    {
+      "path": "experiments/audio_crossfit_acoustic_student_20261130/verify_replay.py",
+      "bytes": 5700,
+      "sha256": "4e320de082eeb5027471d80fc49239e2588d6fcc9fd16c6014f04ab175ea4499"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/candidate_gate_seed42_public.json",
+      "bytes": 614,
+      "sha256": "3b6ac20fc5ca242f06f86062eaf0550d28c846990041f6ccfdcde2bd70cc692c"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/candidate_gate_seed43_public.json",
+      "bytes": 614,
+      "sha256": "5b9a5b8a92446a7cd60ddd8861f83b57a5ac39df198d3fbfe657b1b4607fc662"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/candidate_gate_seed44_public.json",
+      "bytes": 614,
+      "sha256": "2295a0bb59797fc58bd00e2228cc5f30a7b70a41e36cc2112f8b6d1bee0bc367"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/confirmation_protocol_public.json",
+      "bytes": 974,
+      "sha256": "b334dfb7674dac3b8f058e88e44b5d2c1b84d6f64f00e136a1b871860a55b60b"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_42_B0_training_public.json",
+      "bytes": 4956,
+      "sha256": "b619bc7972cc1f0829964b8f891b563338529589a68ddc9b701a66ab43beaf12"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_42_B1_training_public.json",
+      "bytes": 5631,
+      "sha256": "c08fea119ac27d87ccefc58908ef59f7dee407f9c14b5574fcb30e785c59771f"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_42_B2_training_public.json",
+      "bytes": 5611,
+      "sha256": "03c9dfe9280e2a068988135defc58a2749493fa47064c491af0dfdd7c5eb5318"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_42_B3_training_public.json",
+      "bytes": 5635,
+      "sha256": "a7e1d1a369e62ee69068e7058d771e2865a7333fe1fe9024ba547b602643faef"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_42_B4_training_public.json",
+      "bytes": 5639,
+      "sha256": "c87c2b5825a6e8cf2ff78a71877fc0a74cf41671135dad8da015ec79456e92c6"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_42_results_public.json",
+      "bytes": 167263,
+      "sha256": "807409be84a2f3537e5ba91b566563df81586fd62eb77f67f68a49117b956a21"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_42_threshold_lock_public.json",
+      "bytes": 719,
+      "sha256": "617d90726c9bde709ba33f6850442de45a668ec6140bb6afca1e3be9a9496950"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_43_B0_training_public.json",
+      "bytes": 4953,
+      "sha256": "48be47a4e01f7e3e53e9efcc1be67e8f6c752b98ed1aba1e9ae3bf3022249ea8"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_43_B1_training_public.json",
+      "bytes": 5639,
+      "sha256": "6ad8c05115a647b9b852d7d2ef75ac4dd4c5fae06f0fd85199ead051ae024f32"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_43_B2_training_public.json",
+      "bytes": 5635,
+      "sha256": "c33c4d76b3778d2ab1c2a184cf95e094326036ecf6c0de099418eb13998f9d3a"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_43_B3_training_public.json",
+      "bytes": 5640,
+      "sha256": "7a0c74590bbf89a3749145b3de671b56870a7f75e237747fc2d827b59b98566a"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_43_B4_training_public.json",
+      "bytes": 5630,
+      "sha256": "f22f8685f4e8ddcc762aaba8c42f8f384d2adb567875c46810eb055e47951dac"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_43_results_public.json",
+      "bytes": 167340,
+      "sha256": "61986c1f56c637ebadec8a59ef161faaad5620430a6594596517facd0abd2339"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_43_threshold_lock_public.json",
+      "bytes": 719,
+      "sha256": "78a2c6291fd9a43145e3822ea864f75021898dca4fea664f41cf6b56fc3c118b"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_44_B0_training_public.json",
+      "bytes": 4950,
+      "sha256": "e3b1b702bbd4f3dbec21e10e752573c1f0ee84859c3fa1f6dcf5a2a9331ccc5d"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_44_B1_training_public.json",
+      "bytes": 5620,
+      "sha256": "2fead9e6443ccfed178b59d18b08bf5914b59c4a3048e04dde1fe820a3b5d01e"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_44_B2_training_public.json",
+      "bytes": 5630,
+      "sha256": "5a9be05ca3fa3b6eb43b2d0af1fe539c004d910fd7edc9c0b3f428faae000cb2"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_44_B3_training_public.json",
+      "bytes": 5631,
+      "sha256": "ea0334b807d7a06f74c21024976fb4ec6f012d7e33e6087b499e8033b2366fbf"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_44_B4_training_public.json",
+      "bytes": 5598,
+      "sha256": "e61aec2fa89ed127bd146c56499c3d3119ee9557095301081c913234f6d30824"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_44_results_public.json",
+      "bytes": 166300,
+      "sha256": "a15cfad61a1611003bde90810c89514b03baa63843cf2f8f0718aa6408ae83ae"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_44_threshold_lock_public.json",
+      "bytes": 717,
+      "sha256": "ed0a6c9277a6bf14091b70d08d7c91733f3fe15ad4e6c15dfd0b1e036e738b32"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_gate_public.json",
+      "bytes": 1750,
+      "sha256": "00b05afdc3ed924e450f61eb17aad2145a9c3a07344bb8fa133f8219b2ead631"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_gate_seed42_public.json",
+      "bytes": 1750,
+      "sha256": "00b05afdc3ed924e450f61eb17aad2145a9c3a07344bb8fa133f8219b2ead631"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_gate_seed43_public.json",
+      "bytes": 1709,
+      "sha256": "a1dd325d9338863ba0a0c1e10b89e39c1ed44b7af5dee01f396eab05a8b0ddb1"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/development_gate_seed44_public.json",
+      "bytes": 1653,
+      "sha256": "ccc8d4516d602848062162fdfad575e5624b4aec451675a3b9018eee6489b575"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/protocol_public.json",
+      "bytes": 1433,
+      "sha256": "39abc2251208b051bb7db6b419a6db25d75af3fb9678df020f426b5cd1c17943"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/report.md",
+      "bytes": 2988,
+      "sha256": "e25a2191d83bcd883d4337bfbcb4d063b801ac08b6b37de7e275f96b57b8b15a"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/teacher_audit_public.json",
+      "bytes": 290,
+      "sha256": "c2dca1ef7d6c45d2e9f4fcde8a98750777870a5701304b47a9c34e66a076f1c3"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/three_seed_summary_public.json",
+      "bytes": 27030,
+      "sha256": "386b697f96e6d9836f5888830a8084e9e040e91d95c3ba970b618fef9576bf23"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/verification_seed42_public.json",
+      "bytes": 498,
+      "sha256": "5ec9818c702683f20b4d252f29d19ff25f09a33a2532e3da16290e49ffa5d635"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/verification_seed43_public.json",
+      "bytes": 498,
+      "sha256": "476360b9395fe4eb034cce92259b084aca4f00e2f3249d387350439f7cf1702d"
+    },
+    {
+      "path": "outputs/vr261130_audio_crossfit_acoustic_student/verification_seed44_public.json",
+      "bytes": 498,
+      "sha256": "d0026ff99ccf40cfaa40ffecf972428fc4d1ca846f522a6d4d848c82e1187d70"
+    },
+    {
+      "path": "experiments/audio_acoustic_selective_hard_identity_20261130/context.py",
+      "bytes": 3251,
+      "sha256": "55bc9519086718b0b57e264f24a061256e613caf326f092c733c712437c1d84b"
+    },
+    {
+      "path": "experiments/audio_acoustic_selective_hard_identity_20261130/evaluate_development.py",
+      "bytes": 7630,
+      "sha256": "9ef8c8296e6f47585f83f9bdf587e46494c2262572ad9d4ec3fdc1b0902798f7"
+    },
+    {
+      "path": "experiments/audio_acoustic_selective_hard_identity_20261130/objective.py",
+      "bytes": 1483,
+      "sha256": "12a516127d1642b5a3d86675dfc9ad9cdab0fe8f30669f227d0266deedd89436"
+    },
+    {
+      "path": "experiments/audio_acoustic_selective_hard_identity_20261130/prepare.py",
+      "bytes": 5825,
+      "sha256": "21c4c760f419470658e9fd4bc91d847289733d12fa0970c1e1ee40fd335e7678"
+    },
+    {
+      "path": "experiments/audio_acoustic_selective_hard_identity_20261130/README.md",
+      "bytes": 468,
+      "sha256": "4b70a13ffe8c61617bfb22b4e607f9d60e187c98d28ee571950915b94d7ea4e8"
+    },
+    {
+      "path": "experiments/audio_acoustic_selective_hard_identity_20261130/report.py",
+      "bytes": 6308,
+      "sha256": "a7daec4ab79986c93e55881f153f4a263d41aaf662ca6eb681338dd22645b3ee"
+    },
+    {
+      "path": "experiments/audio_acoustic_selective_hard_identity_20261130/test_objective.py",
+      "bytes": 1369,
+      "sha256": "2c262ea3c3dd92ed749f822ee1b01652e747faa55bb3f5703eaa3022db3a00fd"
+    },
+    {
+      "path": "experiments/audio_acoustic_selective_hard_identity_20261130/train_development.py",
+      "bytes": 4396,
+      "sha256": "56a4526e02535d8725837376e8c3bf2abbbecde9c9d23c8323384c745f2b2887"
+    },
+    {
+      "path": "experiments/audio_acoustic_selective_hard_identity_20261130/verify_replay.py",
+      "bytes": 6063,
+      "sha256": "376543d7b7269e8aed828cd19f3a4f144d2b9c927eff47b0a03d5c70444c2086"
+    },
+    {
+      "path": "outputs/vr261130_audio_acoustic_selective_hard_identity/candidate_audit_public.json",
+      "bytes": 1948,
+      "sha256": "bec0b915c5f4cf50bfd12bbba667796ed01aa00a6e73d81931db91578eaa13b9"
+    },
+    {
+      "path": "outputs/vr261130_audio_acoustic_selective_hard_identity/candidate_audit_seed42_public.json",
+      "bytes": 1948,
+      "sha256": "bec0b915c5f4cf50bfd12bbba667796ed01aa00a6e73d81931db91578eaa13b9"
+    },
+    {
+      "path": "outputs/vr261130_audio_acoustic_selective_hard_identity/development_gate_public.json",
+      "bytes": 475,
+      "sha256": "7fc9b6d8126d65845e4b27b9b281189c36791294134d46ebb4ef960ba6d71a3a"
+    },
+    {
+      "path": "outputs/vr261130_audio_acoustic_selective_hard_identity/development_results_public.json",
+      "bytes": 475,
+      "sha256": "7fc9b6d8126d65845e4b27b9b281189c36791294134d46ebb4ef960ba6d71a3a"
+    },
+    {
+      "path": "outputs/vr261130_audio_acoustic_selective_hard_identity/protocol_public.json",
+      "bytes": 2536,
+      "sha256": "9448bba8e609d42d6dee26ac4e97232c9b72b7f95580a16051e62a6a40e7f2a1"
+    },
+    {
+      "path": "outputs/vr261130_audio_acoustic_selective_hard_identity/report.md",
+      "bytes": 4637,
+      "sha256": "c2e9567b0faa15af15df0e62bf051730f4fdb4c212db1b77f41f6fc751b62637"
+    },
+    {
+      "path": "outputs/vr261130_audio_acoustic_selective_hard_identity/training_audit_public.json",
+      "bytes": 475,
+      "sha256": "7fc9b6d8126d65845e4b27b9b281189c36791294134d46ebb4ef960ba6d71a3a"
+    },
+    {
+      "path": "outputs/vr261130_audio_acoustic_selective_hard_identity/verification_public.json",
+      "bytes": 4926,
+      "sha256": "1479689a78cc65dbd4b8b48f275762c16394dbe0ff0370bdc1823a2b468adb04"
+    }
+  ],
+  "privacy": "aggregate anonymous metrics, public protocol and source only; no private signals/features/scores/models/mapping/thresholds"
+}

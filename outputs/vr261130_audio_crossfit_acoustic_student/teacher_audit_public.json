@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "12876b25e12c3a89a2fad7c6d3a1e9d7d08a1ced4eb37f737aac195b060e7af1",
+  "source_audit_sha256": "44b82eab8ff9b24fe1e15910ad355c3fc959ec84513a85b1774a365449f0f2fe",
+  "feature": "acoustic39,not CTCprobabilities forB3",
+  "query_Audio_reads": 0
+}

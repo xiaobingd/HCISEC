@@ -1,0 +1,41 @@
+{
+  "study": "direct_ACCstudent_acoustic_selection_test",
+  "seed42_initial": true,
+  "fit_words": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13,
+    14,
+    15
+  ],
+  "dev_words": [
+    16,
+    17,
+    33,
+    34
+  ],
+  "arms": {
+    "B0": "CE+.1SupCon",
+    "B1": "crossfitACCtop16->ACCtop8",
+    "B2": "sameTop16->CTCtop8",
+    "B3": "sameTop16->acoustic39top8",
+    "B4": "sameTop16->sameword_otheruser_permuted_acoustic39top8"
+  },
+  "reference": "3fixed8word references;eachbatch onlyreference-unseen4words;same frozen pool acrossgroups",
+  "training": "all5 freshidenticalinitialization;1000steps;batch80;CEscale16+.1crosswordSupCon+.1tripletMargin.2(exceptB0);AdamWlr.0003wd.01clip1;CPU4",
+  "controls": "same batches/positives/ties/eligibility/counts/weights;B4 preservesword and descriptor marginal,breaks identity",
+  "normalization": "student12fitwordonly;acoustic39 foldother8wordonly",
+  "dev": "197ACC-only windows;K4;4wordfolds;cosineandmargin separatelycalibrated beforequeries",
+  "gate": "B3 marginEER beats eachB0/B1/B2/B4 by>=.001,HTERdoesnotincrease;then42/43/44confirmation beforeformal",
+  "formal913query_read": false,
+  "no_user_word_filter": true,
+  "source_crossfit_protocol_sha256": "712f0ad9240e192cee5d938f5c32f59952ad31a6df028687e84c53461f03e9d4",
+  "data_sha256": "f47ef556aa86240948e9f76c59c8f2d1cb8053c6ce323c9cffdb3ec0d1eaad3f"
+}

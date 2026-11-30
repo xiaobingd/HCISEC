@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "seed": 44,
+  "matched_initialization_batches_positives_ties": true,
+  "models": 5,
+  "independent_selected_index_checks": 10240,
+  "predeclared_selection_check_steps": [
+    0,
+    99,
+    499,
+    999
+  ],
+  "B4_preservesword_and_breaksidentity": true,
+  "score_replay_max_error": 0.0,
+  "threshold_replay_max_error": 0.0,
+  "independent_metric_fields": 2400,
+  "independent_metric_max_error": 1.1102230246251565e-16,
+  "formal913_query_scores_read": 0
+}

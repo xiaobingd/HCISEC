@@ -1,0 +1,72 @@
+{
+  "status": "STOP",
+  "seed": 42,
+  "protocol_sha256": "56b988ea87098ed0cbaede105c62faafd6767547069bb1cb0b116158bb6d20f1",
+  "episodes_sha256": "d1b00a32ff7f3923151ab17b55d3baaedaf65a81ed0674c48f3af8f1dbaa2c2a",
+  "tasks": 1000,
+  "fold_tasks": [
+    334,
+    333,
+    333
+  ],
+  "fixed_negatives_per_query": 2,
+  "teacher_valid_user_candidate_counts": [
+    4000,
+    4000,
+    4000,
+    4000,
+    3676,
+    4000,
+    4000,
+    4000,
+    4000,
+    4000
+  ],
+  "C3_top2_overlap": {
+    "C1": 0.9670125,
+    "C2": 0.9650125,
+    "C4": 0.9638
+  },
+  "priority_fraction": {
+    "C1": 0.0,
+    "C2": 0.1489375,
+    "C3": 0.2228625,
+    "C4": 0.240025
+  },
+  "fallback_fraction": {
+    "C1": 1.0,
+    "C2": 0.8510625,
+    "C3": 0.7771375,
+    "C4": 0.7599750000000001
+  },
+  "teacher_positive_fraction": {
+    "C2": 0.4976083333333333,
+    "C3": 0.8459453737031548,
+    "C4": 0.893718618537115
+  },
+  "reference_top3_margin_violation_fraction": 0.21529166666666666,
+  "permutation": {
+    "global_derangement": true,
+    "sameword": true,
+    "recording_ordinal_rank_matching": true,
+    "cyclic_reuses": 70,
+    "donor_valid_fraction": 0.9967793880837359,
+    "source_valid_fraction": 0.998389694041868,
+    "private_mapping_public": false
+  },
+  "reference_checkpoint_sha256": [
+    "0413141dc537b69680f17ff40aaa74bd0a8b0a8427797ee62ee43c72a9888fda",
+    "0f41c71197e475545a34d8a2375883521dbb3f23c36340187b49d56a3de06049",
+    "d28ab1771ca93cfdf3439d55d87f4ae8a6d4d57f624dd533a72be2a7cf27151d"
+  ],
+  "reference_normalization_sha256": [
+    "9c3427ef7c084f46da5ac470a5d19ca771f72c9a9ed9739cebb349fbcb188905",
+    "b6f7388a4646e5d8d159d29676e725cadb322073df4a15f68f0b9ef02a70688a",
+    "5d182b37c7877f48796bd773ed546882e151c41ac5aa641377c3c777704807ae"
+  ],
+  "stop_reasons": [
+    "teacher_selection_not_distinct"
+  ],
+  "formal_query_scores_read": 0,
+  "query_Audio_reads": 0
+}
