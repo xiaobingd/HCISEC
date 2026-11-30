@@ -1,0 +1,24 @@
+# 交叉拟合参考＋真实发声声学审计
+
+只使用原12个训练词，预固定3个四词折。每个参考训练另外8词1000步，仅在未参与参考拟合的4词内构造同一空间的困难候选。主干仍为单192维ACC；不修改历史模型/结果。
+
+从120条训练Audio提取F0/周期性7维、50–490Hz幅度归一化低频谱32维及固定组合39维，比较词典/CTC内容描述与真实声学描述的跨词身份可分性和ACC错误互补性。不读原DEV及913查询Audio，不训练新蒸馏学生，不声称已有ACC增益。
+
+依赖numpy、scipy、torch、scikit-learn、threadpoolctl、pandas（旧验证模块）；需要现有私有原始Audio、回调时钟缓存、ACC缓存和v2私有描述/参考文件。缺少私有文件时不能复现真实数值。
+
+仓库根目录执行：
+
+```powershell
+python experiments/audio_crossfit_acoustic_audit_20261130/test_acoustics.py
+python experiments/audio_crossfit_acoustic_audit_20261130/test_scoring.py
+python experiments/audio_crossfit_acoustic_audit_20261130/train_references.py
+python experiments/audio_crossfit_acoustic_audit_20261130/extract_acoustics.py
+python experiments/audio_crossfit_acoustic_audit_20261130/analyze.py
+python experiments/audio_crossfit_acoustic_audit_20261130/complementarity.py
+python experiments/audio_crossfit_acoustic_audit_20261130/verify_replay.py
+python experiments/audio_crossfit_acoustic_audit_20261130/report.py
+```
+
+全部身份分数统一使用固定归约顺序float64点积，消除相同词典模板在float32GEMM不同SIMD列块上的舍入伪差；没有选择舍入精度或调参。阈值在所有任务评分前统一锁定。
+
+私有输出在outputs/vr261119_10x40_raw_acc/crossfit_acoustic_20261130/，公开方法、逐用户/词结果和哈希在outputs/vr261130_audio_crossfit_acoustic_audit/。不上传生物特征向量、原始数据、模型权重、阈值数值或逐样本分数。

@@ -1,0 +1,6 @@
+{
+  "reason": "float32GEMM gave tiny unequal scores for mathematically identical dictionary prototypes",
+  "fix": "fixed reductionorder float64dot applied identically to ALLgroups;no score rounding,tuned epsilon or model changes",
+  "original_float32_results_archived_privately": true,
+  "new_thresholds_relocked_before_replay": true
+}

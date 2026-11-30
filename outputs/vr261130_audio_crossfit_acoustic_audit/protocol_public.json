@@ -1,0 +1,79 @@
+{
+  "study": "crossfit_reference_and_true_acoustics_feasibility",
+  "source_instruction": "2026-11-30 user improvement image",
+  "fit_words": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13,
+    14,
+    15
+  ],
+  "heldout_training_word_folds": [
+    [
+      0,
+      10,
+      7,
+      13
+    ],
+    [
+      15,
+      4,
+      6,
+      2
+    ],
+    [
+      5,
+      14,
+      1,
+      11
+    ]
+  ],
+  "reference_seed": 42,
+  "reference_steps": 1000,
+  "reference_fit_words_per_fold": 8,
+  "reference": "single192ACC;CEscale16+.1crosswordSupCon;AdamWlr.0003wd.01clip1;CPU4;normalization8fitwordsonly",
+  "audit_batch": "1000episodes,roundrobin3folds;all4heldoutwords x10users x2windows;all comparisons within one reference space",
+  "shared_candidate": "differentidentity,including sameword;referenceTop16;secondaryTop8;sharedrandomties;positive samepersondifferentword",
+  "frozen_comparator": "previousv2 full12word B0 on same audit episodes;diagnostic only",
+  "acoustic": {
+    "source": "training12words microphone PCM only",
+    "sample_rate": 16000,
+    "frame_ms": 100,
+    "hop_ms": 20,
+    "nfft": 4096,
+    "F0_Hz": [
+      50,
+      500
+    ],
+    "F0_method": "normalized Hann-frame FFTautocorrelation,firstpeak>=.9maximum,parabolic interpolation",
+    "periodicity_threshold": 0.45,
+    "activity": "frame RMSdB>=record20thpercentile+6dB;trainingAudio descriptors only,never ACC window positioning",
+    "primary_lowfreq": "16equal bands50..490Hz;frame centeredlogratios removesgain;voicedframe median/IQR32dims",
+    "pitch": "logF0 median/IQR/p10/p90,periodicitymedian/IQR,voicedfraction7dims",
+    "primary_combined": "pitch7+lowfreq32",
+    "validity": "atleast3clockvalidvoicedframes per fixed3sec IMUwindow;retain everyACC window;invalid acoustic rows flagged",
+    "alignment": "reuse validated callbackclock mapping;no lagsearch;no physical-synchronization claim"
+  },
+  "Audio_identity_audit": "within each4word fold,rotate2wordsK4enroll,1cal,1query;feature preprocessing onlyother8words;Audio-onlydiagnostic not ACCauthentication gain",
+  "features": [
+    "dictionary391",
+    "CTC391",
+    "pitch7",
+    "lowfreq32",
+    "acoustic39"
+  ],
+  "analysis": "peruser EER/HTER/FAR/FRR/AUC;content matched query impostors;no usermean crossmodal alignment",
+  "scope": "only original12trainingwords;no originalDEV,registration,calibration,913queryAudio or scores;known10identities",
+  "stop": "no studenttraining this feasibility study;report whethercrossfit restoreshinge and acoustics add identity beyond wordcounts",
+  "data_sha256": "f47ef556aa86240948e9f76c59c8f2d1cb8053c6ce323c9cffdb3ec0d1eaad3f",
+  "previous_v2_descriptor_sha256": "87f05f58f7f5609781019ad0a3abbad13e5b7625a662db0756f1d3433a585b9e",
+  "private_data_uploaded": false,
+  "innovation1_changed": false
+}

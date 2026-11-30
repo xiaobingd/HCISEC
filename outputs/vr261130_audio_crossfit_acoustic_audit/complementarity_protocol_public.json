@@ -1,0 +1,10 @@
+{
+  "status": "LOCKED_BEFORE_PER_QUERY_ERROR_ANALYSIS",
+  "primary_feature": "acoustic39",
+  "control": "CTC391",
+  "score": "rawcosine strict winner margin>1e-6",
+  "question": "Audio separates correctidentity among ACCreference top1errors?",
+  "null": "1000 global registered-identity column permutations;preserve word/tasks/template/query scores;no model tuning",
+  "bootstrap": "10000 usercluster resamples;errorconditional ratio of totalcounts",
+  "scope": "original12fitword Audio-only diagnostic,not deployable Audioqueryfusion or transfer proof"
+}

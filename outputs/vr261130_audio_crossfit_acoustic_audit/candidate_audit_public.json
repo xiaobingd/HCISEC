@@ -1,0 +1,430 @@
+{
+  "status": "COMPLETE",
+  "batches": 1000,
+  "one_reference_space_per_batch": true,
+  "reference_fit_and_candidate_words_disjoint": true,
+  "same_initialization_for_references": true,
+  "reference_checkpoint_sha256": [
+    "0413141dc537b69680f17ff40aaa74bd0a8b0a8427797ee62ee43c72a9888fda",
+    "0f41c71197e475545a34d8a2375883521dbb3f23c36340187b49d56a3de06049",
+    "d28ab1771ca93cfdf3439d55d87f4ae8a6d4d57f624dd533a72be2a7cf27151d"
+  ],
+  "common_acoustic_eligible": 620,
+  "ACC_windows_retained": 621,
+  "per_user_anchors": [
+    {
+      "user": 1,
+      "valid_anchors": 8000
+    },
+    {
+      "user": 2,
+      "valid_anchors": 8000
+    },
+    {
+      "user": 3,
+      "valid_anchors": 8000
+    },
+    {
+      "user": 4,
+      "valid_anchors": 8000
+    },
+    {
+      "user": 5,
+      "valid_anchors": 7876
+    },
+    {
+      "user": 6,
+      "valid_anchors": 8000
+    },
+    {
+      "user": 7,
+      "valid_anchors": 8000
+    },
+    {
+      "user": 8,
+      "valid_anchors": 8000
+    },
+    {
+      "user": 9,
+      "valid_anchors": 8000
+    },
+    {
+      "user": 10,
+      "valid_anchors": 8000
+    }
+  ],
+  "incomplete_Top16_anchor_fraction": 0.0,
+  "acoustic_CTC_Top8_mean_overlap": 0.5627864125370979,
+  "summary": [
+    {
+      "feature": "ACC",
+      "selected_instances": 639008,
+      "crossfit_hinge_active_fraction": 0.522077970854825,
+      "memorized_full12_reference_active_fraction_same_pairs": 0.0,
+      "sameword_fraction": 0.26240516550653514,
+      "mean_crossfit_reference_negative_cosine": 0.5167691800858072,
+      "mean_crossfit_genuine_minus_negative_margin": 0.1270171574603885,
+      "per_user": [
+        {
+          "user": 1,
+          "selected": 64000,
+          "active": 40937
+        },
+        {
+          "user": 2,
+          "selected": 64000,
+          "active": 33912
+        },
+        {
+          "user": 3,
+          "selected": 64000,
+          "active": 37998
+        },
+        {
+          "user": 4,
+          "selected": 64000,
+          "active": 19304
+        },
+        {
+          "user": 5,
+          "selected": 63008,
+          "active": 57104
+        },
+        {
+          "user": 6,
+          "selected": 64000,
+          "active": 7922
+        },
+        {
+          "user": 7,
+          "selected": 64000,
+          "active": 18042
+        },
+        {
+          "user": 8,
+          "selected": 64000,
+          "active": 57515
+        },
+        {
+          "user": 9,
+          "selected": 64000,
+          "active": 27604
+        },
+        {
+          "user": 10,
+          "selected": 64000,
+          "active": 33274
+        }
+      ]
+    },
+    {
+      "feature": "dictionary391",
+      "selected_instances": 639008,
+      "crossfit_hinge_active_fraction": 0.4005474109870299,
+      "memorized_full12_reference_active_fraction_same_pairs": 0.0,
+      "sameword_fraction": 0.5214504356752967,
+      "mean_crossfit_reference_negative_cosine": 0.40561421930333263,
+      "mean_crossfit_genuine_minus_negative_margin": 0.23817211873984204,
+      "per_user": [
+        {
+          "user": 1,
+          "selected": 64000,
+          "active": 32063
+        },
+        {
+          "user": 2,
+          "selected": 64000,
+          "active": 25848
+        },
+        {
+          "user": 3,
+          "selected": 64000,
+          "active": 28972
+        },
+        {
+          "user": 4,
+          "selected": 64000,
+          "active": 12991
+        },
+        {
+          "user": 5,
+          "selected": 63008,
+          "active": 46437
+        },
+        {
+          "user": 6,
+          "selected": 64000,
+          "active": 4723
+        },
+        {
+          "user": 7,
+          "selected": 64000,
+          "active": 10835
+        },
+        {
+          "user": 8,
+          "selected": 64000,
+          "active": 51127
+        },
+        {
+          "user": 9,
+          "selected": 64000,
+          "active": 15187
+        },
+        {
+          "user": 10,
+          "selected": 64000,
+          "active": 27770
+        }
+      ]
+    },
+    {
+      "feature": "CTC391",
+      "selected_instances": 639008,
+      "crossfit_hinge_active_fraction": 0.40065069607892234,
+      "memorized_full12_reference_active_fraction_same_pairs": 0.0,
+      "sameword_fraction": 0.5213033326656318,
+      "mean_crossfit_reference_negative_cosine": 0.40578273891346006,
+      "mean_crossfit_genuine_minus_negative_margin": 0.23800359867601606,
+      "per_user": [
+        {
+          "user": 1,
+          "selected": 64000,
+          "active": 31951
+        },
+        {
+          "user": 2,
+          "selected": 64000,
+          "active": 26112
+        },
+        {
+          "user": 3,
+          "selected": 64000,
+          "active": 28797
+        },
+        {
+          "user": 4,
+          "selected": 64000,
+          "active": 13219
+        },
+        {
+          "user": 5,
+          "selected": 63008,
+          "active": 46259
+        },
+        {
+          "user": 6,
+          "selected": 64000,
+          "active": 4829
+        },
+        {
+          "user": 7,
+          "selected": 64000,
+          "active": 10770
+        },
+        {
+          "user": 8,
+          "selected": 64000,
+          "active": 51085
+        },
+        {
+          "user": 9,
+          "selected": 64000,
+          "active": 15069
+        },
+        {
+          "user": 10,
+          "selected": 64000,
+          "active": 27928
+        }
+      ]
+    },
+    {
+      "feature": "pitch7",
+      "selected_instances": 639008,
+      "crossfit_hinge_active_fraction": 0.3938370098652912,
+      "memorized_full12_reference_active_fraction_same_pairs": 0.0,
+      "sameword_fraction": 0.3150946467023887,
+      "mean_crossfit_reference_negative_cosine": 0.3997568868541283,
+      "mean_crossfit_genuine_minus_negative_margin": 0.2440294513263499,
+      "per_user": [
+        {
+          "user": 1,
+          "selected": 64000,
+          "active": 32553
+        },
+        {
+          "user": 2,
+          "selected": 64000,
+          "active": 25600
+        },
+        {
+          "user": 3,
+          "selected": 64000,
+          "active": 28214
+        },
+        {
+          "user": 4,
+          "selected": 64000,
+          "active": 13890
+        },
+        {
+          "user": 5,
+          "selected": 63008,
+          "active": 42888
+        },
+        {
+          "user": 6,
+          "selected": 64000,
+          "active": 4831
+        },
+        {
+          "user": 7,
+          "selected": 64000,
+          "active": 10313
+        },
+        {
+          "user": 8,
+          "selected": 64000,
+          "active": 51752
+        },
+        {
+          "user": 9,
+          "selected": 64000,
+          "active": 13863
+        },
+        {
+          "user": 10,
+          "selected": 64000,
+          "active": 27761
+        }
+      ]
+    },
+    {
+      "feature": "lowfreq32",
+      "selected_instances": 639008,
+      "crossfit_hinge_active_fraction": 0.4192827006860634,
+      "memorized_full12_reference_active_fraction_same_pairs": 0.0,
+      "sameword_fraction": 0.301558039961941,
+      "mean_crossfit_reference_negative_cosine": 0.4207766764666263,
+      "mean_crossfit_genuine_minus_negative_margin": 0.2230096618511554,
+      "per_user": [
+        {
+          "user": 1,
+          "selected": 64000,
+          "active": 32016
+        },
+        {
+          "user": 2,
+          "selected": 64000,
+          "active": 26849
+        },
+        {
+          "user": 3,
+          "selected": 64000,
+          "active": 30049
+        },
+        {
+          "user": 4,
+          "selected": 64000,
+          "active": 14438
+        },
+        {
+          "user": 5,
+          "selected": 63008,
+          "active": 47131
+        },
+        {
+          "user": 6,
+          "selected": 64000,
+          "active": 4757
+        },
+        {
+          "user": 7,
+          "selected": 64000,
+          "active": 11819
+        },
+        {
+          "user": 8,
+          "selected": 64000,
+          "active": 51673
+        },
+        {
+          "user": 9,
+          "selected": 64000,
+          "active": 20145
+        },
+        {
+          "user": 10,
+          "selected": 64000,
+          "active": 29048
+        }
+      ]
+    },
+    {
+      "feature": "acoustic39",
+      "selected_instances": 639008,
+      "crossfit_hinge_active_fraction": 0.41318105563623614,
+      "memorized_full12_reference_active_fraction_same_pairs": 0.0,
+      "sameword_fraction": 0.31497727727978364,
+      "mean_crossfit_reference_negative_cosine": 0.416203938020512,
+      "mean_crossfit_genuine_minus_negative_margin": 0.22758240096587806,
+      "per_user": [
+        {
+          "user": 1,
+          "selected": 64000,
+          "active": 32244
+        },
+        {
+          "user": 2,
+          "selected": 64000,
+          "active": 26748
+        },
+        {
+          "user": 3,
+          "selected": 64000,
+          "active": 29922
+        },
+        {
+          "user": 4,
+          "selected": 64000,
+          "active": 14298
+        },
+        {
+          "user": 5,
+          "selected": 63008,
+          "active": 45401
+        },
+        {
+          "user": 6,
+          "selected": 64000,
+          "active": 4799
+        },
+        {
+          "user": 7,
+          "selected": 64000,
+          "active": 11457
+        },
+        {
+          "user": 8,
+          "selected": 64000,
+          "active": 51666
+        },
+        {
+          "user": 9,
+          "selected": 64000,
+          "active": 18582
+        },
+        {
+          "user": 10,
+          "selected": 64000,
+          "active": 28909
+        }
+      ]
+    }
+  ],
+  "next_candidate_mechanically_feasible": true,
+  "all_feature_mappings_fit_other8words_only": true,
+  "originalDEV_and_formal_query_scores_read": 0,
+  "no_student_training_or_auth_gain_claim": true
+}

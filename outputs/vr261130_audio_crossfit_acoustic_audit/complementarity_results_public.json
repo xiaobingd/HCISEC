@@ -1,0 +1,220 @@
+{
+  "status": "COMPLETE_EXPLORATORY_DIAGNOSTIC",
+  "summary": {
+    "acoustic39": {
+      "ACC_rank_errors": 119,
+      "Audio_strictly_correct_on_ACC_errors": 52,
+      "conditional_correction_rate": 0.4369747899159664,
+      "usercluster_95CI": [
+        0.2833333333333333,
+        0.5352133388566693
+      ],
+      "identity_permutation_null_mean": 0.10073949579831933,
+      "identity_permutation_p": 0.000999000999000999,
+      "original_training_windows": 621,
+      "near_tie_windows": 0,
+      "null_permutations": 1000
+    },
+    "CTC391": {
+      "ACC_rank_errors": 119,
+      "Audio_strictly_correct_on_ACC_errors": 8,
+      "conditional_correction_rate": 0.06722689075630252,
+      "usercluster_95CI": [
+        0.0,
+        0.16260162601626016
+      ],
+      "identity_permutation_null_mean": 0.09742857142857142,
+      "identity_permutation_p": 0.7362637362637363,
+      "original_training_windows": 621,
+      "near_tie_windows": 0,
+      "null_permutations": 1000
+    }
+  },
+  "per_user": [
+    {
+      "feature": "acoustic39",
+      "user": 1,
+      "windows": 65,
+      "ACC_rank_errors": 12,
+      "Audio_corrects": 5,
+      "correction_rate": 0.4166666666666667,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "acoustic39",
+      "user": 2,
+      "windows": 52,
+      "ACC_rank_errors": 9,
+      "Audio_corrects": 2,
+      "correction_rate": 0.2222222222222222,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "acoustic39",
+      "user": 3,
+      "windows": 70,
+      "ACC_rank_errors": 13,
+      "Audio_corrects": 3,
+      "correction_rate": 0.23076923076923078,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "acoustic39",
+      "user": 4,
+      "windows": 54,
+      "ACC_rank_errors": 5,
+      "Audio_corrects": 2,
+      "correction_rate": 0.4,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "acoustic39",
+      "user": 5,
+      "windows": 67,
+      "ACC_rank_errors": 39,
+      "Audio_corrects": 23,
+      "correction_rate": 0.5897435897435898,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "acoustic39",
+      "user": 6,
+      "windows": 62,
+      "ACC_rank_errors": 1,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "acoustic39",
+      "user": 7,
+      "windows": 58,
+      "ACC_rank_errors": 1,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "acoustic39",
+      "user": 8,
+      "windows": 52,
+      "ACC_rank_errors": 27,
+      "Audio_corrects": 12,
+      "correction_rate": 0.4444444444444444,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "acoustic39",
+      "user": 9,
+      "windows": 88,
+      "ACC_rank_errors": 3,
+      "Audio_corrects": 3,
+      "correction_rate": 1.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "acoustic39",
+      "user": 10,
+      "windows": 53,
+      "ACC_rank_errors": 9,
+      "Audio_corrects": 2,
+      "correction_rate": 0.2222222222222222,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 1,
+      "windows": 65,
+      "ACC_rank_errors": 12,
+      "Audio_corrects": 4,
+      "correction_rate": 0.3333333333333333,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 2,
+      "windows": 52,
+      "ACC_rank_errors": 9,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 3,
+      "windows": 70,
+      "ACC_rank_errors": 13,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 4,
+      "windows": 54,
+      "ACC_rank_errors": 5,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 5,
+      "windows": 67,
+      "ACC_rank_errors": 39,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 6,
+      "windows": 62,
+      "ACC_rank_errors": 1,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 7,
+      "windows": 58,
+      "ACC_rank_errors": 1,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 8,
+      "windows": 52,
+      "ACC_rank_errors": 27,
+      "Audio_corrects": 4,
+      "correction_rate": 0.14814814814814814,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 9,
+      "windows": 88,
+      "ACC_rank_errors": 3,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    },
+    {
+      "feature": "CTC391",
+      "user": 10,
+      "windows": 53,
+      "ACC_rank_errors": 9,
+      "Audio_corrects": 0,
+      "correction_rate": 0.0,
+      "Audio_near_ties": 0
+    }
+  ],
+  "protocol_sha256": "38539a7048aea4f4b55f7876ee9d4902ba35081604c87622876beb33ab4c8da8",
+  "actual_ACC_authentication_improvement_tested": false,
+  "query_Audio_only_original_training_words": true,
+  "formal_query_Audio_reads": 0,
+  "interpretation": "complementary Audio identity decisions can exist without being inferable fromACC;not a studentdistillation result"
+}

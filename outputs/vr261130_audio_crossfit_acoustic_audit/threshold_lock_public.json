@@ -1,0 +1,25 @@
+{
+  "locked_unix": 1796035990.612907,
+  "threshold_count": 1440,
+  "task_count": 12,
+  "feature_groups": [
+    "dictionary391",
+    "CTC391",
+    "pitch7",
+    "lowfreq32",
+    "acoustic39",
+    "ACC192"
+  ],
+  "backends": [
+    "cosine",
+    "margin"
+  ],
+  "reference_sha256": {
+    "0": "0413141dc537b69680f17ff40aaa74bd0a8b0a8427797ee62ee43c72a9888fda",
+    "1": "0f41c71197e475545a34d8a2375883521dbb3f23c36340187b49d56a3de06049",
+    "2": "d28ab1771ca93cfdf3439d55d87f4ae8a6d4d57f624dd533a72be2a7cf27151d"
+  },
+  "lock_sha256": "2a9a581bd4ad9eafa00fb5ea37f6e51386ac7cd0c59816a84588d894b233fa79",
+  "authentication_query_scores_computed_before_lock": 0,
+  "original_developer_or913query_Audio_reads": 0
+}

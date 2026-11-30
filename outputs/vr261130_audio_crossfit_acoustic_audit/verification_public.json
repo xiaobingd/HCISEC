@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "references": 3,
+  "all_reference_normalizations_and_training_words_exclude_heldout4": true,
+  "reference_embedding_max_replay_error": 0.0,
+  "candidate_batches_replayed": 1000,
+  "independent_candidate_selected_instances": 3834048,
+  "independent_active_counts": {
+    "ACC": 333612,
+    "dictionary391": 255953,
+    "CTC391": 256019,
+    "pitch7": 251665,
+    "lowfreq32": 267925,
+    "acoustic39": 264026
+  },
+  "no_cross_reference_space_similarity": true,
+  "feature_preprocessing_only_other8words": true,
+  "score_replay_max_error": 0.0,
+  "threshold_replay_max_error": 0.0,
+  "independent_metric_fields": 8640,
+  "independent_metric_max_error": 1.1102230246251565e-16,
+  "dictionary_chance_control_exact": true,
+  "originalDEV_and913query_Audio_reads": 0,
+  "no_ACCstudent_distillation_training": true,
+  "protocol_sha256": "26852500f59b5f11b64f24d9c0e6fe9e5b6752cd407bb0784870810ed6177885"
+}
