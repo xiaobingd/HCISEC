@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "51490c12f96b58a01b1cc3e089c2fb2130b61e4d7f16ce71009c8accd0d56e8a",
+  "windows": 621,
+  "valid_targets": 620,
+  "folds": [
+    {
+      "fold": 0,
+      "train_words": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        11,
+        14,
+        15
+      ],
+      "heldout_words": [
+        0,
+        10,
+        7,
+        13
+      ],
+      "training_windows": 422,
+      "valid_training_targets": 421,
+      "valid_heldout_targets": 199,
+      "excluded_singletons_common_mask": 0,
+      "eachuser_train_valid": [
+        44,
+        36,
+        47,
+        37,
+        43,
+        41,
+        40,
+        35,
+        62,
+        36
+      ],
+      "eachuser_heldout_valid": [
+        21,
+        16,
+        23,
+        17,
+        23,
+        21,
+        18,
+        17,
+        26,
+        17
+      ],
+      "target_cache_sha256": "1fe71c8dabff2b9112793b75bc7bcf2d6cb9aa95f352dfee96f254205959b0a9",
+      "reference_sha256": "0413141dc537b69680f17ff40aaa74bd0a8b0a8427797ee62ee43c72a9888fda",
+      "normalization_sha256": "9c3427ef7c084f46da5ac470a5d19ca771f72c9a9ed9739cebb349fbcb188905",
+      "P4_sameword_differentuser_bijection": true,
+      "P5_sameusersameword_derangement": true
+    },
+    {
+      "fold": 1,
+      "train_words": [
+        0,
+        1,
+        5,
+        7,
+        10,
+        11,
+        13,
+        14
+      ],
+      "heldout_words": [
+        15,
+        4,
+        6,
+        2
+      ],
+      "training_windows": 403,
+      "valid_training_targets": 402,
+      "valid_heldout_targets": 218,
+      "excluded_singletons_common_mask": 0,
+      "eachuser_train_valid": [
+        42,
+        35,
+        45,
+        35,
+        43,
+        40,
+        38,
+        34,
+        55,
+        35
+      ],
+      "eachuser_heldout_valid": [
+        23,
+        17,
+        25,
+        19,
+        23,
+        22,
+        20,
+        18,
+        33,
+        18
+      ],
+      "target_cache_sha256": "ce001c4765d38e3dfca76ba8f5e51e26ccd31fa8b0bead02b41aaacee1cb86f1",
+      "reference_sha256": "0f41c71197e475545a34d8a2375883521dbb3f23c36340187b49d56a3de06049",
+      "normalization_sha256": "b6f7388a4646e5d8d159d29676e725cadb322073df4a15f68f0b9ef02a70688a",
+      "P4_sameword_differentuser_bijection": true,
+      "P5_sameusersameword_derangement": true
+    },
+    {
+      "fold": 2,
+      "train_words": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        10,
+        13,
+        15
+      ],
+      "heldout_words": [
+        5,
+        14,
+        1,
+        11
+      ],
+      "training_windows": 417,
+      "valid_training_targets": 417,
+      "valid_heldout_targets": 203,
+      "excluded_singletons_common_mask": 0,
+      "eachuser_train_valid": [
+        44,
+        33,
+        48,
+        36,
+        46,
+        43,
+        38,
+        35,
+        59,
+        35
+      ],
+      "eachuser_heldout_valid": [
+        21,
+        19,
+        22,
+        18,
+        20,
+        19,
+        20,
+        17,
+        29,
+        18
+      ],
+      "target_cache_sha256": "607a532a6371bd8984427be4722732a61bb3f19e204d85ada35104093a8158fe",
+      "reference_sha256": "d28ab1771ca93cfdf3439d55d87f4ae8a6d4d57f624dd533a72be2a7cf27151d",
+      "normalization_sha256": "5d182b37c7877f48796bd773ed546882e151c41ac5aa641377c3c777704807ae",
+      "P4_sameword_differentuser_bijection": true,
+      "P5_sameusersameword_derangement": true
+    }
+  ],
+  "query_Audio_reads": 0,
+  "formal_query_scores_read": 0,
+  "all_authentication_windows_retained": true
+}

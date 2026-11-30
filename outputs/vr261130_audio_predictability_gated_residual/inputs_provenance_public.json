@@ -1,0 +1,26 @@
+{
+  "reused_cache_verified": true,
+  "source_acoustic_audit_sha256": "3eaec10ad668ef5676c63ccbd92458fb450c13fa00ce8c6c990a550525064579",
+  "source_extraction_code_sha256": "db07e6f509dea7d9066c8a85a9d7f033ae7cffd3c84964f6045736b008c1f2b1",
+  "source_mechanism_protocol_sha256": "712f0ad9240e192cee5d938f5c32f59952ad31a6df028687e84c53461f03e9d4",
+  "clock_nominal_rates": [
+    44100
+  ],
+  "header_rates": [
+    48000
+  ],
+  "sample_rate_after_resampling": 16000,
+  "frame_ms": 100,
+  "hop_ms": 20,
+  "F0_Hz": [
+    50,
+    500
+  ],
+  "low_frequency_Hz": [
+    50,
+    490
+  ],
+  "physical_synchronization_independently_verified": false,
+  "new_raw_Audio_reads": 0,
+  "source_raw_Audio_record_count": 120
+}

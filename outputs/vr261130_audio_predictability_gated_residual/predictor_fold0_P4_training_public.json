@@ -1,0 +1,54 @@
+{
+  "arm": "P4",
+  "fold": 0,
+  "steps": 500,
+  "seed": 42,
+  "parameters": 82727,
+  "initial_sha256": "614f30214f557b2e2264a2b1430d9953d60d87cb68120f75940957c2ea9e924e",
+  "batch_sha256": "1bd4ee4c622332d42d94e5a0f06261c4d86c9800f6e943a3ebfe7e72b8dfd5e6",
+  "checkpoint_sha256": "115bf9f1a1575a8cab3c259078b0c8b3e8ee287154c45f24f29407c54c514b90",
+  "target_cache_sha256": "1fe71c8dabff2b9112793b75bc7bcf2d6cb9aa95f352dfee96f254205959b0a9",
+  "trace": [
+    {
+      "step": 100,
+      "Huber": 0.4475587010383606,
+      "MSE": 1.1386257410049438,
+      "gradient_norm_before_clip": 0.06944048404693604,
+      "output_variance": 0.0004598109517246485,
+      "elapsed_s": 5.2234679000102915
+    },
+    {
+      "step": 200,
+      "Huber": 0.4192626476287842,
+      "MSE": 1.006975531578064,
+      "gradient_norm_before_clip": 0.19033388793468475,
+      "output_variance": 0.014188087545335293,
+      "elapsed_s": 11.736333500011824
+    },
+    {
+      "step": 300,
+      "Huber": 0.3211018443107605,
+      "MSE": 0.7996132373809814,
+      "gradient_norm_before_clip": 0.23961141705513,
+      "output_variance": 0.07101517170667648,
+      "elapsed_s": 17.568716100009624
+    },
+    {
+      "step": 400,
+      "Huber": 0.30132973194122314,
+      "MSE": 0.7364240884780884,
+      "gradient_norm_before_clip": 0.3764263391494751,
+      "output_variance": 0.13242962956428528,
+      "elapsed_s": 23.270222400024068
+    },
+    {
+      "step": 500,
+      "Huber": 0.2982404828071594,
+      "MSE": 0.9252098798751831,
+      "gradient_norm_before_clip": 0.375198096036911,
+      "output_variance": 0.18652744591236115,
+      "elapsed_s": 29.436856299987994
+    }
+  ],
+  "query_Audio_reads": 0
+}

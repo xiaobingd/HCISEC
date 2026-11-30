@@ -1,0 +1,64 @@
+{
+  "stage_A_passed": false,
+  "checks": [
+    {
+      "control": "P0",
+      "metric": "prediction_MSE",
+      "required_relative_reduction": 0.05,
+      "relative_reduction": 0.1450387067914103,
+      "passed": true
+    },
+    {
+      "control": "P4",
+      "metric": "prediction_MSE",
+      "required_relative_reduction": 0.05,
+      "relative_reduction": 0.2410495684455719,
+      "passed": true
+    },
+    {
+      "control": "ACC192",
+      "metric": "EER",
+      "improvement": 0.00527498270320944,
+      "passed": true
+    },
+    {
+      "control": "ACC192",
+      "metric": "HTER",
+      "improvement": 0.0024669685627124877,
+      "passed": true
+    },
+    {
+      "control": "P2_fusion",
+      "metric": "EER",
+      "improvement": 0.005992478021019779,
+      "passed": true
+    },
+    {
+      "control": "P2_fusion",
+      "metric": "HTER",
+      "improvement": -0.0013685835866932283,
+      "passed": false
+    },
+    {
+      "control": "P4_fusion",
+      "metric": "EER",
+      "improvement": 0.0094063918037144,
+      "passed": true
+    },
+    {
+      "control": "P4_fusion",
+      "metric": "HTER",
+      "improvement": 0.0035337295864886487,
+      "passed": true
+    },
+    {
+      "metric": "all_users_valid_coverage_and_source_isolation",
+      "passed": true
+    }
+  ],
+  "stage_B_allowed": false,
+  "trained_stage_B_arms": [],
+  "formal_allowed": false,
+  "seed": 42,
+  "word_folds_not_independent_seeds": true
+}

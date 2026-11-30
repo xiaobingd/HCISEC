@@ -1,0 +1,26 @@
+{
+  "locked_unix": 1796052765.5089636,
+  "threshold_count": 2400,
+  "features": [
+    "ACC192",
+    "Audio39",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P2_fusion",
+    "P3_fusion",
+    "P4_fusion",
+    "P5_fusion"
+  ],
+  "tasks": 12,
+  "prediction_sha256": {
+    "0": "fff792837242ad561984d94263733496e6a04304cc297cdd245dd51dd4778ac0",
+    "1": "dc210b36f4d7906e381d7b194837a12333b63535b78c04db210f293f6b0af92d",
+    "2": "da5d9d87de99f023bce717a2bc7cc91c4cc170bc28bb5951ca82f97e99580595"
+  },
+  "lock_sha256": "e760e8d4f67d889e05fb2b276800dfad6db83dcaa06875d449f80bf356b33ed7",
+  "authentication_query_scores_computed_before_lock": 0,
+  "query_Audio_used_for_deployed_features": false,
+  "Audio39_offline_upper_reference_only": true
+}
