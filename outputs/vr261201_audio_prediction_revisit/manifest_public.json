@@ -1,0 +1,500 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/context.py",
+      "bytes": 3173,
+      "sha256": "7ef031c39038cbf821c71ab445eb6e8701fa75cada937a507abcbaaac767076b"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/evaluate_predictability.py",
+      "bytes": 4754,
+      "sha256": "0020743e1d5b50838947315ce42ebfa0e4a9c570dcde95afa749bca6d25c666a"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/evaluate_predicted_fusion.py",
+      "bytes": 6517,
+      "sha256": "c4a4ad1de5cab977641a6a63e17cd8d4e038e1c0ac5766bfb2524de9d626258c"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/finalize.py",
+      "bytes": 10036,
+      "sha256": "63deb89c060cda2c5c36b52f29152c2934a628344d35ffef833483bec087ad25"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/initialize.py",
+      "bytes": 1556,
+      "sha256": "2e395afc3bfeecf13a6646c64e01db554db31f98425b589a224c434117f37432"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/objective.py",
+      "bytes": 930,
+      "sha256": "4cb731a14432402e2af37df412b525ec379a86b01024e323fc49f0cdb2b59512"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/README.md",
+      "bytes": 1320,
+      "sha256": "b885507f8f64181835600cfe7f10d268e46f11592d7896456164f5f1005d4cd0"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/run.ps1",
+      "bytes": 392,
+      "sha256": "74a63d316f2895d17fb479ebfcf8bcc8733bd5088ad21958d182015b2620ff9c"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/statistics.py",
+      "bytes": 1186,
+      "sha256": "bd0b5cd217b84ed5a7bc70e0afe6ea727e584e089c73a870fa5fa5332c1d3755"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/test_objective.py",
+      "bytes": 1688,
+      "sha256": "542c30a83123919bceded42491c0e221683f239f76ad3e0ec2d0f384399bbacf"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/train_predictors.py",
+      "bytes": 3057,
+      "sha256": "3609d27200139ccec1fef5e8112c9c188db4cb8d7bf4cc1bfdadffbb615c4c94"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/verify_replay.py",
+      "bytes": 10070,
+      "sha256": "250ca7a9d1ed93e332164ab58a2ff7073a95a1b5dd7bec9dac713b84d322620b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/protocol_public.json",
+      "bytes": 805,
+      "sha256": "527fce00a8ac1b629caad45883aa50859a98335a8e8e556189c6b2625c5f469d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/report.md",
+      "bytes": 5821,
+      "sha256": "b4a5594e93403adf2337e875a702643483702b533f19551617af7d951eed5960"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predicted_fusion_public.json",
+      "bytes": 1130804,
+      "sha256": "97a81a8672af037b47ca451ff3a3ac582fdfdd64c20a73df4b662cd1b33ae75f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/prediction_results_public.json",
+      "bytes": 666381,
+      "sha256": "40d665725cd3af201ab21febab8760307c8764c0b138f36db49f693ba5da70b4"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold0_P2_training_public.json",
+      "bytes": 1563,
+      "sha256": "edb07e946db83517c11ae1498ab928168486e5b2038ed68ad0df195593ee19be"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold0_P3_training_public.json",
+      "bytes": 1562,
+      "sha256": "967165327a3f979dd6d2bed08dda6d1af4f22f21dce9c32f7cb5fe6fc0675f80"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold0_P4_training_public.json",
+      "bytes": 1560,
+      "sha256": "9e75f1c42d153dad83006c91188f503b36d396380e72f21a70c28abc6d78ae4e"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold0_P5_training_public.json",
+      "bytes": 1561,
+      "sha256": "fc56b580973fc121969b16a34982cf11d792508335b666a43b8068d4ffabbcf1"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold0_W3_training_public.json",
+      "bytes": 1341,
+      "sha256": "7090d2ef33287b58a92a47562ed6b11b5a0862c49d0c7e4615adad37c9047196"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold0_W4_training_public.json",
+      "bytes": 1346,
+      "sha256": "c8a23d9470e367c546d80db456e7878e7df572d8326eaf0d98e84d7f0619aeeb"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold0_W5_training_public.json",
+      "bytes": 1346,
+      "sha256": "f5ca0257e657359c5bc3597b25c783ecd75407fe771c224910556bc8213bde71"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold1_P2_training_public.json",
+      "bytes": 1562,
+      "sha256": "cb0ee618acf3b38d67f0bad3b7bfebfd3fa216b7f6bf148072546f1758c78f67"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold1_P3_training_public.json",
+      "bytes": 1559,
+      "sha256": "f6c911ee93a8ddf8a326f2fb004374eaf9ed39e120b4116049dce8340e3c17cc"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold1_P4_training_public.json",
+      "bytes": 1559,
+      "sha256": "a77963700fd1e424c3c60fd1865b31f4abe0fe22f9bd7bb152f8f9543fd3eb9d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold1_P5_training_public.json",
+      "bytes": 1557,
+      "sha256": "33525f06d7191d8b6ae7b054f05902dd54d6d9eedc6849b670e4299b953adac1"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold1_W3_training_public.json",
+      "bytes": 1339,
+      "sha256": "cabb05e663fac1d28e24db6dcc54128fc3ddf962cf4b7d8b2d7c01c401ce2558"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold1_W4_training_public.json",
+      "bytes": 1339,
+      "sha256": "28e783854502082693a65d72786bce83c570cfc756e141d60e402f537bb26d89"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold1_W5_training_public.json",
+      "bytes": 1338,
+      "sha256": "c10fa459bccc1a12d67bf04c483a49fb9b50184e396f887858e1e11d6554fe0f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold2_P2_training_public.json",
+      "bytes": 1565,
+      "sha256": "47c255a8416dfa3a6921318aadcbdaa6b1e3eeae1675571a24d02f23f7a14e9b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold2_P3_training_public.json",
+      "bytes": 1555,
+      "sha256": "5052d0b4f4bac863f70d03be2b2d20448df7f49bb0031cec6dd2f1292d1ca4c4"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold2_P4_training_public.json",
+      "bytes": 1559,
+      "sha256": "5cb3eb4bb22197fcddeb88e17361c34926539a989c70a81242f8025e59fc35d2"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold2_P5_training_public.json",
+      "bytes": 1554,
+      "sha256": "64b9aa0b76bdc6c271fa8d260df4157ffbde62463670fb14429b5011c9818c37"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold2_W3_training_public.json",
+      "bytes": 1337,
+      "sha256": "6dfb55a09b044fced0464ea26461a77bbf64198de3dba42e3559b5cd4f717cff"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold2_W4_training_public.json",
+      "bytes": 1346,
+      "sha256": "cf5d576942102fb88cb5bfa9ae55875ce16ad1a7135adfa9bf9327acd7f0f133"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/predictor_fold2_W5_training_public.json",
+      "bytes": 1345,
+      "sha256": "cb53468ae0ae929f1f1c95f4030222516d30401d12b9914b47611a54dacf293e"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/protocol_public.json",
+      "bytes": 2073,
+      "sha256": "901d5cc65f96f71d329a8765fbc506e1a029323e7576739c47d41c5e40fdc369"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/stage_a_gate_public.json",
+      "bytes": 1022,
+      "sha256": "00157b618988cd1aa54081d682754534addadad6c4a42d4c9e086d995e927d0e"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/target_audit_public.json",
+      "bytes": 2237,
+      "sha256": "bc25d0f93df99efff433bbf4d353dac6fb81a6edea50ca7161b3dc8651013c66"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/threshold_lock_public.json",
+      "bytes": 679,
+      "sha256": "318d25227c8077fca837796a1fc7819ead3a1d189e41675f0d77557a6fab6209"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed42/verification_public.json",
+      "bytes": 812,
+      "sha256": "11e56396205baad1224dd2c81107e3f87916f6f9624f42ef7b5bddcd3698680b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predicted_fusion_public.json",
+      "bytes": 1130806,
+      "sha256": "f385475f3f8cd6a508f76bb2e4383dc0e0db0581ca362a5dd93a2fb16ac77659"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/prediction_results_public.json",
+      "bytes": 666406,
+      "sha256": "420c1f13f65f90cd542f7f080d22e5da94627bdecd05ad3a3a2a2fc980d58a0c"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold0_P2_training_public.json",
+      "bytes": 1349,
+      "sha256": "3d63bea07a8b4acc18baa2d7164f32e6b025b39e91a3624af85eca1812e474bc"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold0_P3_training_public.json",
+      "bytes": 1334,
+      "sha256": "7600a6b6fa068bca92b9e23e46959a53b8b5373b6abec8616b1c5bd991e9a975"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold0_P4_training_public.json",
+      "bytes": 1347,
+      "sha256": "6284fa0995c4bbbedb029d7dca53aee8349199a261e18e4021351e815c237226"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold0_P5_training_public.json",
+      "bytes": 1343,
+      "sha256": "a2b7594418dea9d38f4f14a65efcad3ac87bb2e8dd22e3d38926e109dd1ccf70"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold0_W3_training_public.json",
+      "bytes": 1338,
+      "sha256": "508622c918a88cc4ee785884db52e916809b175d29aca13e74a26b1e887197b0"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold0_W4_training_public.json",
+      "bytes": 1346,
+      "sha256": "fdd257e322020b0bae925e2ebcc0bf95e2cf53a25fb1a648923402ac5f660303"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold0_W5_training_public.json",
+      "bytes": 1339,
+      "sha256": "3853f250cd7709c6bd248871b4cf2a6879725931195dfc107717b2e02b62855f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold1_P2_training_public.json",
+      "bytes": 1345,
+      "sha256": "a3db3e40d5a09ea85467fad2855432cc3cc824eae44a1e2ae8a3426480317c6f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold1_P3_training_public.json",
+      "bytes": 1339,
+      "sha256": "8ded3b1012c5a1df95c9e443d1ac43bc1775563c2be17e986a3e9bb910126be3"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold1_P4_training_public.json",
+      "bytes": 1346,
+      "sha256": "1821ed020d5686730e762f6b2d1167c940b6f57f592915348a8f2929c7b84b4f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold1_P5_training_public.json",
+      "bytes": 1344,
+      "sha256": "a7c21f55d7e021fd75ff62ab58c28507f6838d3a7b06a19a32261e033e1dc167"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold1_W3_training_public.json",
+      "bytes": 1337,
+      "sha256": "64f5f094a1e14c860651f33cd338042c10e315275c1dcb338584f2d6947d56f5"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold1_W4_training_public.json",
+      "bytes": 1344,
+      "sha256": "2d448f2427796f9d4611044508f54f374d7299a223c904dff2dd4c7d665e3054"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold1_W5_training_public.json",
+      "bytes": 1342,
+      "sha256": "32f2f0a5a3c32fafb05ae1ca19725be31707a2a01619476207342ab8b785c118"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold2_P2_training_public.json",
+      "bytes": 1346,
+      "sha256": "29e2f0c3f1c183958355ad2a77cfcd8a9a9a0765b45621a0a487336bad409523"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold2_P3_training_public.json",
+      "bytes": 1341,
+      "sha256": "22eb57253efc2d4a147efd74afdc4bb1add9575fd548140c6ef46e6f65449b3b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold2_P4_training_public.json",
+      "bytes": 1338,
+      "sha256": "9445881179245d51e55bc04d3897273f9cc619846405e4d7d7b1338adfa2c928"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold2_P5_training_public.json",
+      "bytes": 1338,
+      "sha256": "d29cae111e15677e70e82549471dec23d121de38610b1fff208baac8a200a6e4"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold2_W3_training_public.json",
+      "bytes": 1339,
+      "sha256": "da43cfbc76f084dcfa446361e8456724ee3214b450cb603ace5f6726fc33761b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold2_W4_training_public.json",
+      "bytes": 1350,
+      "sha256": "1aeeadcbdbdeb1306f16eb55c881f1ac5a5ce923fc5cd359e258ea640acfa39a"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/predictor_fold2_W5_training_public.json",
+      "bytes": 1340,
+      "sha256": "4b6df5042368c82282339ec71fdc3f886895b5d9e35b3c64ebd1e7ba3925006d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/protocol_public.json",
+      "bytes": 2073,
+      "sha256": "296f6f5c9791015be9548af3149bfbe53e56866b3e504f5ecd4fbc1e632e773f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/stage_a_gate_public.json",
+      "bytes": 1025,
+      "sha256": "5f0bf7161f2413fe93212b2a3dd1c9bde535ccdae9cbe493e4388d7f74128191"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/target_audit_public.json",
+      "bytes": 2237,
+      "sha256": "9069f46cad38cd7c4bc0fb822c3028c108bab5d269dd73bc152f9c5bd24cc0b4"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/threshold_lock_public.json",
+      "bytes": 678,
+      "sha256": "3585fb04c09f8e2635798c73eeedefd1fd1e5b32928b186fdc313dfed3dd397e"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed43/verification_public.json",
+      "bytes": 812,
+      "sha256": "7faf1d712dfb9e3844abf2ab25ea088eefd34279f79e50136636946b46dc1afe"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predicted_fusion_public.json",
+      "bytes": 1131268,
+      "sha256": "3e2fe338ed33ef44566bd6477c42b09e33666ac6b76e90cff5a642727b4d739f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/prediction_results_public.json",
+      "bytes": 666290,
+      "sha256": "756456df1be78b85ea0366fd57afcea5773f523630d8580514a7318d560d899b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold0_P2_training_public.json",
+      "bytes": 1343,
+      "sha256": "2cb476259efb851b57620123c72cd74bfd41342d8abb74f1195d7dcc58e507e8"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold0_P3_training_public.json",
+      "bytes": 1342,
+      "sha256": "474c34dcdbef1fcd1711a68132b1c27b77ee938ce2d502f58b2484e9a9baf4b6"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold0_P4_training_public.json",
+      "bytes": 1351,
+      "sha256": "2f1232b683bb1eed08aed44b064e44c8e7de0de4ba8e2ebfd9dc6f9c9cc03b7c"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold0_P5_training_public.json",
+      "bytes": 1342,
+      "sha256": "6209725a3a5b352554220fa19fb97414256830073b709976bb4c4c926c1c6b3d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold0_W3_training_public.json",
+      "bytes": 1341,
+      "sha256": "3fdc526419dd05d9d369294e7d87220c8aaaef585d8a76eb5010a3e1c51f196d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold0_W4_training_public.json",
+      "bytes": 1348,
+      "sha256": "377b50a4d221c7b428546a4f5553f981799a036ca172d5c06affe4c1cad25989"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold0_W5_training_public.json",
+      "bytes": 1337,
+      "sha256": "57faa852235adebfe881abce596ac31f26504771a806e38d2e3559d740bd6f90"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold1_P2_training_public.json",
+      "bytes": 1351,
+      "sha256": "37e6e50908649acdb6d4cbe2fab53ac0d3ad0581a1a22ae55b8717ef27b4f3e0"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold1_P3_training_public.json",
+      "bytes": 1341,
+      "sha256": "fe47275bce33a9eaa4e9a89cd6d1cb0fca327b2a207184e1a628fa463a9356b8"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold1_P4_training_public.json",
+      "bytes": 1338,
+      "sha256": "881e037de1ca8c78e7d882aaab7da67bf9dece6b6098038bbc2b36eea6c90d2c"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold1_P5_training_public.json",
+      "bytes": 1341,
+      "sha256": "a2cdba285d242c8d3603fa097caa584f95fc248085d2a2c8a1f824103c700133"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold1_W3_training_public.json",
+      "bytes": 1339,
+      "sha256": "f1a7b4e89ed6d31ab751797662b49da8f35193539e6b74ecee98802b7cfbe8d8"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold1_W4_training_public.json",
+      "bytes": 1340,
+      "sha256": "1cfb14ae646619564e87722ca36b14414c17f9d1e1e065b76e932654f4b4fc96"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold1_W5_training_public.json",
+      "bytes": 1342,
+      "sha256": "48d1e3e0f61b54a18482822185b1082a81e3fefc4473f353f4c65ad549fa32c8"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold2_P2_training_public.json",
+      "bytes": 1346,
+      "sha256": "0f1cf8394910ff7e96f3b7e6e37168e6715be23f4b3e4a2d4375f7f0e32415f5"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold2_P3_training_public.json",
+      "bytes": 1336,
+      "sha256": "18a3da6a9ebc68aa6e2b3403906a11f2e2c9cc9844c5e03abf036443b66f9b78"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold2_P4_training_public.json",
+      "bytes": 1342,
+      "sha256": "53db4ce1950037c6f05ff9705269e1fed99d6cab173e5bfea7ed460b4513a4fe"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold2_P5_training_public.json",
+      "bytes": 1337,
+      "sha256": "c9a4b11347b48e6c85efb6c9aff54a934502691d595db822a7ee831ed5395243"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold2_W3_training_public.json",
+      "bytes": 1346,
+      "sha256": "2ac33984c5ffa5edc3c9d88584f2aa37fbd4af1c437cdd31822cfe4d7c0557d3"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold2_W4_training_public.json",
+      "bytes": 1347,
+      "sha256": "dd98792068f75b746061c0f5e845579a8269e145039cf47f343a185f55d350ec"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/predictor_fold2_W5_training_public.json",
+      "bytes": 1341,
+      "sha256": "231e5d3ad6d5ec957c94686a2338e8a697ad18d7c1aa78d18a23a5993b824ff8"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/protocol_public.json",
+      "bytes": 2073,
+      "sha256": "2a438e0996705b0408a96e0422d6b9871f2a5cb16420b1c37207b70a1df58863"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/stage_a_gate_public.json",
+      "bytes": 1021,
+      "sha256": "5d79a30dd76fb708fa3cdb000730abd0458e7edea5aaf65ec50c8ada8a050508"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/target_audit_public.json",
+      "bytes": 2237,
+      "sha256": "e14bc16ad699c05cc5a8a6815caf00f842c3b6ddf9e308a05b9d2561ded356df"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/threshold_lock_public.json",
+      "bytes": 679,
+      "sha256": "970debd6ac59a28a5b95eb6b1b0dc4f6a58a6078793fcc0bfb2e929f63b89850"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/seed44/verification_public.json",
+      "bytes": 812,
+      "sha256": "11e56396205baad1224dd2c81107e3f87916f6f9624f42ef7b5bddcd3698680b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/summary_public.json",
+      "bytes": 68013,
+      "sha256": "b895333a76f729068865ffae356d81a34b6ad492a9bf1be8c704ecacded29da7"
+    }
+  ],
+  "privacy": "anonymous aggregates and code only; no private signal, vector, mapping, model, score or threshold values"
+}
