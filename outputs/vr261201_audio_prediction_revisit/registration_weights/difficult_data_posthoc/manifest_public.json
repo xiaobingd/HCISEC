@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/audit_difficult_data.py",
+      "sha256": "d5e76071a58a46bc9ede884c3576b57546210e5bef5db21ac3323e96d1c883ec"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/difficult_data_posthoc/protocol_public.json",
+      "sha256": "a956dc0480b81134fd3fbbad29b0d6aaf6f2f802561aedad94b1868909926cd8"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/difficult_data_posthoc/threshold_lock_public.json",
+      "sha256": "ac079aa334ec77fedd1229de237f25d251acf0b3b87d1bdf51190f35f0fe6ab6"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/difficult_data_posthoc/results_public.json",
+      "sha256": "d65cc0385d8fc86f3208f0215738431be54932f1b9c4227010ec87a7115baf6d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/difficult_data_posthoc/report.md",
+      "sha256": "de41782390a0a78d396ee338f701e73af31318c183fd88d9acf118f5f63b2e26"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/difficult_data/protocol_public.json",
+      "sha256": "29fabbcde01a37c47a39104fb82a2a6d9b5e96874aa5e5cdee73017b38d4f92d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/difficult_data/threshold_lock_public.json",
+      "sha256": "4e1f670170a49bfd470c2238ebf87df3ba7a35952b8a90c4fa91edcfa3f6b374"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/difficult_data/results_public.json",
+      "sha256": "2c635aa5ff4c1eca8700b62164d74c594d138a6a037b7256e59dbed924eddb0e"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/difficult_data/report.md",
+      "sha256": "4fe2317b3b7a04180a730ab6596277b645d89eb3b9f8274e326d20b6757a2911"
+    }
+  ]
+}

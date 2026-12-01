@@ -1,0 +1,32 @@
+{
+  "seed": [
+    42,
+    43,
+    44
+  ],
+  "folds": [
+    [
+      0,
+      10,
+      7,
+      13
+    ],
+    [
+      15,
+      4,
+      6,
+      2
+    ],
+    [
+      5,
+      14,
+      1,
+      11
+    ]
+  ],
+  "registration": "2 words x first 3 windows, or best 3 of first 4 by mean same-word ACC192 cosine",
+  "restricted": "exclude one identity per word rotation by lowest median own ACC margin on calibration, with earlier anon ID breaking ties",
+  "restricted_scope": "remove identity from roster, calibration and queries. Original training unchanged.",
+  "threshold": "pooled impostor 95th percentile higher and nextafter, separate by roster and method",
+  "held_words": "historical exploratory, no formal 913 queries, no Audio at evaluation"
+}
