@@ -27,18 +27,19 @@ def design():
         formal='always replay original far5; only development-selected configurations proceed, including audio mismatch and pure ACC controls; no query tuning')
 
 
-def training_spaces(private, arm, folds):
+def training_spaces(private, arm, folds, *, with_word_centers=False):
     with np.load(SOURCE/'acc_private.npz') as source, np.load(CACHE/'reference_embeddings_private.npz') as ref:
         indices = ref['indices']
         users, words = source['user'][indices], source['word'][indices]
         assert np.array_equal(indices, np.flatnonzero(np.isin(source['word'], OPT)))
         refs = ref['embeddings']
-    spaces = {}
+    spaces, word_centers = {}, {}
+    assert len({seed for _,seed in folds}) == 1
     for (fold, seed), eval_z in folds.items():
-        assert seed == 42
+        assert seed in (42,43,44)
         z = refs[fold].astype(float)
         if arm != 'ACC':
-            with np.load(private/'seed42'/f'predictions_fold{fold}_private.npz') as pred:
+            with np.load(private/f'seed{seed}'/f'predictions_fold{fold}_private.npz') as pred:
                 assert np.array_equal(pred['indices'], indices)
                 z = unit(np.concatenate([z, .5*unit(pred[arm])], axis=1))
         held = FOLDS[fold]
@@ -56,10 +57,13 @@ def training_spaces(private, arm, folds):
             return unit(x + (x @ axes.T) @ correction)
 
         raw_anchor = unit(means.mean(1))
-        white_anchor = unit(np.array([[transform(cell).mean(0) for cell in user_cells]
-                                      for user_cells in cells]).mean(1))
+        white_means = np.array([[transform(cell).mean(0) for cell in user_cells]
+                                for user_cells in cells])
+        white_anchor = unit(white_means.mean(1))
+        if with_word_centers:
+            word_centers[fold] = white_means
         spaces[fold] = (eval_z, transform(eval_z), raw_anchor, white_anchor)
-    return spaces
+    return (spaces, word_centers) if with_word_centers else spaces
 
 
 def trial_scores(spaces, method, reg, index):

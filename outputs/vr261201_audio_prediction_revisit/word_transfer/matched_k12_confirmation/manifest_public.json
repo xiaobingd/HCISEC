@@ -1,0 +1,92 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/evaluate_word_transfer.py",
+      "sha256": "ceedda98e765857b896d6896475d4427f14244b03d67045f6d9115e8643bd310"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/operating_targets.py",
+      "sha256": "00bf93ca73580c075256754d3c1bdc8317ae610e712a010a40cf3fbc2edb5073"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/matched_k12_coverage.py",
+      "sha256": "83804b6248103b8864d3310d36e021e8de28dfebe94d8719272641dcb6658ae7"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/coverage_confirmation.py",
+      "sha256": "7038949141da373fd4a9a4d3f8f77f3a076c6c712687e469fcc4b029c8a2952f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_coverage/locks_public.json",
+      "sha256": "16b0e2dfeb88ac114e7ef672f3db0fc42a25383b1aab9b467bb85c2cc35ce28e"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_coverage/protocol_public.json",
+      "sha256": "f3eff29ca913abf8a7314a0ead345a1e81bd823f65c7fffd51b34fa4235138ed"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_coverage/results_public.json",
+      "sha256": "ee3852484ec9ae307e797551d9c5865f56c09df8d08d2e6ac37e3be24e08f132"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_coverage/selection_public.json",
+      "sha256": "8e5551e3825231198fb5c062c9e4088b2a970e7a4c3cfcb5c3137bf581a9b594"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_confirmation/protocol_public.json",
+      "sha256": "86117b6b322519ec4149c861eb9f618d4d895eddcac57fc2de1877b15ac3995d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_confirmation/dev_lock_public.json",
+      "sha256": "043e1802c4b39e302743caa060cbfa119fcf93735f34b433d902b62f9b77eb3b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_confirmation/historical_lock_public.json",
+      "sha256": "b5f1386d4487aa7f3cbeb82945ae3200e5db4f9f3999914ab61b743be35a04ec"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_confirmation/development_gate_public.json",
+      "sha256": "36908cfc29832afef33a6c7875921298e1ad43ccddd8737c3fdb5ef8af9e1cb7"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_confirmation/results_public.json",
+      "sha256": "73190d37b4351ebaa9a37d9524904804a6f44e900d09db4e1abc4067323215ec"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/matched_k12_confirmation/report.md",
+      "sha256": "87b09e1d516be104485904a26ea58efb56ec035fe577a8c267ac101a384504c4"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/train_tail_coverage.py",
+      "sha256": "bb96509f46704b1b50195173a7f4d4b2d490c9fae1495a85dd128bae7e4c72e5"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/coverage_tail_training/protocol_public.json",
+      "sha256": "8d4a44548c4fa27edb271bfc00d5a77c5c39d7ab4fdb80f59f4a3bc73a155cbc"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/coverage_tail_training/results_public.json",
+      "sha256": "0eb0bffd6f43a502fdf36504f3b299d63b7780502d950006ec6e2fb55d95ec08"
+    }
+  ],
+  "checks": {
+    "roles_disjoint": true,
+    "all_10_users": true,
+    "role_counts": {
+      "training": 621,
+      "development": 197,
+      "formal_cal": 233,
+      "query": 647,
+      "query_sections": {
+        "short": 241,
+        "long": 204,
+        "chinese": 202
+      }
+    },
+    "threshold_hashes_verified": true,
+    "seed42_replayed": true,
+    "ordered_enrollment_invariance_and_batch_independence": true,
+    "calibration_rejected_on_dev": true,
+    "metric_max_error": 1.1102230246251565e-16
+  }
+}

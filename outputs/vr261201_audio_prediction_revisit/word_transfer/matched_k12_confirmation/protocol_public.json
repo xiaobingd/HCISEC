@@ -1,0 +1,8 @@
+{
+  "source_protocol": "f3eff29ca913abf8a7314a0ead345a1e81bd823f65c7fffd51b34fa4235138ed",
+  "locked_selection": "8e5551e3825231198fb5c062c9e4088b2a970e7a4c3cfcb5c3137bf581a9b594",
+  "replication": "repeat the selected gallery/scorer and the previous single/original comparator for acoustic predictor seeds 42,43,44; ACC backbone, splits, enrollment windows and query windows identical; no across-seed score averaging",
+  "extra_calibration": "one candidate only, applied to all users; offset=min(0,genuine cal Q10 minus pooled impostor cutoff) times 0.5*n/(n+12), capped at -0.15; recompute pooled impostor Q95 on adjusted calibration scores",
+  "gate": "development only; averaged across seeds and rotations: actual macro FAR <= 5% and <= global, strictly smaller FRR and worst-two mean FRR, no loss of number of users below 10% and worst individual FAR <= max(global worst,10%). If failed do not score candidate on historical queries",
+  "inference": "single ACC query; known identities; 647 historical queries, previously evaluated; three acoustic initializations share the same identity backbone"
+}
