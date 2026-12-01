@@ -37,7 +37,7 @@ def forward(model, x, valid):
         return np.concatenate([model(x[sl],valid[sl]).numpy() for sl in np.array_split(np.arange(len(x)), max(1,(len(x)+39)//40))]).astype(float)
 
 
-def run(efficiency=False, backend=False, fusion=False, trial_backend=False, rank_adapter=False, rank_calibration=False):
+def run(efficiency=False, backend=False, fusion=False, trial_backend=False, rank_adapter=False, rank_calibration=False, operating_targets=False):
     global OUT
     if efficiency:
         OUT = OUT/'efficiency_and_roc'
@@ -52,6 +52,8 @@ def run(efficiency=False, backend=False, fusion=False, trial_backend=False, rank
     if rank_calibration:
         OUT=OUT/'rank_calibration_3member'
         rank_adapter=True
+    if operating_targets:
+        OUT=OUT/'operating_targets_3member'
     OUT.mkdir(parents=True, exist_ok=True)
     roles = dict(short=base.SHORT, long=base.LONG, chinese=base.CHINESE)
     protocol = dict(fit_words=OPT, reference_folds=FOLDS, evaluation_dev_words=DEV,
@@ -75,6 +77,10 @@ def run(efficiency=False, backend=False, fusion=False, trial_backend=False, rank
         from trial_set_backend import settings
         protocol.update(seeds=[42], single_model='fixed three-member ensemble only', trial_backend=settings(rank_adapter,rank_calibration),
                         development_not_used_to_select_formal_method=False)
+    if operating_targets:
+        from operating_targets import design
+        protocol.update(seeds=[42], single_model='fixed three-member ensemble', operating_target_study=design(),
+                        development_not_used_to_select_formal_method=False, threshold='two prespecified calibration policies; see operating_target_study')
     file = OUT/'protocol_public.json'
     if file.exists(): assert json.loads(file.read_text()) == protocol
     else: file.write_text(json.dumps(protocol,indent=2),encoding='utf-8')
@@ -103,7 +109,7 @@ def run(efficiency=False, backend=False, fusion=False, trial_backend=False, rank
         x=torch.tensor((acc-norm['mean'][None,:,None])/norm['std'][None,:,None]);state=torch.load(ref_path,weights_only=True)
         assert state['fit_words']==[v for v in OPT if v not in held] and state['seed']==42 and state['steps']==1000
         encoder=IdentityEncoder(8);encoder.load_state_dict(state['model']);e=forward(encoder,x,valid)
-        for seed in ([42] if backend or fusion or trial_backend or rank_adapter else SEEDS):
+        for seed in ([42] if backend or fusion or trial_backend or rank_adapter or operating_targets else SEEDS):
             models['ACC'][fold,seed]=e
             for arm in ARMS[1:]:
                 path=PRIVATE/f'seed{seed}'/f'predictor_fold{fold}_{arm}_private.pt';trainmeta=json.loads((original/f'seed{seed}'/f'predictor_fold{fold}_{arm}_training_public.json').read_text());state=torch.load(path,weights_only=True)
@@ -113,6 +119,10 @@ def run(efficiency=False, backend=False, fusion=False, trial_backend=False, rank
                 models[arm][fold,seed]=unit(np.concatenate([e,.5*unit(prediction)],1))
                 provenance.append(dict(arm=arm,fold=fold,seed=seed,predictor_sha256=sha(path),reference_sha256=sha(ref_path),normalization_sha256=sha(normalization),target_cache_sha256=sha(target)))
         print('EMBEDDED_FOLD',fold,flush=True)
+    if operating_targets:
+        from operating_targets import run_study
+        run_study(OUT,PRIVATE,models,tasks,u,w,roles,provenance)
+        return
     if backend or fusion:
         from optimize_three_member_backend import evaluate_backend
         evaluate_backend(OUT,PRIVATE,models,tasks,u,w,roles,provenance,fusion_only=fusion)
@@ -181,6 +191,7 @@ if __name__=='__main__':
     mode.add_argument('--trial-backend',action='store_true')
     mode.add_argument('--rank-adapter',action='store_true')
     mode.add_argument('--rank-calibration',action='store_true')
+    mode.add_argument('--operating-targets',action='store_true')
     args=parser.parse_args()
     torch.set_num_threads(4)
-    with threadpool_limits(limits=4): run(args.efficiency,args.optimize_backend,args.optimize_fusion,args.trial_backend,args.rank_adapter,args.rank_calibration)
+    with threadpool_limits(limits=4): run(args.efficiency,args.optimize_backend,args.optimize_fusion,args.trial_backend,args.rank_adapter,args.rank_calibration,args.operating_targets)

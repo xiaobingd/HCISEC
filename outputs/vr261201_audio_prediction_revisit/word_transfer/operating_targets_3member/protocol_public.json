@@ -1,0 +1,117 @@
+{
+  "fit_words": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    13,
+    14,
+    15
+  ],
+  "reference_folds": [
+    [
+      0,
+      10,
+      7,
+      13
+    ],
+    [
+      15,
+      4,
+      6,
+      2
+    ],
+    [
+      5,
+      14,
+      1,
+      11
+    ]
+  ],
+  "evaluation_dev_words": [
+    16,
+    17,
+    33,
+    34
+  ],
+  "registration_words": [
+    20,
+    21,
+    22,
+    23
+  ],
+  "calibration_words": [
+    8,
+    18,
+    24,
+    30,
+    31
+  ],
+  "formal_query_words": {
+    "short": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "long": [
+      3,
+      9,
+      12,
+      19,
+      32
+    ],
+    "chinese": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "primary": "all ten identities; formal English pooled macro EER and actual FAR/FRR at 5% calibration target",
+  "primary_control": "matched ACC ensemble from same three reference spaces, same registration",
+  "methods": [
+    "ACC",
+    "P3",
+    "P4",
+    "P5"
+  ],
+  "seeds": [
+    42
+  ],
+  "fusion_gamma": 0.5,
+  "score_rule": "average cosine scores across frozen models then recompute competitor margin; equal weights",
+  "single_model": "fixed three-member ensemble",
+  "registration": "DEV K6 first three windows per two words; formal fixed original K12 indices",
+  "threshold": "two prespecified calibration policies; see operating_target_study",
+  "evaluation_audio": false,
+  "historical_word_pool": true,
+  "development_not_used_to_select_formal_method": false,
+  "operating_target_study": {
+    "data": "known identities, all ten; all four arms as controls; one ACC query; no evaluation Audio",
+    "variants": [
+      "centroid",
+      "whiten",
+      "train_anchor",
+      "whiten_anchor"
+    ],
+    "policies": [
+      "far5",
+      "balanced10"
+    ],
+    "fit": "each fold uses only its four encoder-held training words; word-by-user means give equal weight to every word and person",
+    "whiten": "within-user covariance of four word means; shrink 50% to isotropic, apply inverse square root before cosine",
+    "train_anchor": "equal directional weight for enrollment centroid and same-identity word-balanced training centroid; uses identity-labelled offline reference data in addition to K enrollment",
+    "far5": "original pooled impostor higher Q95 on separate calibration, accept equality to nextafter(cut,+inf)",
+    "balanced10": "independent alternative: minimize max(macro FAR, macro FRR) on calibration, then HTER, then FAR; both actual evaluation rates must be <10%",
+    "selection": "each policy on P3 only: far5 candidates must reach FAR<=5% and FRR<10%, or improve both metrics over original far5. Balanced10 candidates must reach both <10%. Both policies require EER<=original+0.15pp. Prefer reaching goal then least HTER then listed order.",
+    "formal": "always replay original far5; only development-selected configurations proceed, including audio mismatch and pure ACC controls; no query tuning"
+  }
+}
