@@ -1,0 +1,5 @@
+{
+  "sha256": "19ba1fcd34683ad85a2645cd71c1d39f60e1b9a7c108ba8b47fcdc2fe6f39b09",
+  "thresholds": 216,
+  "query_scores_before_lock": 0
+}

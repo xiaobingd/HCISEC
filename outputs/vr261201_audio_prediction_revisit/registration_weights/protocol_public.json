@@ -1,0 +1,38 @@
+{
+  "folds": [
+    [
+      0,
+      10,
+      7,
+      13
+    ],
+    [
+      15,
+      4,
+      6,
+      2
+    ],
+    [
+      5,
+      14,
+      1,
+      11
+    ]
+  ],
+  "initialization_seeds": [
+    42,
+    43,
+    44
+  ],
+  "main_K": 6,
+  "sensitivity_K": 4,
+  "role_selection": "first windows, 2 enrollment words / 1 calibration word / 1 query word",
+  "training": "eight other words, leave target identity out; within-word centered ridge; alpha=.1 times training rows",
+  "utility": "move one word template 25% from equal mean toward candidate; equal-word multiword enrollment; genuine mean minus impostor Q95 on other words; within-word centered",
+  "weights": "1+.25tanh(utility/training utility SD), normalized within word",
+  "calibration": "pooled impostor calibration Q95 higher order statistic with strict inequality; operating point fixed across users per task and method",
+  "wrong_audio": "same-word cross-user fixed derangement within each task, shared validity",
+  "primary": "K6 FRR at target 5% calibration FAR, actual query FAR, EER and HTER; judge Audio against ACC-only weighting and wrong Audio",
+  "no_query_audio": true,
+  "formal913": false
+}

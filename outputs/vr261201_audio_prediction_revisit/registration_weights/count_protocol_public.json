@@ -1,0 +1,15 @@
+{
+  "K": [
+    4,
+    6,
+    8
+  ],
+  "registration_words": 2,
+  "windows": "first K/2 per word",
+  "weight": "equal",
+  "calibration": "same pooled Q95 rule as registration weights",
+  "scope": "separate exploratory follow-up motivated by near-chance utility ranking",
+  "query_audio_reads": 0,
+  "registration_audio_reads": 0,
+  "formal_913": false
+}

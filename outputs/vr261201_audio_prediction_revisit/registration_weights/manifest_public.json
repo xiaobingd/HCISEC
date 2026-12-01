@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/audit_registration_weights.py",
+      "bytes": 10893,
+      "sha256": "fd51c684274c2683fa5487697ac3e8a389fef34e913fd6e592bf1f2c3d283752"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/audit_registration_count.py",
+      "bytes": 4447,
+      "sha256": "110220e8a8fae7e6a23c2acc2b6303ef8816348d770b5a97b6c019f5b7b26fa2"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/protocol_public.json",
+      "bytes": 1204,
+      "sha256": "6b8c762bf81b974cd27a08135429d626a44c0b21eb1140127e47967f057744fd"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/threshold_lock_public.json",
+      "bytes": 134,
+      "sha256": "4f900c013b87d17a13e3c8b13f15f9e3e61976ea587394a0eb89e8873c080dd0"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/count_protocol_public.json",
+      "bytes": 366,
+      "sha256": "f632714461564266797f9c2f94a730814cef241e6bccbcb51baaab86ebc9d78c"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/count_threshold_lock_public.json",
+      "bytes": 140,
+      "sha256": "928fbe6a393c2697db6d3e04011ccdbdc521c0cff60851d9bee97012df15b4a6"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/summary_public.json",
+      "bytes": 85538,
+      "sha256": "3abcee03e4ad892f5a101f22a302a335cceb1d90c0adae41c5038fcb5b4e266f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/registration_weights/report.md",
+      "bytes": 3558,
+      "sha256": "c75763ad8509331a4bc6a4900314b731b6e8a60ba143713a7e1e295c0f9825f2"
+    }
+  ]
+}

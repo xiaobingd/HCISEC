@@ -1,0 +1,5 @@
+{
+  "threshold_count": 720,
+  "sha256": "9e0c1f3df8319bcf02a49da453854bab310eda53d4fc2d1c5e1dedd1339af7d5",
+  "target_FAR": 0.05
+}
