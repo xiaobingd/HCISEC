@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/evaluate_word_transfer.py",
+      "sha256": "e1cc8926765eba562ba3923bcd80ee7073f4a74d605222e4377917705c1f402a"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/trial_set_backend.py",
+      "sha256": "11a145d53f13abdcda2b23ce3cb0cc4b945b2b9c781cf3aea26b2c6ca8d9f0da"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/frr_diagnosis_public.json",
+      "sha256": "cf787af41f1d62f0aef38af17702447fddfb41056dfa616a058304842769e567"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/frr_structure_report.md",
+      "sha256": "aa683d37acbc2ce9e452dc20415001c10c83eddf5f44edd898ca51282737a67d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/set_backend_3member/protocol_public.json",
+      "sha256": "c6b67f758fa02bd4cb71dfc4ec7143e8535f7a03da2815841487fcd47b290095"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/set_backend_3member/development_selection_public.json",
+      "sha256": "93dfc2f346d430a643e50c7f9b66a8261ca9cf01277a2c8c96d6970db53b05d1"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/set_backend_3member/dev_threshold_lock_public.json",
+      "sha256": "c4418973526ab0a5038b5c8702ec6532dbf59f5e2a755f6c917dc9d9109735d7"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/set_backend_3member/formal_threshold_lock_public.json",
+      "sha256": "d260b9b4a42ba2de744bfcfa0a6ea75feb40c08bc67e5a2fe590cadf17835cfc"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/set_backend_3member/results_public.json",
+      "sha256": "143c9df3c2698679c033e73bcd785a368577bd84915f18a3b562c3c0312fc8bc"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_adapter_3member/protocol_public.json",
+      "sha256": "f7ec9d7e82cbf7142a1c8c65b05d3aeb017eb2a42ff6386cbb8be925ba279639"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_adapter_3member/development_selection_public.json",
+      "sha256": "02ead919d62ac23d4e08cd280727aaacb3897c881499ceb7a901af86a9ee4d2a"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_adapter_3member/dev_threshold_lock_public.json",
+      "sha256": "2914667ef8c9f426f54e95c46e0c2ae012bf674200c8819a832a147eefc40880"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_adapter_3member/formal_threshold_lock_public.json",
+      "sha256": "d260b9b4a42ba2de744bfcfa0a6ea75feb40c08bc67e5a2fe590cadf17835cfc"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_adapter_3member/results_public.json",
+      "sha256": "43baed4c1c56ae83b4aa21aa9747ac7bb724131b3a299e6a9fb41f776b1d2b64"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_calibration_3member/protocol_public.json",
+      "sha256": "e59529c5f35e9ebde3c101194083ccc936b752b9aa90308352d902c9fc858873"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_calibration_3member/development_selection_public.json",
+      "sha256": "1a08d061418155fce0b704e27ec343122ae823cdbae2ad98feed4d7a3dcb355b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_calibration_3member/dev_threshold_lock_public.json",
+      "sha256": "d4f0a3f836e91363f19ae965233f22286f167b1a1ea0ecc862b5e840908005dd"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_calibration_3member/formal_threshold_lock_public.json",
+      "sha256": "b0513844cc0a242e23c297abf6fa19cfcab4689f5ebda67f8e0822b8dda5c9c2"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/rank_calibration_3member/results_public.json",
+      "sha256": "26f804800ffc5c7c482e3afeb6ddae7a3cac8c1d07de042dd8689bb419947a3d"
+    }
+  ]
+}

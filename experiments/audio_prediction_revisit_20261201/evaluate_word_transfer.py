@@ -37,7 +37,7 @@ def forward(model, x, valid):
         return np.concatenate([model(x[sl],valid[sl]).numpy() for sl in np.array_split(np.arange(len(x)), max(1,(len(x)+39)//40))]).astype(float)
 
 
-def run(efficiency=False, backend=False, fusion=False):
+def run(efficiency=False, backend=False, fusion=False, trial_backend=False, rank_adapter=False, rank_calibration=False):
     global OUT
     if efficiency:
         OUT = OUT/'efficiency_and_roc'
@@ -45,6 +45,13 @@ def run(efficiency=False, backend=False, fusion=False):
         OUT=OUT/'backend_3member'
     if fusion:
         OUT=OUT/'fusion_3member'
+    if trial_backend:
+        OUT=OUT/'set_backend_3member'
+    if rank_adapter:
+        OUT=OUT/'rank_adapter_3member'
+    if rank_calibration:
+        OUT=OUT/'rank_calibration_3member'
+        rank_adapter=True
     OUT.mkdir(parents=True, exist_ok=True)
     roles = dict(short=base.SHORT, long=base.LONG, chinese=base.CHINESE)
     protocol = dict(fit_words=OPT, reference_folds=FOLDS, evaluation_dev_words=DEV,
@@ -63,6 +70,10 @@ def run(efficiency=False, backend=False, fusion=False):
     if backend or fusion:
         from optimize_three_member_backend import rules
         protocol.update(seeds=[42], single_model='fixed three-member ensemble only', backend_search=rules(fusion),
+                        development_not_used_to_select_formal_method=False)
+    if trial_backend or rank_adapter:
+        from trial_set_backend import settings
+        protocol.update(seeds=[42], single_model='fixed three-member ensemble only', trial_backend=settings(rank_adapter,rank_calibration),
                         development_not_used_to_select_formal_method=False)
     file = OUT/'protocol_public.json'
     if file.exists(): assert json.loads(file.read_text()) == protocol
@@ -92,7 +103,7 @@ def run(efficiency=False, backend=False, fusion=False):
         x=torch.tensor((acc-norm['mean'][None,:,None])/norm['std'][None,:,None]);state=torch.load(ref_path,weights_only=True)
         assert state['fit_words']==[v for v in OPT if v not in held] and state['seed']==42 and state['steps']==1000
         encoder=IdentityEncoder(8);encoder.load_state_dict(state['model']);e=forward(encoder,x,valid)
-        for seed in ([42] if backend or fusion else SEEDS):
+        for seed in ([42] if backend or fusion or trial_backend or rank_adapter else SEEDS):
             models['ACC'][fold,seed]=e
             for arm in ARMS[1:]:
                 path=PRIVATE/f'seed{seed}'/f'predictor_fold{fold}_{arm}_private.pt';trainmeta=json.loads((original/f'seed{seed}'/f'predictor_fold{fold}_{arm}_training_public.json').read_text());state=torch.load(path,weights_only=True)
@@ -105,6 +116,10 @@ def run(efficiency=False, backend=False, fusion=False):
     if backend or fusion:
         from optimize_three_member_backend import evaluate_backend
         evaluate_backend(OUT,PRIVATE,models,tasks,u,w,roles,provenance,fusion_only=fusion)
+        return
+    if trial_backend or rank_adapter:
+        from trial_set_backend import run_trial
+        run_trial(OUT,PRIVATE,models,tasks,u,w,roles,provenance,rank_adapter=rank_adapter,rank_calibration=rank_calibration)
         return
     locked={}; plans=[]
     for task,reg,cal,q in tasks:
@@ -163,6 +178,9 @@ if __name__=='__main__':
     mode.add_argument('--efficiency',action='store_true')
     mode.add_argument('--optimize-backend',action='store_true')
     mode.add_argument('--optimize-fusion',action='store_true')
+    mode.add_argument('--trial-backend',action='store_true')
+    mode.add_argument('--rank-adapter',action='store_true')
+    mode.add_argument('--rank-calibration',action='store_true')
     args=parser.parse_args()
     torch.set_num_threads(4)
-    with threadpool_limits(limits=4): run(args.efficiency,args.optimize_backend,args.optimize_fusion)
+    with threadpool_limits(limits=4): run(args.efficiency,args.optimize_backend,args.optimize_fusion,args.trial_backend,args.rank_adapter,args.rank_calibration)
