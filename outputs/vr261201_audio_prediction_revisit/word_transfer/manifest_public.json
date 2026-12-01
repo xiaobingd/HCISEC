@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/evaluate_word_transfer.py",
+      "sha256": "7a3b5d431e4ef91395845d66d5a6a484fd11cab29f5c025ceb2d5d0371885abc"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/protocol_public.json",
+      "sha256": "bdc7b8a2d8f52900be648820fd94533f542cebd6cbac34aa4b8453ec1b77ee9c"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/threshold_lock_public.json",
+      "sha256": "b3ee8d375c9b87bfd4e539fa351e435fe879d4f147bba9eae41d4d2a6f64ac14"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/overview_public.json",
+      "sha256": "2bc68276d31f920639664f39320f99b5e4e7fec9d1147342489a1f72310d6eb3"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/results_public.json",
+      "sha256": "1e42f2fdc38223dfb69bf4afa4e5d326757001677eda0d06f5d9af767387a310"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/report.md",
+      "sha256": "510c6cc5b88b9b59025453a3956e120a1ae6c707b1fe66ba8c68017579ffc66b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/efficiency_and_roc/protocol_public.json",
+      "sha256": "8d4449688ecb4eac38a11e0ade8aae0d9c24636a79725a6874771e87726496a7"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/efficiency_and_roc/threshold_lock_public.json",
+      "sha256": "b73e6412dce495dd723b7e76cbd6260778a977f8342a6eae38bb472e42c4a3de"
+    }
+  ]
+}

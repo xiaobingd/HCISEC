@@ -1,0 +1,6 @@
+{
+  "count": 220,
+  "sha256": "e6211fb16a037844e5350fc207fe20b9b00a71175f93037cca078d667b89133b",
+  "calibration_FAR_target": 0.05,
+  "query_scores_before_lock": 0
+}
