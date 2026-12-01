@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/evaluate_word_transfer.py",
+      "sha256": "ccd7a9abeb478a8527f094c31f66e3b33e89ff4c8222885f554ec7cf240600a8"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/optimize_three_member_backend.py",
+      "sha256": "68592d15d8780459473cb0cfdb5548e9703d75c67c9d3009d4d7add6a7e5758e"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/primary_candidate_public.json",
+      "sha256": "586211459d14f9e43a3d30aba5808b3cf1429606de213f6faa9c0f2219c2436b"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/primary_candidate_report.md",
+      "sha256": "d3febb48d1553dd469b64376b14023ba21cb7e3a86c8a83947737e4dac70dbfa"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/backend_3member/protocol_public.json",
+      "sha256": "26380db8f3912fe73be769c8141efaed2236ee03c55d2e5fe9cec0058e0e10a3"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/backend_3member/development_selection_public.json",
+      "sha256": "160a9ee7957339b31a20f8472cbb92ebff54eee7283636470ce10d70474acf23"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/backend_3member/formal_threshold_lock_public.json",
+      "sha256": "86a947f41ad485151faa873a3618add3f65b4f123ff47398a68f2a81a66bf416"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/backend_3member/results_public.json",
+      "sha256": "bf0cee4f92af9673017b5c490f5c9364221181cce91abe46c770f51a94de6961"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/fusion_3member/protocol_public.json",
+      "sha256": "5eca798f8513aad75fe0fd3856a42f28b1cbbc64a4080d1db228aa6ca51900ff"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/fusion_3member/development_selection_public.json",
+      "sha256": "686f31f3341a1f2627247249278d6ebe8892cc2e7b3cee78d1ff09805552e453"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/fusion_3member/formal_threshold_lock_public.json",
+      "sha256": "0a94ab4d8808bcf5895c7b53a1c93e5ec2d56b821e3d9df4cb29b6f045a9f736"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/word_transfer/fusion_3member/results_public.json",
+      "sha256": "a56fc7267811ff796d77eeb28bac4fe779755ae460227c7ee4f694ad2991a80d"
+    }
+  ]
+}

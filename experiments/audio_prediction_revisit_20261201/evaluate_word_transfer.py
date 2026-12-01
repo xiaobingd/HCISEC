@@ -37,10 +37,14 @@ def forward(model, x, valid):
         return np.concatenate([model(x[sl],valid[sl]).numpy() for sl in np.array_split(np.arange(len(x)), max(1,(len(x)+39)//40))]).astype(float)
 
 
-def run(efficiency=False):
+def run(efficiency=False, backend=False, fusion=False):
     global OUT
     if efficiency:
         OUT = OUT/'efficiency_and_roc'
+    if backend:
+        OUT=OUT/'backend_3member'
+    if fusion:
+        OUT=OUT/'fusion_3member'
     OUT.mkdir(parents=True, exist_ok=True)
     roles = dict(short=base.SHORT, long=base.LONG, chinese=base.CHINESE)
     protocol = dict(fit_words=OPT, reference_folds=FOLDS, evaluation_dev_words=DEV,
@@ -56,6 +60,10 @@ def run(efficiency=False):
                     development_not_used_to_select_formal_method=True)
     if efficiency:
         protocol.update(followup='fixed seed42 three-member ensemble; retrospective query ROC at matched 5% FAR, descriptive only', small_ensemble_seed=42)
+    if backend or fusion:
+        from optimize_three_member_backend import rules
+        protocol.update(seeds=[42], single_model='fixed three-member ensemble only', backend_search=rules(fusion),
+                        development_not_used_to_select_formal_method=False)
     file = OUT/'protocol_public.json'
     if file.exists(): assert json.loads(file.read_text()) == protocol
     else: file.write_text(json.dumps(protocol,indent=2),encoding='utf-8')
@@ -84,7 +92,7 @@ def run(efficiency=False):
         x=torch.tensor((acc-norm['mean'][None,:,None])/norm['std'][None,:,None]);state=torch.load(ref_path,weights_only=True)
         assert state['fit_words']==[v for v in OPT if v not in held] and state['seed']==42 and state['steps']==1000
         encoder=IdentityEncoder(8);encoder.load_state_dict(state['model']);e=forward(encoder,x,valid)
-        for seed in SEEDS:
+        for seed in ([42] if backend or fusion else SEEDS):
             models['ACC'][fold,seed]=e
             for arm in ARMS[1:]:
                 path=PRIVATE/f'seed{seed}'/f'predictor_fold{fold}_{arm}_private.pt';trainmeta=json.loads((original/f'seed{seed}'/f'predictor_fold{fold}_{arm}_training_public.json').read_text());state=torch.load(path,weights_only=True)
@@ -94,6 +102,10 @@ def run(efficiency=False):
                 models[arm][fold,seed]=unit(np.concatenate([e,.5*unit(prediction)],1))
                 provenance.append(dict(arm=arm,fold=fold,seed=seed,predictor_sha256=sha(path),reference_sha256=sha(ref_path),normalization_sha256=sha(normalization),target_cache_sha256=sha(target)))
         print('EMBEDDED_FOLD',fold,flush=True)
+    if backend or fusion:
+        from optimize_three_member_backend import evaluate_backend
+        evaluate_backend(OUT,PRIVATE,models,tasks,u,w,roles,provenance,fusion_only=fusion)
+        return
     locked={}; plans=[]
     for task,reg,cal,q in tasks:
         for arm, members in models.items():
@@ -147,7 +159,10 @@ def run(efficiency=False):
 if __name__=='__main__':
     import argparse
     parser=argparse.ArgumentParser()
-    parser.add_argument('--efficiency',action='store_true')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--efficiency',action='store_true')
+    mode.add_argument('--optimize-backend',action='store_true')
+    mode.add_argument('--optimize-fusion',action='store_true')
     args=parser.parse_args()
     torch.set_num_threads(4)
-    with threadpool_limits(limits=4): run(args.efficiency)
+    with threadpool_limits(limits=4): run(args.efficiency,args.optimize_backend,args.optimize_fusion)

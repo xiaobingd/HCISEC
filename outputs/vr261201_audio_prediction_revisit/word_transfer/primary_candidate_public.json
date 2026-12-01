@@ -1,0 +1,68 @@
+{
+  "status": "primary research candidate",
+  "arm": "P3",
+  "checkpoint_seed": 42,
+  "folds": [
+    [
+      0,
+      10,
+      7,
+      13
+    ],
+    [
+      15,
+      4,
+      6,
+      2
+    ],
+    [
+      5,
+      14,
+      1,
+      11
+    ]
+  ],
+  "predictor": "original 39-dimensional acoustic prediction, 50/50 group Huber",
+  "gamma": 0.5,
+  "score": "average three model cosine matrices, subtract highest competing template",
+  "threshold": "pooled calibration impostor 95th percentile, higher then nextafter",
+  "calibration_FAR_target": 0.05,
+  "user_specific_calibration_beta": 0,
+  "nominal_registration_K": 12,
+  "train_audio": true,
+  "registration_input": "ACC",
+  "calibration_input": "ACC",
+  "query_input": "ACC",
+  "users": 10,
+  "formal_queries": 913,
+  "source_model_hashes": [
+    {
+      "arm": "P3",
+      "fold": 0,
+      "seed": 42,
+      "predictor_sha256": "329982d90b59e1c6ad50559bed7eee1a422e9100e23d2dad0abc6d07ab977e6d",
+      "reference_sha256": "0413141dc537b69680f17ff40aaa74bd0a8b0a8427797ee62ee43c72a9888fda",
+      "normalization_sha256": "9c3427ef7c084f46da5ac470a5d19ca771f72c9a9ed9739cebb349fbcb188905",
+      "target_cache_sha256": "1fe71c8dabff2b9112793b75bc7bcf2d6cb9aa95f352dfee96f254205959b0a9"
+    },
+    {
+      "arm": "P3",
+      "fold": 1,
+      "seed": 42,
+      "predictor_sha256": "2ef125b104a61d3d1e90f5bbf8949f37f435df450a82c8417ef485dd6b6dd433",
+      "reference_sha256": "0f41c71197e475545a34d8a2375883521dbb3f23c36340187b49d56a3de06049",
+      "normalization_sha256": "b6f7388a4646e5d8d159d29676e725cadb322073df4a15f68f0b9ef02a70688a",
+      "target_cache_sha256": "ce001c4765d38e3dfca76ba8f5e51e26ccd31fa8b0bead02b41aaacee1cb86f1"
+    },
+    {
+      "arm": "P3",
+      "fold": 2,
+      "seed": 42,
+      "predictor_sha256": "ae78d069199feb9d729454a4682fd461f128b289a76a8a39199a0151c1632730",
+      "reference_sha256": "d28ab1771ca93cfdf3439d55d87f4ae8a6d4d57f624dd533a72be2a7cf27151d",
+      "normalization_sha256": "5d182b37c7877f48796bd773ed546882e151c41ac5aa641377c3c777704807ae",
+      "target_cache_sha256": "607a532a6371bd8984427be4722732a61bb3f19e204d85ada35104093a8158fe"
+    }
+  ],
+  "status_basis": "development sweep retained original; established exploratory historical benchmark, independent capture pending"
+}
