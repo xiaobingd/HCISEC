@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/audit_enrollment_anchor.py",
+      "bytes": 8332,
+      "sha256": "d642d7810c1a011840008f6ba3314830f2def791880374ff1ced231016edca77"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/enrollment_anchor/report.md",
+      "bytes": 2469,
+      "sha256": "5953ce20fda53e807b385a16b22657288e76958ecf40256efe2e0a102cda007f"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/enrollment_anchor/protocol_public.json",
+      "bytes": 862,
+      "sha256": "ed8e6c94e03aa0001b786d449f46c1b991b9b593e165c6da8d76c6d1c20ba57d"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/enrollment_anchor/results_public.json",
+      "bytes": 656125,
+      "sha256": "290600ab3f8cc1d896004ce1c27a6a373a810578bffaf259c2b567c488d7e066"
+    },
+    {
+      "path": "outputs/vr261201_audio_prediction_revisit/enrollment_anchor/threshold_lock_public.json",
+      "bytes": 146,
+      "sha256": "7e05319564ec6a9e44d62603d3a10ca93814aa22452e69c10df31741f7e4eb3e"
+    }
+  ]
+}

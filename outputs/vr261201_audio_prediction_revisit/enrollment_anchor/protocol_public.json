@@ -1,0 +1,44 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "folds": [
+    [
+      0,
+      10,
+      7,
+      13
+    ],
+    [
+      15,
+      4,
+      6,
+      2
+    ],
+    [
+      5,
+      14,
+      1,
+      11
+    ]
+  ],
+  "words_per_role": {
+    "register": 2,
+    "calibrate": 1,
+    "query": 1
+  },
+  "windows_per_registration_word": 2,
+  "source_branch": "original P3",
+  "gamma": 0.5,
+  "audio_registration_weight": 0.25,
+  "acoustic_template_magnitude_preserved": true,
+  "same_word_global_derangement_per_task": true,
+  "shared_audio_availability_mask": true,
+  "threshold": "midpoint genuine calibration Q10 and impostor calibration Q95",
+  "selection": "one fixed candidate on historical training-word audit, no model or weight selection",
+  "query_audio_rows": 0,
+  "calibration_audio_rows": 0,
+  "formal_query_rows": 0
+}
