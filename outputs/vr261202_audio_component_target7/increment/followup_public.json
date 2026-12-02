@@ -1,0 +1,1 @@
+{"selection":"locked voicing_period from prior development","change":"base + 0.2 times correct residual margin minus raw covariance margin, each scaled to calibration impostor standard deviation; same cut rule","gate":"both errors versus dual and matched controls, FAR <=5%"}

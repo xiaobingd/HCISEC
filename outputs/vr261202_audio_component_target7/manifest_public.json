@@ -1,0 +1,66 @@
+{
+  "files": [
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/residual_components.py"
+    },
+    {
+      "path": "experiments/audio_prediction_revisit_20261201/residual_user_transfer.py"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/report.md"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/covariance/protocol_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/covariance/results_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/covariance/selection_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/increment/followup_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/increment/protocol_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/increment/results_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/increment/selection_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/personal_cosine/protocol_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/personal_cosine/results_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/personal_cosine/selection_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/user_transfer/protocol_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/user_transfer/results_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/user_transfer/selection_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/with_spectral_mean/protocol_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/with_spectral_mean/results_public.json"
+    },
+    {
+      "path": "outputs/vr261202_audio_component_target7/with_spectral_mean/selection_public.json"
+    }
+  ],
+  "checks": {
+    "full_feature_replayed_three_seeds": true,
+    "retained_users": 10,
+    "historical_queries": 647
+  }
+}
