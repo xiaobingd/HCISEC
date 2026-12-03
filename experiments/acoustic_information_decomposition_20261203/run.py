@@ -252,7 +252,9 @@ if __name__ == '__main__':
     parser.add_argument('--threads', type=int, default=2)
     parser.add_argument('--rms', action='store_true')
     parser.add_argument('--registration-cost', action='store_true')
-    parser.add_argument('--architecture', choices=['original','multiscale','plain'], default='original')
+    parser.add_argument('--architecture',
+                        choices=['original','multiscale','plain','attention_cnn','attention_multiscale','frequency_cnn'],
+                        default='original')
     args = parser.parse_args()
     if args.architecture != 'original' and (args.rms or set(args.arms)-{'D0','D12'}):
         parser.error('Residual architectures require D0 and/or D12 at the original target scale.')
