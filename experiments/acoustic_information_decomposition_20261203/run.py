@@ -23,6 +23,24 @@ GALLERY = (20, 21, 22, 35)
 ARCHIVED = {'ACC': 'ACC', 'D0': 'P3', 'D10': 'P4', 'D11': 'P5'}
 ARMS = ('ACC', 'D0', 'D0c', *(f'D{i}' for i in range(1, 13)))
 
+def cost_scorer(spaces, reg):
+    partitions = np.array([[[0,1],[2,3]], [[0,2],[1,3]], [[0,3],[1,2]]])
+    members = []
+    for _, z, _, anchor in spaces.values():
+        means = z[reg].mean(2)
+        directions = ev.unit(means)
+        within = np.stack([(directions[:,a]*directions[:,b]).sum(-1) +
+                           (directions[:,c]*directions[:,d]).sum(-1)
+                           for (a,b),(c,d) in partitions], axis=1)
+        pairs = partitions[within.argmax(1)]
+        centers = means[np.arange(len(ev.USERS))[:,None,None],pairs].mean(2)
+        members.append((z, ev.unit(ev.unit(centers) + anchor[:,None])))
+
+    def score(index):
+        return ev.margin(np.mean([np.maximum(ev.cos(z[index], p[:,0]), ev.cos(z[index], p[:,1]))
+                                  for z,p in members], axis=0))
+    return score
+
 
 def decompose(a, users, words, valid):
     """Fit balanced cell means and verify the weighted ANOVA decomposition."""
@@ -151,7 +169,7 @@ def run(_out, private, models, tasks, users, words, _roles, _prov, evaluation, _
 
     for seed in args.seeds:
         for arm in args.arms:
-            tag = ('rms_' if args.rms else '') + f'{arm}_seed{seed}'
+            tag = ('cost_' if args.registration_cost else 'rms_' if args.rms else '') + f'{arm}_seed{seed}'
             path = OUT / f'{tag}_public.json'
             if path.exists():
                 continue
@@ -200,14 +218,23 @@ def run(_out, private, models, tasks, users, words, _roles, _prov, evaluation, _
                     spaces[fold] = space(train_z, test_z, train_users[held_out], train_words[held_out])
                     observation.append(dict(fold=fold, mean_output_norm=float(np.linalg.norm(held_pred,axis=1).mean())))
                     print(tag, 'fold', fold, 'finished', flush=True)
-            scorer = make_scorer(spaces, {f: {} for f in spaces}, reg, 'dual')
             rows = []
-            for stage, word, c, q in splits:
-                cutoff = threshold(scorer(c), users[c], 'far5')
-                scores = scorer(q)
-                for j, uid in enumerate(ev.USERS):
-                    rows.append(dict(stage=stage, word=word, user=int(uid), seed=seed, arm=arm,
-                                     **independent_metrics(users[q] == uid, scores[:,j], cutoff)))
+            for count in ((3,2,1) if args.registration_cost else (3,)):
+                original = make_scorer(spaces, {f: {} for f in spaces}, reg, 'dual')
+                scorer = cost_scorer(spaces, reg.reshape(10,4,3)[:,:,:count]) if args.registration_cost else original
+                for stage, word, c, q in splits:
+                    calibration = scorer(c)
+                    cutoff = threshold(calibration, users[c], 'far5')
+                    scores = scorer(q)
+                    if args.registration_cost and count == 3:
+                        np.testing.assert_allclose(calibration, original(c), atol=1e-12, rtol=0)
+                        np.testing.assert_allclose(scores, original(q), atol=1e-12, rtol=0)
+                    for j, uid in enumerate(ev.USERS):
+                        row = dict(stage=stage, word=word, user=int(uid), seed=seed, arm=arm,
+                                   **independent_metrics(users[q] == uid, scores[:,j], cutoff))
+                        if args.registration_cost:
+                            row['K'] = 4*count
+                        rows.append(row)
             temporary = path.with_suffix('.tmp')
             write_json(temporary, dict(arm=arm, seed=seed, rows=rows, decomposition=decomposition,
                 training=train_audit, held_word_diagnostics=observation, gallery=GALLERY,
@@ -222,6 +249,7 @@ if __name__ == '__main__':
     parser.add_argument('--seeds', nargs='+', type=int, choices=ev.SEEDS, default=ev.SEEDS)
     parser.add_argument('--threads', type=int, default=2)
     parser.add_argument('--rms', action='store_true')
+    parser.add_argument('--registration-cost', action='store_true')
     args = parser.parse_args()
     torch.set_num_threads(args.threads)
     with threadpool_limits(args.threads):
