@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "matched_initialization_and_batches": true,
+  "recorded_new_models": 99,
+  "evaluation_audio_reads": 0,
+  "arm_seed_evaluations": 45,
+  "per_evaluation_rows": 50,
+  "new_session_status": "No independent session supplied"
+}
