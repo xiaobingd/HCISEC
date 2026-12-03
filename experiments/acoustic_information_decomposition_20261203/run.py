@@ -17,6 +17,7 @@ from objective import Predictor, grouped_huber
 from operating_targets import training_spaces, threshold
 from refine_p3_channels import space
 from verify import independent_metrics
+from architecture import model_for
 
 OUT = ROOT / 'outputs/vr261203_acoustic_information_decomposition'
 GALLERY = (20, 21, 22, 35)
@@ -115,7 +116,7 @@ def identity_loss(pred, classifiers, users, words):
 
 def train(seed, fold, arm, x, valid, batches, labels, words, target, mask):
     torch.manual_seed(seed)
-    model = Predictor('P3')
+    model = Predictor('P3') if args.architecture == 'original' else model_for(args.architecture)
     initial = tensor_hash(model.state_dict())
     parameters = list(model.parameters())
     classifier = None
@@ -169,12 +170,13 @@ def run(_out, private, models, tasks, users, words, _roles, _prov, evaluation, _
 
     for seed in args.seeds:
         for arm in args.arms:
-            tag = ('cost_' if args.registration_cost else 'rms_' if args.rms else '') + f'{arm}_seed{seed}'
+            architecture = '' if args.architecture == 'original' else args.architecture + '_'
+            tag = architecture + ('cost_' if args.registration_cost else 'rms_' if args.rms else '') + f'{arm}_seed{seed}'
             path = OUT / f'{tag}_public.json'
             if path.exists():
                 continue
             train_audit, decomposition, observation = [], [], []
-            if arm in ARCHIVED:
+            if arm in ARCHIVED and args.architecture == 'original':
                 original = ARCHIVED[arm]
                 spaces = training_spaces(private, original,
                     {k: v for k, v in models[original].items() if k[1] == seed})
@@ -191,7 +193,7 @@ def run(_out, private, models, tasks, users, words, _roles, _prov, evaluation, _
                     assert mask.sum() and np.isfinite(a[mask]).all()
                     decomposed, rms, audit = targets(a, train_users, train_words, mask, seed)
                     decomposition.append(dict(fold=fold, **audit))
-                    target = decomposed.get(arm)
+                    target = a if arm == 'D0' else decomposed.get(arm)
                     if target is not None and args.rms:
                         for key, sl in [('pitch7', slice(7)), ('spectrum32', slice(7, None))]:
                             # Reuse equal-cell averaging for the combined targets.
@@ -250,7 +252,10 @@ if __name__ == '__main__':
     parser.add_argument('--threads', type=int, default=2)
     parser.add_argument('--rms', action='store_true')
     parser.add_argument('--registration-cost', action='store_true')
+    parser.add_argument('--architecture', choices=['original','multiscale','plain'], default='original')
     args = parser.parse_args()
+    if args.architecture != 'original' and (args.rms or set(args.arms)-{'D0','D12'}):
+        parser.error('Residual architectures require D0 and/or D12 at the original target scale.')
     torch.set_num_threads(args.threads)
     with threadpool_limits(args.threads):
         ev.run(coverage_confirmation=True, coverage_runner=run)

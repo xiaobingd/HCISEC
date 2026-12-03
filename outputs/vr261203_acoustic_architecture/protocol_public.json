@@ -1,0 +1,16 @@
+{
+  "comparison": "Original CNN, plain residual TDNN, multiscale residual TDNN",
+  "supervision": ["complete correct Audio target", "ACC identity CE and cross-word SupCon"],
+  "seeds": [42, 43, 44],
+  "train_steps_per_fold": 500,
+  "folds_per_seed": 3,
+  "enrollment_windows": [12, 8, 4],
+  "enrollment_words": [20, 21, 22, 35],
+  "target_users": [1, 2, 3, 4, 6, 7, 8, 9, 10],
+  "impostor_source_count": 10,
+  "evaluation_audio_reads": 0,
+  "scoring": "Frozen ACC192 plus normalized 39-dimensional side branch at weight 0.5, three folds and dual templates. Recalibrate from the same calibration windows for each condition and K.",
+  "evaluation": "197 development and 647 historical single-ACC windows. Historic splits are exploratory.",
+  "structural_control": "Both TDNNs use identical valid-frame masking, stage concatenation, pooling and regression head. Original CNN uses its original pooling and mask placement.",
+  "capacity": "Multiscale 77351 parameters and plain 78077 parameters, excluding any training-only classifier"
+}

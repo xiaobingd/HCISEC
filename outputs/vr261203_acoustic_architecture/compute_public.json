@@ -1,0 +1,17 @@
+{
+  "original": {
+    "parameters": 82727,
+    "macs": 10466624,
+    "median_ms": 7.052300090435892
+  },
+  "plain": {
+    "parameters": 78077,
+    "macs": 9791228,
+    "median_ms": 14.112850010860711
+  },
+  "multiscale": {
+    "parameters": 77351,
+    "macs": 8734784,
+    "median_ms": 37.501599988900125
+  }
+}
