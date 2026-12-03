@@ -1,0 +1,17 @@
+{
+  "multiscale": {
+    "parameters": 77351,
+    "conv_linear_MAC": 8734784,
+    "CPU_branch_median_ms": 8.963400032371283
+  },
+  "redim_time": {
+    "parameters": 77351,
+    "conv_linear_MAC": 7800384,
+    "CPU_branch_median_ms": 9.488000010605901
+  },
+  "fine_local": {
+    "parameters": 82727,
+    "conv_linear_MAC": 10466624
+  },
+  "benchmark": "PyTorch CPU 3 threads; one synthetic 147x146 window; 20 warmups, 100 timings per model, interleaved. Branch only."
+}

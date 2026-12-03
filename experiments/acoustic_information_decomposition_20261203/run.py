@@ -114,6 +114,18 @@ def identity_loss(pred, classifiers, users, words):
     return ce + .1 * (normalizer - (logits*positives).sum(1)/positives.sum(1)).mean()
 
 
+def local_identity_loss(whole, local, usable, users, words):
+    """Predict a cross-word identity prototype from each short ACC segment."""
+    z = F.normalize(whole.detach(),dim=1)
+    support = (words[:,None,None] != words[None,:,None]) & (
+        users[None,:,None] == torch.arange(1,11)[None,None,:])
+    prototypes = F.normalize(torch.einsum('bnu,nd->bud',support.to(z.dtype),z),dim=2)
+    assert support.any(1).all()
+    logits = torch.einsum('btd,bud->btu',F.normalize(local,dim=2),prototypes)/.1
+    losses = F.cross_entropy(logits.transpose(1,2),(users-1)[:,None].expand_as(usable),reduction='none')
+    return (losses*usable).sum()/usable.sum().clamp_min(1)
+
+
 def train(seed, fold, arm, x, valid, batches, labels, words, target, mask):
     torch.manual_seed(seed)
     model = Predictor('P3') if args.architecture == 'original' else model_for(args.architecture)
@@ -127,9 +139,15 @@ def train(seed, fold, arm, x, valid, batches, labels, words, target, mask):
     trace = []
     for step, batch in enumerate(batches, 1):
         optimizer.zero_grad()
-        pred = model(x[batch], valid[batch])
+        fine = args.architecture == 'fine_local'
+        if fine:
+            pred, local, usable = model(x[batch],valid[batch],segments=True)
+        else:
+            pred = model(x[batch], valid[batch])
         loss = (identity_loss(pred, classifier, labels[batch], words[batch]) if classifier is not None
                 else grouped_huber(pred, target[batch], mask[batch]))
+        if fine:
+            loss = loss + .1 * local_identity_loss(pred,local,usable,labels[batch],words[batch])
         loss.backward()
         grad = torch.nn.utils.clip_grad_norm_(parameters, 1, error_if_nonfinite=True)
         optimizer.step()
@@ -253,7 +271,8 @@ if __name__ == '__main__':
     parser.add_argument('--rms', action='store_true')
     parser.add_argument('--registration-cost', action='store_true')
     parser.add_argument('--architecture',
-                        choices=['original','multiscale','plain','attention_cnn','attention_multiscale','frequency_cnn'],
+                        choices=['original','multiscale','plain','attention_cnn','attention_multiscale',
+                                 'frequency_cnn','redim_time','fine_local'],
                         default='original')
     args = parser.parse_args()
     if args.architecture != 'original' and (args.rms or set(args.arms)-{'D0','D12'}):
