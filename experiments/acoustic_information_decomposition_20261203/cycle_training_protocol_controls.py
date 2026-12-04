@@ -35,19 +35,20 @@ def protocol(d):
     return used, users, words, vocab, enrollment, calibration, query
 
 
-def score(view, users, vocab, enrollment, evaluation, words, k, mode):
-    out = np.empty((len(evaluation), 10))
-    for i, uid in enumerate(backend.USERS):
+def score(view, users, vocab, enrollment, evaluation, words, k, mode, targets=backend.USERS):
+    out = np.empty((len(evaluation), len(targets)))
+    for column, uid in enumerate(targets):
+        i = uid - 1
         if mode == 'shared':
             ids = enrollment[:, :, :k].ravel()
             model = SVC(C=10, gamma='scale', class_weight='balanced').fit(view[i, ids], users[ids] == uid)
-            out[:, i] = model.decision_function(view[i, evaluation])
+            out[:, column] = model.decision_function(view[i, evaluation])
         else:
             for j, w in enumerate(vocab):
                 ids = enrollment[:, j, :k].ravel()
                 at = words[evaluation] == w
                 model = SVC(C=10, gamma='scale', class_weight='balanced').fit(view[i, ids], users[ids] == uid)
-                out[at, i] = model.decision_function(view[i, evaluation[at]])
+                out[at, column] = model.decision_function(view[i, evaluation[at]])
     return out
 
 
