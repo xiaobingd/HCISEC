@@ -25,8 +25,9 @@ OUT = study.OUT.parent/'vr_cycle_matched_cpu'
 ev = study.ev
 
 
-def audio_targets(data, idx):
-    cache = OUT/'fit_audio_spectra_private.npz'
+def audio_targets(data, idx, cache=None):
+    registration = cache is not None
+    cache = cache if registration else OUT/'fit_audio_spectra_private.npz'
     if cache.exists():
         with np.load(cache) as f:
             assert np.array_equal(f['indices'],idx)
@@ -34,16 +35,26 @@ def audio_targets(data, idx):
     result = np.zeros((len(idx),1,49,32),dtype=np.float32)
     valid = np.zeros(len(idx),dtype=bool)
     records = json.loads((SOURCE/'recordings_private.json').read_text(encoding='utf8'))
-    fit = [r for r in records if r['word'] in OPT]
-    assert len(fit)==120 and np.isin(data['word'][idx],OPT).all()
+    allowed = study.GALLERY if registration else OPT
+    fit = [r for r in records if r['word'] in allowed]
+    assert len(fit)==10*len(allowed) and np.isin(data['word'][idx],allowed).all()
     for row in fit:
         user,word = row['user'],row['word']
         stem=Path(row['stem'])
         meta=json.loads(stem.with_name(stem.name+'_meta.json').read_text(encoding='utf-8-sig'))
         _, pcm=wavfile.read(stem.parent/meta['full_audio'])
         assert pcm.dtype==np.int16
-        with np.load(SOURCE/'teacher_records'/f'u{user:02}_w{word:02}_private.npz') as tape:
-            rate,segments,_=clock_regions(tape['clock_frame_end'],tape['clock_host'])
+        clock_cache=SOURCE/'teacher_records'/f'u{user:02}_w{word:02}_private.npz'
+        if registration and not clock_cache.exists():
+            clock=np.genfromtxt(stem.with_name(stem.name+'_audio_timestamps.csv'),
+                                delimiter=',',names=True,encoding='utf-8-sig')
+            end=clock['frame_offset']+clock['frames']
+            host=clock['host_callback_perf_counter_s']
+            finite=np.isfinite(end)&np.isfinite(host)
+            rate,segments,_=clock_regions(end[finite],host[finite])
+        else:
+            with np.load(clock_cache) as tape:
+                rate,segments,_=clock_regions(tape['clock_frame_end'],tape['clock_host'])
         mono=pcm if pcm.ndim==1 else pcm[:,0]
         divisor=math.gcd(rate,16000)
         wave=signal.resample_poly(mono.astype(np.float32)/32768,16000//divisor,rate//divisor)
@@ -58,8 +69,9 @@ def audio_targets(data, idx):
                 result[i,0]=np.array([np.interp(grid,host[lo:hi],v[lo:hi]) for v in log_power])
                 valid[i]=True
     np.savez_compressed(cache,indices=idx,audio=result,valid=valid)
-    write_json(OUT/'pair_audit_public.json',dict(training_recordings=len(fit),valid=int(valid.sum()),
-        eligible=len(idx),development_calibration_query_audio_reads=0,physical_sync_verified=False))
+    if not registration:
+        write_json(OUT/'pair_audit_public.json',dict(training_recordings=len(fit),valid=int(valid.sum()),
+            eligible=len(idx),development_calibration_query_audio_reads=0,physical_sync_verified=False))
     return result,valid
 
 
