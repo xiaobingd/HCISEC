@@ -1,6 +1,7 @@
 """Strict same-word K2 comparison with registration-window-only Audio."""
 import argparse
 import json
+import os
 import wave
 
 import numpy as np
@@ -69,7 +70,9 @@ def registration_spectra(data, registrations):
                     specs[pair+offset,0]=np.array([np.interp(frame_grid,t,band) for band in log])
                     ok[pair+offset]=True
                     break
-    np.savez_compressed(path,indices=registrations,spectra=specs,valid=ok)
+    temporary=path.with_suffix(f'.{os.getpid()}.tmp.npz')
+    np.savez_compressed(temporary,indices=registrations,spectra=specs,valid=ok)
+    temporary.replace(path)
     return specs,ok
 
 
@@ -79,8 +82,11 @@ def normalize(value,fit):
 
 def run(_out,private,models,tasks,users,words,_roles,_prov,indices,_confirmed):
     OUT.mkdir(parents=True,exist_ok=True)
-    _,_,_,history=tasks[-1]
-    history=history[~np.isin(words[history],EN+ZH)]
+    _,_,calibration,history=tasks[-1]
+    if args.calibration:
+        history=calibration
+    else:
+        history=history[~np.isin(words[history],EN+ZH)]
     with np.load(SOURCE/'acc_private.npz') as data,np.load(CACHE/'reference_embeddings_private.npz') as ref:
         ordinal=data['ordinal'][indices]
         fit,refs=ref['indices'],ref['embeddings']
@@ -94,7 +100,8 @@ def run(_out,private,models,tasks,users,words,_roles,_prov,indices,_confirmed):
             assert not np.isin(q,r).any() and np.array_equal(np.unique(users[q]),ev.USERS)
             folds.append((int(word),r,q))
         reg=np.concatenate([r.ravel() for _,r,_ in folds])
-        assert len(np.unique(reg))==len(reg) and sum(len(q) for _,_,q in folds)==427
+        assert len(np.unique(reg))==len(reg)
+        assert sum(len(q) for _,_,q in folds)==(133 if args.calibration else 427)
         fit_audio,mask=cycle.audio_targets(data,fit)
         audio,paired=registration_spectra(data,indices[reg])
     coverage=paired.reshape(len(folds),10,2).sum(2)
@@ -178,7 +185,11 @@ if __name__=='__main__':
     p.add_argument('--seeds',type=int,nargs='+',choices=ev.SEEDS,default=[42])
     p.add_argument('--threads',type=int,default=4)
     p.add_argument('--pool-scores',action='store_true')
+    p.add_argument('--calibration',action='store_true')
     args=p.parse_args()
+    if args.calibration:
+        OUT=OUT/'calibration'
+        args.pool_scores=True
     torch.set_num_threads(args.threads)
     with threadpool_limits(args.threads):
         ev.run(coverage_confirmation=True,coverage_runner=run)
