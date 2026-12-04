@@ -146,7 +146,9 @@ def run(_out, private, models, tasks, u,w,roles,provenance,ii,confirmation):
     y=F.interpolate(torch.from_numpy(b),size=(40,32),mode='bilinear',align_corners=True)
     extra={}
     for seed in args.seeds:
-        spaces={arm:{} for arm in ('no_cycle','cycle_input','cycle_path')}
+        conditions = [(10,('cycle_input',))] if args.joint else [(0,('no_cycle',)),(10,('cycle_input','cycle_path'))]
+        names_for_run = ('cycle_input','joint') if args.joint else ('no_cycle','cycle_input','cycle_path')
+        spaces={arm:{} for arm in names_for_run}
         for fold,held in enumerate(FOLDS):
             back=np.isin(fit_w,held)
             train_idx=np.flatnonzero(~back & valid)
@@ -157,10 +159,12 @@ def run(_out, private, models, tasks, u,w,roles,provenance,ii,confirmation):
             a,both=normalize(x),normalize(y)
             rng=np.random.default_rng([seed,fold])
             batches=np.array([rng.choice(train_idx,8,replace=False) for _ in range(args.steps)])
-            for weight,names in [(0,('no_cycle',)),(10,('cycle_input','cycle_path'))]:
+            for weight,names in conditions:
                 ck=OUT/f's{seed}_f{fold}_w{weight}_n{args.steps}_private.pt'
+                if args.joint and not ck.is_file():
+                    raise FileNotFoundError(f'Joint evaluation requires frozen checkpoint {ck.name}')
                 g,f=train(a,both,batches,seed,weight,ck)
-                zs=embeddings(g,f,torch.cat((a[:len(idx)][back],a[len(idx):])),weight>0)
+                zs=embeddings(g,f,torch.cat((a[:len(idx)][back],a[len(idx):])),len(names)>1)
                 for arm,z in zip(names,zs):
                     hold=z[:back.sum()]
                     mean,std=hold.mean(0),hold.std(0).clip(1e-6)
@@ -168,10 +172,20 @@ def run(_out, private, models, tasks, u,w,roles,provenance,ii,confirmation):
                     train_z=ev.unit(np.column_stack((refs[fold][back],.5*z[:len(hold)])))
                     test_z=ev.unit(np.column_stack((models['ACC'][fold,seed],.5*z[len(hold):])))
                     spaces[arm][fold]=space(train_z,test_z,fit_u[back],fit_w[back])
+                    if args.joint:
+                        with np.load(private/f'seed{seed}'/f'predictions_fold{fold}_private.npz') as predictions:
+                            assert np.array_equal(predictions['indices'],idx)
+                            audio_hold=ev.unit(predictions['P3'][back].astype(float))
+                        audio_query=ev.unit(models['P3'][fold,seed][:,192:])
+                        scale=.5/np.sqrt(2)
+                        train_joint=ev.unit(np.column_stack((refs[fold][back],scale*z[:len(hold)],scale*audio_hold)))
+                        test_joint=ev.unit(np.column_stack((models['ACC'][fold,seed],scale*z[len(hold):],scale*audio_query)))
+                        spaces['joint'][fold]=space(train_joint,test_joint,fit_u[back],fit_w[back])
                 print(seed,fold,weight,len(train_idx),flush=True)
         for arm,v in spaces.items():
             extra[arm,seed]=v
-    content_gap.run(_out,private,models,tasks,u,w,roles,provenance,ii,confirmation,extra,OUT)
+    destination=OUT.parent/'vr_cycle_audio_joint' if args.joint else OUT
+    content_gap.run(_out,private,models,tasks,u,w,roles,provenance,ii,confirmation,extra,destination)
     reg=np.array([[np.flatnonzero((u==uid)&(w==word)&(ordinal==j))[0]
                    for word in study.GALLERY for j in (0,1)] for uid in ev.USERS]).reshape(10,4,2)
     _,_,cal,test=tasks[-1]
@@ -187,7 +201,7 @@ def run(_out, private, models, tasks, u,w,roles,provenance,ii,confirmation):
         for j,uid in enumerate(ev.USERS):
             rows.append(dict(arm=arm,seed=seed,user=int(uid),
                              **independent_metrics(u[test]==uid,scores[:,j],cut)))
-    write_json(OUT/'k8_public.json',dict(queries=len(test),calibration=len(cal),rows=rows,
+    write_json(destination/'k8_public.json',dict(queries=len(test),calibration=len(cal),rows=rows,
                training_steps=args.steps,generator='compact CPU pilot',
                paired_fusion_weight=.5,actual_query_audio_reads=0))
 
@@ -197,6 +211,7 @@ if __name__=='__main__':
     p.add_argument('--steps',type=int,default=200)
     p.add_argument('--seeds',type=int,nargs='+',choices=ev.SEEDS,default=ev.SEEDS)
     p.add_argument('--threads',type=int,default=3)
+    p.add_argument('--joint',action='store_true',help='Score frozen CycleGAN, acoustic CNN and their equal-budget joint representation.')
     args=p.parse_args()
     torch.set_num_threads(args.threads)
     with threadpool_limits(args.threads):
