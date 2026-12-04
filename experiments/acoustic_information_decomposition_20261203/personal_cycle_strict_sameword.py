@@ -109,7 +109,7 @@ def run(_out,private,models,tasks,users,words,_roles,_prov,indices,_confirmed):
     reg_b=F.interpolate(torch.from_numpy(audio),size=(40,32),mode='bilinear',align_corners=True)
     for seed in args.seeds:
         destination=OUT/f'seed{seed}_public.json'
-        if destination.is_file():
+        if destination.is_file() and not args.pool_scores:
             continue
         cfg=[]
         baseline=training_spaces(private,'ACC',{key:z for key,z in models['ACC'].items() if key[1]==seed})
@@ -134,7 +134,8 @@ def run(_out,private,models,tasks,users,words,_roles,_prov,indices,_confirmed):
         rows=[]
         for offset,(word,r,q) in enumerate(folds):
             file=OUT/f'word{word}_seed{seed}_public.json'
-            if file.is_file():
+            private_scores=OUT/f'word{word}_seed{seed}_scores_private.npz'
+            if file.is_file() and (not args.pool_scores or private_scores.is_file()):
                 rows.extend(json.loads(file.read_text()))
                 continue
             plain=make_scorer(baseline,{k:{} for k in baseline},r,'single')(q)
@@ -155,6 +156,11 @@ def run(_out,private,models,tasks,users,words,_roles,_prov,indices,_confirmed):
                     cols.append(v[2:]@prototype)
                 per_fold.append(np.column_stack(cols))
             personalized=ev.margin(np.mean(per_fold,axis=0))
+            if args.pool_scores:
+                temporary=private_scores.with_suffix('.tmp.npz')
+                np.savez_compressed(temporary,queries=indices[q],query_users=users[q],
+                                    ACC=plain,shared=common,personal=personalized)
+                temporary.replace(private_scores)
             new=[]
             for arm,scores in [('ACC',plain),('shared',common),('personal',personalized)]:
                 for j,uid in enumerate(ev.USERS):
@@ -171,6 +177,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--seeds',type=int,nargs='+',choices=ev.SEEDS,default=[42])
     p.add_argument('--threads',type=int,default=4)
+    p.add_argument('--pool-scores',action='store_true')
     args=p.parse_args()
     torch.set_num_threads(args.threads)
     with threadpool_limits(args.threads):
