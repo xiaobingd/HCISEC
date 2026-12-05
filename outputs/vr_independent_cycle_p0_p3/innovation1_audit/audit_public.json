@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "fit": 2080,
+    "registration": 120,
+    "calibration": 80,
+    "query": 120
+  },
+  "spectral_hash_cross_role_collisions": {
+    "fit_registration": 0,
+    "fit_calibration": 0,
+    "fit_query": 0,
+    "registration_calibration": 0,
+    "registration_query": 0,
+    "calibration_query": 0
+  },
+  "unique_ids": 3200,
+  "records": 3200,
+  "known_identity": true,
+  "shared_recording_windows": true,
+  "cycle_training_steps": 24,
+  "acc_checkpoint_keys": [
+    "encoder",
+    "mean",
+    "scale"
+  ],
+  "limitation": "IDs and exact spectral hashes do not certify independent physical recordings or overlapping raw windows"
+}
