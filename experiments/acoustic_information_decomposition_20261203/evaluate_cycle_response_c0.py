@@ -17,7 +17,7 @@ base = mei.base
 
 
 @torch.inference_mode()
-def evaluate(owner):
+def evaluate(owner, local_error=False):
     ids, users, words, enroll, cal, query = base.protocol()
     assert not np.intersect1d(enroll, np.r_[cal, query]).size
     assert not np.intersect1d(cal, query).size
@@ -46,7 +46,9 @@ def evaluate(owner):
     assert all((m[3] > 0).all() and m[5] > 0 for m in models)
     j = owner - 1
     g, _, xm, xs, am, ast = models[j]
-    data = {name: [] for name in ('input256', 'cycle256', 'cycle_stats720', 'personal', 'background', 'difference')}
+    names = ('error_difference', 'normalized_error_difference') if local_error else (
+        'input256', 'cycle256', 'cycle_stats720', 'personal', 'background', 'difference')
+    data = {name: [] for name in names}
     scalar = []
     for x in raw.split(32):
         normalized = ((x-xm)/xs).clamp(-1, 1)
@@ -58,15 +60,25 @@ def evaluate(owner):
         background = torch.stack([p for i,p in enumerate(response) if i != j]).mean(0)
         ru, rb = (x-own)/ref, (x-background)/ref
         delta = ru-rb
-        data['input256'].append(mei.pooled(h).numpy())
-        data['cycle256'].append(mei.pooled(g.encoder(((own-xm)/xs).clamp(-1, 1))).numpy())
-        for key, value in [('cycle_stats720',(own-xm)/xs),('personal',ru),('background',rb),('difference',delta)]:
-            data[key].append(mei.cycle_statistics(value).numpy())
+        if local_error:
+            advantage = rb.abs() - ru.abs()
+            relative = advantage / (rb.abs() + ru.abs() + 1e-6)
+            for key, value in zip(names, (advantage, relative)):
+                stats = mei.cycle_statistics(value)
+                # Keep signed average preference at each frequency, including its overall level.
+                stats[:, :120] = value.mean(-1).flatten(1)
+                data[key].append(stats.numpy())
+        else:
+            data['input256'].append(mei.pooled(h).numpy())
+            data['cycle256'].append(mei.pooled(g.encoder(((own-xm)/xs).clamp(-1, 1))).numpy())
+            for key, value in [('cycle_stats720',(own-xm)/xs),('personal',ru),('background',rb),('difference',delta)]:
+                data[key].append(mei.cycle_statistics(value).numpy())
         scalar.append((rb.abs()-ru.abs()).mean((1,2,3)).numpy())
     own_rows = enroll[j].ravel()
     views = {'ACC': acc}
     features = {k: np.concatenate(samples) for k, samples in data.items()}
-    features['joint_residual'] = np.column_stack([features[k] for k in ('personal','background','difference')])
+    if not local_error:
+        features['joint_residual'] = np.column_stack([features[k] for k in ('personal','background','difference')])
     for key, z in features.items():
         z = base.replay.unit(StandardScaler().fit(z[own_rows]).transform(z))
         views[key] = np.column_stack((acc, .5*z))/np.sqrt(1.25)
@@ -112,14 +124,18 @@ def evaluate(owner):
     report = dict(owner=owner, words=40, checkpoint_sha256=hashes, results=results,
                   background=[u for u in stage_a.OWNERS if u != owner], query_audio=False,
                   alpha=.5, match_policy='Q95 impostor calibration, same-word registration')
-    base.replay.write(stage_a.OUT / f'u{owner:02}_c0_public.json',report)
+    tag = 'c0_local_error' if local_error else 'c0'
+    if local_error:
+        report.update(epsilon=1e-6, pooling='per-axis/bin signed mean, temporal spread and four centered segment means')
+    base.replay.write(stage_a.OUT / f'u{owner:02}_{tag}_public.json',report)
     print(f'U{owner:02} C0 complete',flush=True)
 
 
 if __name__ == '__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--owner',required=True,type=int,choices=stage_a.OWNERS)
+    p.add_argument('--local-error', action='store_true')
     args=p.parse_args()
     torch.set_num_threads(2)
     with threadpool_limits(2):
-        evaluate(args.owner)
+        evaluate(args.owner, args.local_error)
