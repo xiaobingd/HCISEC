@@ -20,6 +20,7 @@ OUT = base.OUT / 'mei_identity_cycle'
 METHODS = ('mei', 'identity_only', 'mei_identity')
 STATS_METHODS = ('mei_stats_fixed', 'mei_stats_adaptive')
 REPEAT_METHODS = ('mei_repeat', 'mei_repeat_guard')
+ACC_CONTROL = 'acc_repeat'
 STEPS = base.TRAINING_STEPS
 BRANCHES = ('input256', 'cycle256', 'cycle_stats720')
 PROBE_WORDS = np.arange(0, 40, 4)
@@ -44,13 +45,18 @@ def mei_audio(wave):
     return np.stack([np.interp(np.linspace(0, time[-1], 32), time, band) for band in bands]).astype('float32')
 
 
-def prepare():
+def prepare(owners):
     sample_ids, _, _, enroll, _, _ = base.protocol()
     raw = three_axis_acc(sample_ids)
-    ids = enroll[:3]
-    waves = registration.enrollment_waveforms(sample_ids[ids.ravel()])
-    audio = np.stack([mei_audio(wave) for wave in waves]).reshape(3, 40, 3, 1, 40, 32)
-    np.savez_compressed(OUT / 'enrollment_private.npz', acc=raw[ids].numpy(), audio=audio)
+    acc = np.zeros((max(owners), 40, 3, 3, 40, 32), dtype=np.float32)
+    audio = np.zeros((max(owners), 40, 3, 1, 40, 32), dtype=np.float32)
+    for owner in owners:
+        ids = enroll[owner - 1]
+        waves = registration.enrollment_waveforms(sample_ids[ids.ravel()])
+        acc[owner - 1] = raw[ids].numpy()
+        audio[owner - 1] = np.stack([mei_audio(wave) for wave in waves]).reshape(40, 3, 1, 40, 32)
+        print(f'U{owner:02} 120 paired registration takes ready', flush=True)
+    np.savez_compressed(OUT / 'enrollment_private.npz', acc=acc, audio=audio)
 
 
 def acc_scale(x, own):
@@ -120,24 +126,32 @@ def train(owner, method, acc, audio, device, holdout_take=None):
     path = OUT / f'u{owner:02}_{method}_private.pt'
     if path.is_file():
         return
+    target = owner - 1
+    if target >= len(acc):
+        raise ValueError('The enrollment pack is missing the requested user')
+    if method not in ('mei', 'mei_repeat', ACC_CONTROL) and len(acc) != 3:
+        raise ValueError('The three-user identity controls require their original cohort')
     torch.manual_seed(42)
     rng = np.random.default_rng(42 + owner)
     episodic_rng = np.random.default_rng(8400 + owner)
     g = Generator(3, 1).to(device)
-    target = owner - 1
     own = acc[target].flatten(0, 1)
     acc = acc_scale(acc, own).to(device)
     own = acc[target].flatten(0, 1)
     if method == 'identity_only':
         weights = list(g.encoder.parameters())
     else:
-        paired = audio[target].flatten(0, 1)
-        paired = ((paired - paired.mean()) / (3 * paired.std(unbiased=False))).clamp(-1, 1).to(device)
         f = Generator(1, 3).to(device)
-        da, db = Discriminator(3).to(device), Discriminator(1).to(device)
-        discriminators = list(da.parameters()) + list(db.parameters())
-        disc_opt = torch.optim.Adam(discriminators, lr=2e-4, betas=(.5, .999))
         weights = list(g.parameters()) + list(f.parameters())
+        if method != ACC_CONTROL:
+            paired = audio[target].flatten(0, 1)
+            spread = paired.std(unbiased=False)
+            if not torch.isfinite(spread) or spread <= 0:
+                raise ValueError('The requested user is missing paired training Audio')
+            paired = ((paired - paired.mean()) / (3 * spread)).clamp(-1, 1).to(device)
+            da, db = Discriminator(3).to(device), Discriminator(1).to(device)
+            discriminators = list(da.parameters()) + list(db.parameters())
+            disc_opt = torch.optim.Adam(discriminators, lr=2e-4, betas=(.5, .999))
     opt = torch.optim.Adam(weights, lr=2e-4, betas=(.5, .999))
     identity_weight = 1.
     weight_history = []
@@ -145,7 +159,10 @@ def train(owner, method, acc, audio, device, holdout_take=None):
         lr = 2e-4 * min(1, 2 * (STEPS - step + 1) / STEPS)
         opt.param_groups[0]['lr'] = lr
         ids = rng.choice(len(own), 16, replace=False)
-        if method != 'identity_only':
+        if method == ACC_CONTROL:
+            a = own[ids]
+            gen = 10 * F.l1_loss(f(g(a)), a)
+        elif method != 'identity_only':
             for p in discriminators:
                 p.requires_grad_(False)
             a, b = own[ids], paired[ids]
@@ -169,12 +186,12 @@ def train(owner, method, acc, audio, device, holdout_take=None):
                 held = [int(episodic_rng.integers(3))]
                 margins = stats_margins(g, f, acc, target, words, held)
                 identity = F.softplus(10 * (.15 - margins)).mean()
-            elif method in REPEAT_METHODS:
+            elif method in REPEAT_METHODS + (ACC_CONTROL,):
                 identity = repeat_identity_loss(g, f, acc, target, episodic_rng, method == 'mei_repeat_guard')
             else:
                 identity = verification_episode(g, acc, target, episodic_rng)
             if step == 1:
-                parts = [g.encoder] + ([f.encoder] if method in STATS_METHODS + REPEAT_METHODS else [])
+                parts = [g.encoder] + ([f.encoder] if method in STATS_METHODS + REPEAT_METHODS + (ACC_CONTROL,) else [])
                 norms = []
                 for part in parts:
                     grads = torch.autograd.grad(identity, list(part.parameters()), retain_graph=True)
@@ -187,7 +204,7 @@ def train(owner, method, acc, audio, device, holdout_take=None):
         gen.backward()
         torch.nn.utils.clip_grad_norm_(weights, 5, error_if_nonfinite=True)
         opt.step()
-        if method != 'identity_only':
+        if method not in ('identity_only', ACC_CONTROL):
             disc_opt.param_groups[0]['lr'] = lr
             for p in discriminators:
                 p.requires_grad_(True)
@@ -209,18 +226,23 @@ def train(owner, method, acc, audio, device, holdout_take=None):
 
 
 @torch.inference_mode()
-def features(g, f, x):
-    result = {name: [] for name in (BRANCHES if f is not None else BRANCHES[:1])}
+def features(g, f, x, stats_only=False):
+    if stats_only and f is None:
+        raise ValueError('Cycle statistics require both reconstruction networks')
+    names = BRANCHES[2:] if stats_only else BRANCHES if f is not None else BRANCHES[:1]
+    result = {name: [] for name in names}
     for batch in x.split(32):
-        result['input256'].append(pooled(g.encoder(batch)))
+        if not stats_only:
+            result['input256'].append(pooled(g.encoder(batch)))
         if f is not None:
             reconstructed = f(g(batch))
-            result['cycle256'].append(pooled(g.encoder(reconstructed)))
+            if not stats_only:
+                result['cycle256'].append(pooled(g.encoder(reconstructed)))
             result['cycle_stats720'].append(cycle_statistics(reconstructed))
     return {key: torch.cat(values).numpy() for key, values in result.items()}
 
 
-def evaluate(owner, method):
+def evaluate(owner, method, stats_only=False):
     ids, users, words, enroll, cal, query = base.protocol()
     acc = base.train_acc(ids, users, enroll)
     raw = three_axis_acc(ids)
@@ -234,7 +256,7 @@ def evaluate(owner, method):
     if 'F' in ck:
         f = Generator(1, 3).eval()
         f.load_state_dict(ck['F'])
-    branches = features(g, f, acc_scale(raw, raw[own]))
+    branches = features(g, f, acc_scale(raw, raw[own]), stats_only)
     inputs = {'ACC': acc}
     cycle_readout = None
     for name, z in branches.items():
@@ -269,12 +291,15 @@ def evaluate(owner, method):
     if method in STATS_METHODS:
         report.update(identity_target='cycle_stats720', identity_probe_words=PROBE_WORDS.tolist(),
                       identity_weight_history=ck['weight_history'])
-    if method in REPEAT_METHODS:
+    if method in REPEAT_METHODS + (ACC_CONTROL,):
         from audit_all40_cycle_distances import distances
         query_cells = query.reshape(len(base.USERS), len(base.WORDS), 3)
         report.update(identity_target='cycle_stats720', identity_repeat_weight=2,
                       identity_guard_weight=.25 if method == 'mei_repeat_guard' else 0,
                       cycle_geometry=distances(cycle_readout, owner, enroll, query_cells))
+        if method == ACC_CONTROL:
+            report.update(training_modalities=['ACC'], matching_inference_architecture='G(3,1) and F(1,3)',
+                          reconstruction_loss='ACC self-reconstruction L1')
     base.replay.write(OUT / f'u{owner:02}_{method}_public.json', report)
     print(report, flush=True)
 
@@ -282,13 +307,14 @@ def evaluate(owner, method):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage', choices=('prepare', 'train', 'evaluate'))
-    parser.add_argument('--owners', nargs='+', type=int, choices=(1, 2, 3), default=[1, 2, 3])
-    parser.add_argument('--methods', nargs='+', choices=METHODS + STATS_METHODS + REPEAT_METHODS, default=METHODS)
+    parser.add_argument('--owners', nargs='+', type=int, choices=range(1, 11), default=[1, 2, 3])
+    parser.add_argument('--methods', nargs='+', choices=METHODS + STATS_METHODS + REPEAT_METHODS + (ACC_CONTROL,), default=METHODS)
     parser.add_argument('--device', choices=('cpu', 'cuda'), default='cpu')
     parser.add_argument('--threads', type=int, default=2)
     parser.add_argument('--output-dir', type=Path)
     parser.add_argument('--holdout-take', type=int, choices=(1, 2, 3),
                         help='Exclude one registration take from repeat-only training')
+    parser.add_argument('--stats-only', action='store_true', help='Evaluate cycle statistics and ACC only')
     args = parser.parse_args()
     if args.holdout_take is not None:
         if args.stage != 'train' or args.methods != ['mei_repeat'] or args.output_dir is None:
@@ -299,11 +325,11 @@ if __name__ == '__main__':
     torch.set_num_threads(args.threads)
     with threadpool_limits(args.threads):
         if args.stage == 'prepare':
-            prepare()
+            prepare(args.owners)
         elif args.stage == 'train':
             with np.load(OUT / 'enrollment_private.npz') as data:
                 a, b = (torch.from_numpy(data[k]) for k in ('acc', 'audio'))
-            assert a.shape == (3, 40, 3, 3, 40, 32) and b.shape == (3, 40, 3, 1, 40, 32)
+            assert a.shape[1:] == (40, 3, 3, 40, 32) and b.shape == (len(a), 40, 3, 1, 40, 32)
             if args.holdout_take is not None:
                 keep = [i for i in range(3) if i != args.holdout_take - 1]
                 a, b = a[:, :, keep], b[:, :, keep]
@@ -313,4 +339,4 @@ if __name__ == '__main__':
         else:
             for owner in args.owners:
                 for method in args.methods:
-                    evaluate(owner, method)
+                    evaluate(owner, method, args.stats_only)

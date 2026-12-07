@@ -1,0 +1,2514 @@
+{
+  "u01": {
+    "mei": {
+      "owner": 1,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.95,
+          "far": 0.06851851851851852,
+          "frr": 0.050000000000000044,
+          "hter": 0.05925925925925928,
+          "auc": 0.9878240740740741,
+          "eer": 0.056944444444444464,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9583333333333334,
+          "far": 0.06296296296296296,
+          "frr": 0.04166666666666663,
+          "hter": 0.05231481481481479,
+          "auc": 0.9880169753086419,
+          "eer": 0.05740740740740746,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.95,
+          "far": 0.06111111111111111,
+          "frr": 0.050000000000000044,
+          "hter": 0.05555555555555558,
+          "auc": 0.9815663580246914,
+          "eer": 0.0537037037037037,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9416666666666667,
+          "far": 0.06296296296296296,
+          "frr": 0.05833333333333335,
+          "hter": 0.06064814814814815,
+          "auc": 0.977037037037037,
+          "eer": 0.06018518518518523,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 1,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.95,
+          "far": 0.06851851851851852,
+          "frr": 0.050000000000000044,
+          "hter": 0.05925925925925928,
+          "auc": 0.9878240740740741,
+          "eer": 0.056944444444444464,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9583333333333334,
+          "far": 0.07407407407407407,
+          "frr": 0.04166666666666663,
+          "hter": 0.05787037037037035,
+          "auc": 0.9858564814814814,
+          "eer": 0.06620370370370365,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.95,
+          "far": 0.06111111111111111,
+          "frr": 0.050000000000000044,
+          "hter": 0.05555555555555558,
+          "auc": 0.9815663580246914,
+          "eer": 0.0537037037037037,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9333333333333333,
+          "far": 0.06481481481481481,
+          "frr": 0.06666666666666665,
+          "hter": 0.06574074074074074,
+          "auc": 0.9746527777777777,
+          "eer": 0.06990740740740742,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.45428603887557983,
+        "nearest_impostor_distance": 0.2852541506290436,
+        "gap": -0.16903187334537506,
+        "words_positive_gap": 10
+      }
+    },
+    "acc_repeat": {
+      "owner": 1,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.95,
+          "far": 0.06851851851851852,
+          "frr": 0.050000000000000044,
+          "hter": 0.05925925925925928,
+          "auc": 0.9878240740740741,
+          "eer": 0.056944444444444464,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.95,
+          "far": 0.06759259259259259,
+          "frr": 0.050000000000000044,
+          "hter": 0.05879629629629632,
+          "auc": 0.9858179012345678,
+          "eer": 0.056481481481481466,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.95,
+          "far": 0.06111111111111111,
+          "frr": 0.050000000000000044,
+          "hter": 0.05555555555555558,
+          "auc": 0.9815663580246914,
+          "eer": 0.0537037037037037,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9416666666666667,
+          "far": 0.07685185185185185,
+          "frr": 0.05833333333333335,
+          "hter": 0.06759259259259259,
+          "auc": 0.975300925925926,
+          "eer": 0.05601851851851858,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.47468146681785583,
+        "nearest_impostor_distance": 0.31366777420043945,
+        "gap": -0.16101369261741638,
+        "words_positive_gap": 9
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  },
+  "u02": {
+    "mei": {
+      "owner": 2,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "input256": 256,
+        "cycle256": 256,
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9083333333333333,
+          "far": 0.05740740740740741,
+          "frr": 0.09166666666666667,
+          "hter": 0.07453703703703704,
+          "auc": 0.9799691358024691,
+          "eer": 0.08194444444444443,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.8833333333333333,
+          "far": 0.07037037037037037,
+          "frr": 0.1166666666666667,
+          "hter": 0.09351851851851853,
+          "auc": 0.9743055555555555,
+          "eer": 0.09120370370370373,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.8916666666666667,
+          "far": 0.06666666666666667,
+          "frr": 0.10833333333333328,
+          "hter": 0.08749999999999997,
+          "auc": 0.9715277777777778,
+          "eer": 0.10601851851851846,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8916666666666667,
+          "far": 0.0712962962962963,
+          "frr": 0.10833333333333328,
+          "hter": 0.08981481481481479,
+          "auc": 0.9742206790123457,
+          "eer": 0.08148148148148154,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.875,
+          "far": 0.05185185185185185,
+          "frr": 0.125,
+          "hter": 0.08842592592592592,
+          "auc": 0.9666435185185185,
+          "eer": 0.0847222222222222,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.8583333333333333,
+          "far": 0.05,
+          "frr": 0.14166666666666672,
+          "hter": 0.09583333333333335,
+          "auc": 0.968996913580247,
+          "eer": 0.08287037037037043,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.8416666666666667,
+          "far": 0.05,
+          "frr": 0.15833333333333333,
+          "hter": 0.10416666666666666,
+          "auc": 0.9668441358024691,
+          "eer": 0.07453703703703696,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.875,
+          "far": 0.04814814814814815,
+          "frr": 0.125,
+          "hter": 0.08657407407407408,
+          "auc": 0.9668595679012346,
+          "eer": 0.07453703703703696,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 2,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "input256": 256,
+        "cycle256": 256,
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9083333333333333,
+          "far": 0.05740740740740741,
+          "frr": 0.09166666666666667,
+          "hter": 0.07453703703703704,
+          "auc": 0.9799691358024691,
+          "eer": 0.08194444444444443,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.8833333333333333,
+          "far": 0.06759259259259259,
+          "frr": 0.1166666666666667,
+          "hter": 0.09212962962962964,
+          "auc": 0.9730092592592592,
+          "eer": 0.09953703703703703,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.875,
+          "far": 0.07962962962962963,
+          "frr": 0.125,
+          "hter": 0.10231481481481482,
+          "auc": 0.9702006172839506,
+          "eer": 0.10879629629629622,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9083333333333333,
+          "far": 0.053703703703703705,
+          "frr": 0.09166666666666667,
+          "hter": 0.07268518518518519,
+          "auc": 0.9755092592592591,
+          "eer": 0.07268518518518519,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.875,
+          "far": 0.05185185185185185,
+          "frr": 0.125,
+          "hter": 0.08842592592592592,
+          "auc": 0.9666435185185185,
+          "eer": 0.0847222222222222,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.85,
+          "far": 0.05092592592592592,
+          "frr": 0.15000000000000002,
+          "hter": 0.10046296296296298,
+          "auc": 0.9684567901234568,
+          "eer": 0.07546296296296295,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.8416666666666667,
+          "far": 0.05185185185185185,
+          "frr": 0.15833333333333333,
+          "hter": 0.10509259259259258,
+          "auc": 0.9658641975308642,
+          "eer": 0.08657407407407408,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8666666666666667,
+          "far": 0.05277777777777778,
+          "frr": 0.1333333333333333,
+          "hter": 0.09305555555555554,
+          "auc": 0.9678935185185186,
+          "eer": 0.07499999999999996,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.3323407471179962,
+        "nearest_impostor_distance": 0.1921025961637497,
+        "gap": -0.14023813605308533,
+        "words_positive_gap": 5
+      }
+    },
+    "acc_repeat": {
+      "owner": 2,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "input256": 256,
+        "cycle256": 256,
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9083333333333333,
+          "far": 0.05740740740740741,
+          "frr": 0.09166666666666667,
+          "hter": 0.07453703703703704,
+          "auc": 0.9799691358024691,
+          "eer": 0.08194444444444443,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.9083333333333333,
+          "far": 0.07037037037037037,
+          "frr": 0.09166666666666667,
+          "hter": 0.08101851851851852,
+          "auc": 0.9761188271604938,
+          "eer": 0.08333333333333331,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.875,
+          "far": 0.075,
+          "frr": 0.125,
+          "hter": 0.1,
+          "auc": 0.9723379629629629,
+          "eer": 0.09212962962962962,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8666666666666667,
+          "far": 0.06944444444444445,
+          "frr": 0.1333333333333333,
+          "hter": 0.10138888888888888,
+          "auc": 0.9713425925925926,
+          "eer": 0.09259259259259262,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.875,
+          "far": 0.05185185185185185,
+          "frr": 0.125,
+          "hter": 0.08842592592592592,
+          "auc": 0.9666435185185185,
+          "eer": 0.0847222222222222,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.875,
+          "far": 0.05092592592592592,
+          "frr": 0.125,
+          "hter": 0.08796296296296297,
+          "auc": 0.9699305555555555,
+          "eer": 0.07499999999999996,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.8833333333333333,
+          "far": 0.05277777777777778,
+          "frr": 0.1166666666666667,
+          "hter": 0.08472222222222224,
+          "auc": 0.9660262345679012,
+          "eer": 0.08148148148148154,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8583333333333333,
+          "far": 0.049074074074074076,
+          "frr": 0.14166666666666672,
+          "hter": 0.0953703703703704,
+          "auc": 0.9667515432098764,
+          "eer": 0.0847222222222222,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.31870320439338684,
+        "nearest_impostor_distance": 0.19218358397483826,
+        "gap": -0.1265195906162262,
+        "words_positive_gap": 6
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  },
+  "u03": {
+    "mei": {
+      "owner": 3,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "input256": 256,
+        "cycle256": 256,
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.975,
+          "far": 0.05648148148148148,
+          "frr": 0.025000000000000022,
+          "hter": 0.04074074074074075,
+          "auc": 0.9931095679012345,
+          "eer": 0.05092592592592593,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.9666666666666667,
+          "far": 0.05740740740740741,
+          "frr": 0.033333333333333326,
+          "hter": 0.045370370370370366,
+          "auc": 0.9916743827160495,
+          "eer": 0.043518518518518456,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.975,
+          "far": 0.058333333333333334,
+          "frr": 0.025000000000000022,
+          "hter": 0.04166666666666668,
+          "auc": 0.9913194444444444,
+          "eer": 0.05046296296296293,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9666666666666667,
+          "far": 0.05925925925925926,
+          "frr": 0.033333333333333326,
+          "hter": 0.046296296296296294,
+          "auc": 0.9923225308641975,
+          "eer": 0.039351851851851805,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9416666666666667,
+          "far": 0.05277777777777778,
+          "frr": 0.05833333333333335,
+          "hter": 0.055555555555555566,
+          "auc": 0.9865354938271604,
+          "eer": 0.06064814814814812,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.9416666666666667,
+          "far": 0.05740740740740741,
+          "frr": 0.05833333333333335,
+          "hter": 0.05787037037037038,
+          "auc": 0.9809567901234568,
+          "eer": 0.05787037037037035,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.9333333333333333,
+          "far": 0.05277777777777778,
+          "frr": 0.06666666666666665,
+          "hter": 0.05972222222222222,
+          "auc": 0.9765432098765433,
+          "eer": 0.058796296296296346,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.95,
+          "far": 0.06296296296296296,
+          "frr": 0.050000000000000044,
+          "hter": 0.0564814814814815,
+          "auc": 0.9876929012345679,
+          "eer": 0.05740740740740746,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 3,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "input256": 256,
+        "cycle256": 256,
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.975,
+          "far": 0.05648148148148148,
+          "frr": 0.025000000000000022,
+          "hter": 0.04074074074074075,
+          "auc": 0.9931095679012345,
+          "eer": 0.05092592592592593,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.9583333333333334,
+          "far": 0.053703703703703705,
+          "frr": 0.04166666666666663,
+          "hter": 0.047685185185185164,
+          "auc": 0.9917669753086419,
+          "eer": 0.04907407407407405,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.9583333333333334,
+          "far": 0.058333333333333334,
+          "frr": 0.04166666666666663,
+          "hter": 0.04999999999999998,
+          "auc": 0.991604938271605,
+          "eer": 0.04074074074074069,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9666666666666667,
+          "far": 0.06296296296296296,
+          "frr": 0.033333333333333326,
+          "hter": 0.04814814814814814,
+          "auc": 0.9928935185185186,
+          "eer": 0.04259259259259257,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9416666666666667,
+          "far": 0.05277777777777778,
+          "frr": 0.05833333333333335,
+          "hter": 0.055555555555555566,
+          "auc": 0.9865354938271604,
+          "eer": 0.06064814814814812,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.9416666666666667,
+          "far": 0.05925925925925926,
+          "frr": 0.05833333333333335,
+          "hter": 0.058796296296296305,
+          "auc": 0.9808796296296296,
+          "eer": 0.05972222222222223,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.9333333333333333,
+          "far": 0.049074074074074076,
+          "frr": 0.06666666666666665,
+          "hter": 0.057870370370370364,
+          "auc": 0.9777932098765432,
+          "eer": 0.056944444444444464,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9416666666666667,
+          "far": 0.06018518518518518,
+          "frr": 0.05833333333333335,
+          "hter": 0.05925925925925926,
+          "auc": 0.9855015432098766,
+          "eer": 0.05787037037037035,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.2780197560787201,
+        "nearest_impostor_distance": 0.1746138036251068,
+        "gap": -0.10340595245361328,
+        "words_positive_gap": 10
+      }
+    },
+    "acc_repeat": {
+      "owner": 3,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "input256": 256,
+        "cycle256": 256,
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.975,
+          "far": 0.05648148148148148,
+          "frr": 0.025000000000000022,
+          "hter": 0.04074074074074075,
+          "auc": 0.9931095679012345,
+          "eer": 0.05092592592592593,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.9583333333333334,
+          "far": 0.05555555555555555,
+          "frr": 0.04166666666666663,
+          "hter": 0.04861111111111109,
+          "auc": 0.9915432098765432,
+          "eer": 0.050000000000000044,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.9666666666666667,
+          "far": 0.05648148148148148,
+          "frr": 0.033333333333333326,
+          "hter": 0.0449074074074074,
+          "auc": 0.9911033950617284,
+          "eer": 0.049537037037037046,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.95,
+          "far": 0.05,
+          "frr": 0.050000000000000044,
+          "hter": 0.050000000000000024,
+          "auc": 0.9923765432098766,
+          "eer": 0.050000000000000044,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9416666666666667,
+          "far": 0.05277777777777778,
+          "frr": 0.05833333333333335,
+          "hter": 0.055555555555555566,
+          "auc": 0.9865354938271604,
+          "eer": 0.06064814814814812,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "input256": {
+          "tar": 0.9416666666666667,
+          "far": 0.058333333333333334,
+          "frr": 0.05833333333333335,
+          "hter": 0.05833333333333334,
+          "auc": 0.9836728395061729,
+          "eer": 0.06342592592592589,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle256": {
+          "tar": 0.9416666666666667,
+          "far": 0.05277777777777778,
+          "frr": 0.05833333333333335,
+          "hter": 0.055555555555555566,
+          "auc": 0.9791126543209876,
+          "eer": 0.0532407407407407,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.95,
+          "far": 0.05462962962962963,
+          "frr": 0.050000000000000044,
+          "hter": 0.05231481481481484,
+          "auc": 0.985216049382716,
+          "eer": 0.050000000000000044,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.2968531548976898,
+        "nearest_impostor_distance": 0.20174913108348846,
+        "gap": -0.09510401636362076,
+        "words_positive_gap": 8
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  },
+  "u04": {
+    "mei": {
+      "owner": 4,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.975,
+          "far": 0.05092592592592592,
+          "frr": 0.025000000000000022,
+          "hter": 0.037962962962962976,
+          "auc": 0.9957484567901234,
+          "eer": 0.02175925925925931,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9916666666666667,
+          "far": 0.041666666666666664,
+          "frr": 0.008333333333333304,
+          "hter": 0.024999999999999984,
+          "auc": 0.9972145061728396,
+          "eer": 0.025462962962962965,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9666666666666667,
+          "far": 0.049074074074074076,
+          "frr": 0.033333333333333326,
+          "hter": 0.0412037037037037,
+          "auc": 0.9953317901234568,
+          "eer": 0.031944444444444386,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.975,
+          "far": 0.05092592592592592,
+          "frr": 0.025000000000000022,
+          "hter": 0.037962962962962976,
+          "auc": 0.9954783950617284,
+          "eer": 0.03379629629629627,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 4,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.975,
+          "far": 0.05092592592592592,
+          "frr": 0.025000000000000022,
+          "hter": 0.037962962962962976,
+          "auc": 0.9957484567901234,
+          "eer": 0.02175925925925931,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.05277777777777778,
+          "frr": 0.01666666666666672,
+          "hter": 0.03472222222222225,
+          "auc": 0.9966280864197531,
+          "eer": 0.023611111111111083,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9666666666666667,
+          "far": 0.049074074074074076,
+          "frr": 0.033333333333333326,
+          "hter": 0.0412037037037037,
+          "auc": 0.9953317901234568,
+          "eer": 0.031944444444444386,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.975,
+          "far": 0.04814814814814815,
+          "frr": 0.025000000000000022,
+          "hter": 0.036574074074074085,
+          "auc": 0.9956018518518519,
+          "eer": 0.02685185185185185,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.24837246537208557,
+        "nearest_impostor_distance": 0.19165751338005066,
+        "gap": -0.05671496316790581,
+        "words_positive_gap": 14
+      }
+    },
+    "acc_repeat": {
+      "owner": 4,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.975,
+          "far": 0.05092592592592592,
+          "frr": 0.025000000000000022,
+          "hter": 0.037962962962962976,
+          "auc": 0.9957484567901234,
+          "eer": 0.02175925925925931,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.046296296296296294,
+          "frr": 0.01666666666666672,
+          "hter": 0.031481481481481506,
+          "auc": 0.9957716049382717,
+          "eer": 0.03425925925925927,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9666666666666667,
+          "far": 0.049074074074074076,
+          "frr": 0.033333333333333326,
+          "hter": 0.0412037037037037,
+          "auc": 0.9953317901234568,
+          "eer": 0.031944444444444386,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.05648148148148148,
+          "frr": 0.01666666666666672,
+          "hter": 0.0365740740740741,
+          "auc": 0.9952160493827161,
+          "eer": 0.025925925925925963,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.29493284225463867,
+        "nearest_impostor_distance": 0.1981220543384552,
+        "gap": -0.09681080281734467,
+        "words_positive_gap": 8
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  },
+  "u05": {
+    "mei": {
+      "owner": 5,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.8333333333333334,
+          "far": 0.04722222222222222,
+          "frr": 0.16666666666666663,
+          "hter": 0.10694444444444443,
+          "auc": 0.9703780864197531,
+          "eer": 0.08379629629629631,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8083333333333333,
+          "far": 0.05185185185185185,
+          "frr": 0.19166666666666665,
+          "hter": 0.12175925925925925,
+          "auc": 0.9700077160493826,
+          "eer": 0.09074074074074073,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.75,
+          "far": 0.049074074074074076,
+          "frr": 0.25,
+          "hter": 0.14953703703703702,
+          "auc": 0.9406018518518517,
+          "eer": 0.11805555555555558,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.7833333333333333,
+          "far": 0.044444444444444446,
+          "frr": 0.21666666666666667,
+          "hter": 0.13055555555555556,
+          "auc": 0.9458179012345679,
+          "eer": 0.12638888888888888,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 5,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.8333333333333334,
+          "far": 0.04722222222222222,
+          "frr": 0.16666666666666663,
+          "hter": 0.10694444444444443,
+          "auc": 0.9703780864197531,
+          "eer": 0.08379629629629631,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.7916666666666666,
+          "far": 0.04722222222222222,
+          "frr": 0.20833333333333337,
+          "hter": 0.1277777777777778,
+          "auc": 0.9680478395061729,
+          "eer": 0.08981481481481485,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.75,
+          "far": 0.049074074074074076,
+          "frr": 0.25,
+          "hter": 0.14953703703703702,
+          "auc": 0.9406018518518517,
+          "eer": 0.11805555555555558,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.7916666666666666,
+          "far": 0.04814814814814815,
+          "frr": 0.20833333333333337,
+          "hter": 0.12824074074074077,
+          "auc": 0.9452160493827161,
+          "eer": 0.1162037037037037,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.23417997360229492,
+        "nearest_impostor_distance": 0.1446680724620819,
+        "gap": -0.0895119160413742,
+        "words_positive_gap": 12
+      }
+    },
+    "acc_repeat": {
+      "owner": 5,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.8333333333333334,
+          "far": 0.04722222222222222,
+          "frr": 0.16666666666666663,
+          "hter": 0.10694444444444443,
+          "auc": 0.9703780864197531,
+          "eer": 0.08379629629629631,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8166666666666667,
+          "far": 0.04351851851851852,
+          "frr": 0.18333333333333335,
+          "hter": 0.11342592592592593,
+          "auc": 0.971442901234568,
+          "eer": 0.08425925925925931,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.75,
+          "far": 0.049074074074074076,
+          "frr": 0.25,
+          "hter": 0.14953703703703702,
+          "auc": 0.9406018518518517,
+          "eer": 0.11805555555555558,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.7916666666666666,
+          "far": 0.046296296296296294,
+          "frr": 0.20833333333333337,
+          "hter": 0.12731481481481483,
+          "auc": 0.9506327160493827,
+          "eer": 0.10925925925925922,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.23799200356006622,
+        "nearest_impostor_distance": 0.16492989659309387,
+        "gap": -0.07306210696697235,
+        "words_positive_gap": 8
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  },
+  "u06": {
+    "mei": {
+      "owner": 6,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9833333333333333,
+          "far": 0.05092592592592592,
+          "frr": 0.01666666666666672,
+          "hter": 0.033796296296296324,
+          "auc": 0.9972993827160493,
+          "eer": 0.016203703703703776,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.05092592592592592,
+          "frr": 0.01666666666666672,
+          "hter": 0.033796296296296324,
+          "auc": 0.9968132716049383,
+          "eer": 0.018518518518518545,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9916666666666667,
+          "far": 0.06018518518518518,
+          "frr": 0.008333333333333304,
+          "hter": 0.03425925925925924,
+          "auc": 0.9974305555555555,
+          "eer": 0.01712962962962966,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9916666666666667,
+          "far": 0.062037037037037036,
+          "frr": 0.008333333333333304,
+          "hter": 0.03518518518518517,
+          "auc": 0.9978395061728395,
+          "eer": 0.013888888888888895,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 6,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9833333333333333,
+          "far": 0.05092592592592592,
+          "frr": 0.01666666666666672,
+          "hter": 0.033796296296296324,
+          "auc": 0.9972993827160493,
+          "eer": 0.016203703703703776,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9916666666666667,
+          "far": 0.05648148148148148,
+          "frr": 0.008333333333333304,
+          "hter": 0.03240740740740739,
+          "auc": 0.9967283950617285,
+          "eer": 0.01759259259259266,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9916666666666667,
+          "far": 0.06018518518518518,
+          "frr": 0.008333333333333304,
+          "hter": 0.03425925925925924,
+          "auc": 0.9974305555555555,
+          "eer": 0.01712962962962966,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9916666666666667,
+          "far": 0.06018518518518518,
+          "frr": 0.008333333333333304,
+          "hter": 0.03425925925925924,
+          "auc": 0.997854938271605,
+          "eer": 0.018055555555555547,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.22659726440906525,
+        "nearest_impostor_distance": 0.1486765444278717,
+        "gap": -0.07792072743177414,
+        "words_positive_gap": 16
+      }
+    },
+    "acc_repeat": {
+      "owner": 6,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9833333333333333,
+          "far": 0.05092592592592592,
+          "frr": 0.01666666666666672,
+          "hter": 0.033796296296296324,
+          "auc": 0.9972993827160493,
+          "eer": 0.016203703703703776,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.053703703703703705,
+          "frr": 0.01666666666666672,
+          "hter": 0.03518518518518521,
+          "auc": 0.995594135802469,
+          "eer": 0.023148148148148195,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9916666666666667,
+          "far": 0.06018518518518518,
+          "frr": 0.008333333333333304,
+          "hter": 0.03425925925925924,
+          "auc": 0.9974305555555555,
+          "eer": 0.01712962962962966,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9916666666666667,
+          "far": 0.06481481481481481,
+          "frr": 0.008333333333333304,
+          "hter": 0.03657407407407406,
+          "auc": 0.9980941358024691,
+          "eer": 0.012500000000000011,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.22535467147827148,
+        "nearest_impostor_distance": 0.1687059998512268,
+        "gap": -0.05664867162704468,
+        "words_positive_gap": 15
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  },
+  "u07": {
+    "mei": {
+      "owner": 7,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 1,
+          "far": 0.05555555555555555,
+          "frr": 0,
+          "hter": 0.027777777777777776,
+          "auc": 0.9987731481481481,
+          "eer": 0.014351851851851893,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 1,
+          "far": 0.05648148148148148,
+          "frr": 0,
+          "hter": 0.02824074074074074,
+          "auc": 0.998858024691358,
+          "eer": 0.014814814814814892,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9916666666666667,
+          "far": 0.05,
+          "frr": 0.008333333333333304,
+          "hter": 0.029166666666666653,
+          "auc": 0.9976697530864198,
+          "eer": 0.02638888888888885,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.05277777777777778,
+          "frr": 0.01666666666666672,
+          "hter": 0.03472222222222225,
+          "auc": 0.9970293209876544,
+          "eer": 0.023148148148148195,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 7,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 1,
+          "far": 0.05555555555555555,
+          "frr": 0,
+          "hter": 0.027777777777777776,
+          "auc": 0.9987731481481481,
+          "eer": 0.014351851851851893,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 1,
+          "far": 0.04722222222222222,
+          "frr": 0,
+          "hter": 0.02361111111111111,
+          "auc": 0.9987808641975309,
+          "eer": 0.014814814814814892,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9916666666666667,
+          "far": 0.05,
+          "frr": 0.008333333333333304,
+          "hter": 0.029166666666666653,
+          "auc": 0.9976697530864198,
+          "eer": 0.02638888888888885,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.04537037037037037,
+          "frr": 0.01666666666666672,
+          "hter": 0.031018518518518546,
+          "auc": 0.9974537037037037,
+          "eer": 0.02407407407407408,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.24714425206184387,
+        "nearest_impostor_distance": 0.22710438072681427,
+        "gap": -0.020039860159158707,
+        "words_positive_gap": 20
+      }
+    },
+    "acc_repeat": {
+      "owner": 7,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 1,
+          "far": 0.05555555555555555,
+          "frr": 0,
+          "hter": 0.027777777777777776,
+          "auc": 0.9987731481481481,
+          "eer": 0.014351851851851893,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 1,
+          "far": 0.044444444444444446,
+          "frr": 0,
+          "hter": 0.022222222222222223,
+          "auc": 0.9988657407407407,
+          "eer": 0.01759259259259266,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9916666666666667,
+          "far": 0.05,
+          "frr": 0.008333333333333304,
+          "hter": 0.029166666666666653,
+          "auc": 0.9976697530864198,
+          "eer": 0.02638888888888885,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9916666666666667,
+          "far": 0.05185185185185185,
+          "frr": 0.008333333333333304,
+          "hter": 0.030092592592592577,
+          "auc": 0.9968441358024691,
+          "eer": 0.025462962962962965,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.29349684715270996,
+        "nearest_impostor_distance": 0.2634735703468323,
+        "gap": -0.03002328611910343,
+        "words_positive_gap": 17
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  },
+  "u08": {
+    "mei": {
+      "owner": 8,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.8166666666666667,
+          "far": 0.06944444444444445,
+          "frr": 0.18333333333333335,
+          "hter": 0.12638888888888888,
+          "auc": 0.9574382716049382,
+          "eer": 0.11296296296296299,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8333333333333334,
+          "far": 0.07777777777777778,
+          "frr": 0.16666666666666663,
+          "hter": 0.1222222222222222,
+          "auc": 0.9619058641975309,
+          "eer": 0.1171296296296297,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.8166666666666667,
+          "far": 0.06759259259259259,
+          "frr": 0.18333333333333335,
+          "hter": 0.12546296296296297,
+          "auc": 0.9451157407407407,
+          "eer": 0.11898148148148147,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8,
+          "far": 0.06388888888888888,
+          "frr": 0.19999999999999996,
+          "hter": 0.13194444444444442,
+          "auc": 0.9499922839506173,
+          "eer": 0.11759259259259258,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 8,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.8166666666666667,
+          "far": 0.06944444444444445,
+          "frr": 0.18333333333333335,
+          "hter": 0.12638888888888888,
+          "auc": 0.9574382716049382,
+          "eer": 0.11296296296296299,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8166666666666667,
+          "far": 0.07314814814814814,
+          "frr": 0.18333333333333335,
+          "hter": 0.12824074074074074,
+          "auc": 0.9580169753086419,
+          "eer": 0.1171296296296297,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.8166666666666667,
+          "far": 0.06759259259259259,
+          "frr": 0.18333333333333335,
+          "hter": 0.12546296296296297,
+          "auc": 0.9451157407407407,
+          "eer": 0.11898148148148147,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8,
+          "far": 0.05740740740740741,
+          "frr": 0.19999999999999996,
+          "hter": 0.12870370370370368,
+          "auc": 0.9514737654320987,
+          "eer": 0.1162037037037037,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.29869768023490906,
+        "nearest_impostor_distance": 0.19314907491207123,
+        "gap": -0.10554860532283783,
+        "words_positive_gap": 11
+      }
+    },
+    "acc_repeat": {
+      "owner": 8,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.8166666666666667,
+          "far": 0.06944444444444445,
+          "frr": 0.18333333333333335,
+          "hter": 0.12638888888888888,
+          "auc": 0.9574382716049382,
+          "eer": 0.11296296296296299,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.7916666666666666,
+          "far": 0.07407407407407407,
+          "frr": 0.20833333333333337,
+          "hter": 0.14120370370370372,
+          "auc": 0.9562577160493827,
+          "eer": 0.12222222222222223,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.8166666666666667,
+          "far": 0.06759259259259259,
+          "frr": 0.18333333333333335,
+          "hter": 0.12546296296296297,
+          "auc": 0.9451157407407407,
+          "eer": 0.11898148148148147,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.8083333333333333,
+          "far": 0.06481481481481481,
+          "frr": 0.19166666666666665,
+          "hter": 0.12824074074074074,
+          "auc": 0.9462037037037037,
+          "eer": 0.12407407407407411,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.29555192589759827,
+        "nearest_impostor_distance": 0.18980887532234192,
+        "gap": -0.10574302822351456,
+        "words_positive_gap": 9
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  },
+  "u09": {
+    "mei": {
+      "owner": 9,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9916666666666667,
+          "far": 0.05740740740740741,
+          "frr": 0.008333333333333304,
+          "hter": 0.032870370370370355,
+          "auc": 0.9955787037037038,
+          "eer": 0.01944444444444443,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9916666666666667,
+          "far": 0.05648148148148148,
+          "frr": 0.008333333333333304,
+          "hter": 0.03240740740740739,
+          "auc": 0.9958641975308642,
+          "eer": 0.02638888888888885,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9833333333333333,
+          "far": 0.06018518518518518,
+          "frr": 0.01666666666666672,
+          "hter": 0.03842592592592595,
+          "auc": 0.989922839506173,
+          "eer": 0.02407407407407408,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.05092592592592592,
+          "frr": 0.01666666666666672,
+          "hter": 0.033796296296296324,
+          "auc": 0.9917206790123457,
+          "eer": 0.01712962962962966,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 9,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9916666666666667,
+          "far": 0.05740740740740741,
+          "frr": 0.008333333333333304,
+          "hter": 0.032870370370370355,
+          "auc": 0.9955787037037038,
+          "eer": 0.01944444444444443,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9916666666666667,
+          "far": 0.05185185185185185,
+          "frr": 0.008333333333333304,
+          "hter": 0.030092592592592577,
+          "auc": 0.9965046296296296,
+          "eer": 0.02453703703703708,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9833333333333333,
+          "far": 0.06018518518518518,
+          "frr": 0.01666666666666672,
+          "hter": 0.03842592592592595,
+          "auc": 0.989922839506173,
+          "eer": 0.02407407407407408,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.04814814814814815,
+          "frr": 0.01666666666666672,
+          "hter": 0.03240740740740743,
+          "auc": 0.9919058641975308,
+          "eer": 0.016203703703703776,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.3477199077606201,
+        "nearest_impostor_distance": 0.2940147817134857,
+        "gap": -0.0537051260471344,
+        "words_positive_gap": 12
+      }
+    },
+    "acc_repeat": {
+      "owner": 9,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9916666666666667,
+          "far": 0.05740740740740741,
+          "frr": 0.008333333333333304,
+          "hter": 0.032870370370370355,
+          "auc": 0.9955787037037038,
+          "eer": 0.01944444444444443,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9916666666666667,
+          "far": 0.044444444444444446,
+          "frr": 0.008333333333333304,
+          "hter": 0.026388888888888875,
+          "auc": 0.9959953703703703,
+          "eer": 0.01759259259259266,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.9833333333333333,
+          "far": 0.06018518518518518,
+          "frr": 0.01666666666666672,
+          "hter": 0.03842592592592595,
+          "auc": 0.989922839506173,
+          "eer": 0.02407407407407408,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9833333333333333,
+          "far": 0.04814814814814815,
+          "frr": 0.01666666666666672,
+          "hter": 0.03240740740740743,
+          "auc": 0.9910339506172839,
+          "eer": 0.016203703703703776,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.3654509484767914,
+        "nearest_impostor_distance": 0.29662182927131653,
+        "gap": -0.06882913410663605,
+        "words_positive_gap": 9
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  },
+  "u10": {
+    "mei": {
+      "owner": 10,
+      "method": "mei",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9333333333333333,
+          "far": 0.03333333333333333,
+          "frr": 0.06666666666666665,
+          "hter": 0.04999999999999999,
+          "auc": 0.9916126543209877,
+          "eer": 0.04675925925925928,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9416666666666667,
+          "far": 0.03518518518518519,
+          "frr": 0.05833333333333335,
+          "hter": 0.046759259259259264,
+          "auc": 0.9924382716049382,
+          "eer": 0.043981481481481455,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.8833333333333333,
+          "far": 0.03796296296296296,
+          "frr": 0.1166666666666667,
+          "hter": 0.07731481481481484,
+          "auc": 0.983804012345679,
+          "eer": 0.06527777777777777,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9083333333333333,
+          "far": 0.040740740740740744,
+          "frr": 0.09166666666666667,
+          "hter": 0.06620370370370371,
+          "auc": 0.9849074074074075,
+          "eer": 0.06574074074074077,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      }
+    },
+    "mei_repeat": {
+      "owner": 10,
+      "method": "mei_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9333333333333333,
+          "far": 0.03333333333333333,
+          "frr": 0.06666666666666665,
+          "hter": 0.04999999999999999,
+          "auc": 0.9916126543209877,
+          "eer": 0.04675925925925928,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9333333333333333,
+          "far": 0.040740740740740744,
+          "frr": 0.06666666666666665,
+          "hter": 0.0537037037037037,
+          "auc": 0.9905941358024691,
+          "eer": 0.059259259259259234,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.8833333333333333,
+          "far": 0.03796296296296296,
+          "frr": 0.1166666666666667,
+          "hter": 0.07731481481481484,
+          "auc": 0.983804012345679,
+          "eer": 0.06527777777777777,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9083333333333333,
+          "far": 0.040740740740740744,
+          "frr": 0.09166666666666667,
+          "hter": 0.06620370370370371,
+          "auc": 0.9851234567901235,
+          "eer": 0.06527777777777777,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.23152773082256317,
+        "nearest_impostor_distance": 0.17520062625408173,
+        "gap": -0.05632708594202995,
+        "words_positive_gap": 14
+      }
+    },
+    "acc_repeat": {
+      "owner": 10,
+      "method": "acc_repeat",
+      "steps": 2800,
+      "words": 40,
+      "training_repetitions": [
+        1,
+        2,
+        3
+      ],
+      "calibration_repetitions": [
+        4,
+        5
+      ],
+      "query_repetitions": [
+        6,
+        7,
+        8
+      ],
+      "dimensions": {
+        "cycle_stats720": 720
+      },
+      "results": {
+        "ACC": {
+          "tar": 0.9333333333333333,
+          "far": 0.03333333333333333,
+          "frr": 0.06666666666666665,
+          "hter": 0.04999999999999999,
+          "auc": 0.9916126543209877,
+          "eer": 0.04675925925925928,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9333333333333333,
+          "far": 0.04537037037037037,
+          "frr": 0.06666666666666665,
+          "hter": 0.05601851851851851,
+          "auc": 0.9906018518518519,
+          "eer": 0.06018518518518523,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "sameword_rbf": {
+        "ACC": {
+          "tar": 0.8833333333333333,
+          "far": 0.03796296296296296,
+          "frr": 0.1166666666666667,
+          "hter": 0.07731481481481484,
+          "auc": 0.983804012345679,
+          "eer": 0.06527777777777777,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        },
+        "cycle_stats720": {
+          "tar": 0.9,
+          "far": 0.041666666666666664,
+          "frr": 0.09999999999999998,
+          "hter": 0.07083333333333332,
+          "auc": 0.9832098765432099,
+          "eer": 0.07453703703703696,
+          "genuine_n": 120,
+          "impostor_n": 1080
+        }
+      },
+      "identity_target": "cycle_stats720",
+      "identity_repeat_weight": 2,
+      "identity_guard_weight": 0,
+      "cycle_geometry": {
+        "genuine_distance": 0.2799859046936035,
+        "nearest_impostor_distance": 0.20375576615333557,
+        "gap": -0.07623015344142914,
+        "words_positive_gap": 13
+      },
+      "training_modalities": [
+        "ACC"
+      ],
+      "matching_inference_architecture": "G(3,1) and F(1,3)",
+      "reconstruction_loss": "ACC self-reconstruction L1"
+    }
+  }
+}
