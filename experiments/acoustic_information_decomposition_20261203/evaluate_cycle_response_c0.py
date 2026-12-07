@@ -1,6 +1,7 @@
 """C0 frozen personal/background residuals on the 40-word ACC-only protocol."""
 import argparse
 import hashlib
+from pathlib import Path
 
 import numpy as np
 import torch
@@ -17,22 +18,31 @@ base = mei.base
 
 
 @torch.inference_mode()
-def evaluate(owner, local_error=False):
-    ids, users, words, enroll, cal, query = base.protocol()
+def evaluate(owner, local_error=False, ten_users=False, device='cpu', packed_input=None, model_root=None):
+    if packed_input is None:
+        ids, users, words, enroll, cal, query = base.protocol()
+        acc = base.train_acc(ids, users, enroll)
+        raw = mei.three_axis_acc(ids)
+    else:
+        with np.load(packed_input) as packed:
+            users, words, enroll, cal, query, acc = [packed[k] for k in ('users','words','enroll','cal','query','acc')]
+            raw = torch.from_numpy(packed['raw'])
     assert not np.intersect1d(enroll, np.r_[cal, query]).size
     assert not np.intersect1d(cal, query).size
-    acc = base.train_acc(ids, users, enroll)
-    raw = mei.three_axis_acc(ids)
     ref = raw[enroll.ravel()].std((0, 2, 3), unbiased=False)[None, :, None, None]
     assert (ref > 0).all()
     models = []
     hashes = {}
     # Read only previously extracted registration spectral targets for the frozen Audio scale.
-    with np.load(mei.OUT / 'enrollment_private.npz') as pack:
-        reg_audio = torch.from_numpy(pack['audio'][:3])
-        np.testing.assert_array_equal(pack['acc'][:3], raw[enroll[:3]].numpy())
-    for u in stage_a.OWNERS:
-        path = mei.OUT / f'u{u:02}_mei_private.pt'
+    cohort = tuple(range(1,11)) if ten_users else stage_a.OWNERS
+    ten = base.OUT / 'ten_user_repeat' if model_root is None else model_root
+    pack_dir = ten if ten_users else mei.OUT
+    with np.load(pack_dir / 'enrollment_private.npz') as pack:
+        reg_audio = torch.from_numpy(pack['audio'][:len(cohort)])
+        np.testing.assert_array_equal(pack['acc'][:len(cohort)], raw[enroll[:len(cohort)]].numpy())
+    for u in cohort:
+        folder = ten if ten_users and u not in (2,3) else mei.OUT
+        path = folder / f'u{u:02}_mei_private.pt'
         state = torch.load(path, map_location='cpu', weights_only=True)
         assert (state['owner'], state['method'], state['steps']) == (u, 'mei', 2800)
         g, f = mei.Generator(3, 1).eval(), mei.Generator(1, 3).eval()
@@ -40,8 +50,9 @@ def evaluate(owner, local_error=False):
         f.load_state_dict(state['F'])
         x, a = raw[enroll[u-1].ravel()], reg_audio[u-1]
         axes = (0, 2, 3)
-        models.append((g, f, x.mean(axes, keepdim=True), 3*x.std(axes, unbiased=False, keepdim=True),
-                       a.mean(), 3*a.std(unbiased=False)))
+        scales = (x.mean(axes, keepdim=True), 3*x.std(axes, unbiased=False, keepdim=True),
+                  a.mean(), 3*a.std(unbiased=False))
+        models.append((g.to(device), f.to(device), *(s.to(device) for s in scales)))
         hashes[u] = hashlib.sha256(path.read_bytes()).hexdigest()
     assert all((m[3] > 0).all() and m[5] > 0 for m in models)
     j = owner - 1
@@ -50,7 +61,9 @@ def evaluate(owner, local_error=False):
         'input256', 'cycle256', 'cycle_stats720', 'personal', 'background', 'difference')
     data = {name: [] for name in names}
     scalar = []
-    for x in raw.split(32):
+    ref = ref.to(device)
+    for batch in raw.split(32):
+        x = batch.to(device)
         normalized = ((x-xm)/xs).clamp(-1, 1)
         h = g.encoder(normalized)
         generated = g.decoder(h)*ast+am
@@ -67,13 +80,13 @@ def evaluate(owner, local_error=False):
                 stats = mei.cycle_statistics(value)
                 # Keep signed average preference at each frequency, including its overall level.
                 stats[:, :120] = value.mean(-1).flatten(1)
-                data[key].append(stats.numpy())
+                data[key].append(stats.cpu().numpy())
         else:
-            data['input256'].append(mei.pooled(h).numpy())
-            data['cycle256'].append(mei.pooled(g.encoder(((own-xm)/xs).clamp(-1, 1))).numpy())
+            data['input256'].append(mei.pooled(h).cpu().numpy())
+            data['cycle256'].append(mei.pooled(g.encoder(((own-xm)/xs).clamp(-1, 1))).cpu().numpy())
             for key, value in [('cycle_stats720',(own-xm)/xs),('personal',ru),('background',rb),('difference',delta)]:
-                data[key].append(mei.cycle_statistics(value).numpy())
-        scalar.append((rb.abs()-ru.abs()).mean((1,2,3)).numpy())
+                data[key].append(mei.cycle_statistics(value).cpu().numpy())
+        scalar.append((rb.abs()-ru.abs()).mean((1,2,3)).cpu().numpy())
     own_rows = enroll[j].ravel()
     views = {'ACC': acc}
     features = {k: np.concatenate(samples) for k, samples in data.items()}
@@ -122,9 +135,11 @@ def evaluate(owner, local_error=False):
                 previous = errors
     results['response_scalar'], _ = assess(np.concatenate(scalar)[use], None)
     report = dict(owner=owner, words=40, checkpoint_sha256=hashes, results=results,
-                  background=[u for u in stage_a.OWNERS if u != owner], query_audio=False,
+                  background=[u for u in cohort if u != owner], query_audio=False,
                   alpha=.5, match_policy='Q95 impostor calibration, same-word registration')
     tag = 'c0_local_error' if local_error else 'c0'
+    if ten_users:
+        tag += '_ten'
     if local_error:
         report.update(epsilon=1e-6, pooling='per-axis/bin signed mean, temporal spread and four centered segment means')
     base.replay.write(stage_a.OUT / f'u{owner:02}_{tag}_public.json',report)
@@ -133,9 +148,17 @@ def evaluate(owner, local_error=False):
 
 if __name__ == '__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('--owner',required=True,type=int,choices=stage_a.OWNERS)
+    p.add_argument('--owner',required=True,type=int,choices=range(1,11))
     p.add_argument('--local-error', action='store_true')
+    p.add_argument('--ten-users', action='store_true')
+    p.add_argument('--threads', type=int, default=2)
+    p.add_argument('--device', choices=('cpu','cuda'), default='cpu')
+    p.add_argument('--packed-input', type=Path)
+    p.add_argument('--model-root', type=Path)
     args=p.parse_args()
-    torch.set_num_threads(2)
-    with threadpool_limits(2):
-        evaluate(args.owner, args.local_error)
+    if args.owner not in stage_a.OWNERS and not args.ten_users:
+        p.error('Owners U04–U10 require --ten-users')
+    torch.set_num_threads(args.threads)
+    with threadpool_limits(args.threads):
+        stage_a.OUT.mkdir(parents=True, exist_ok=True)
+        evaluate(args.owner, args.local_error, args.ten_users, args.device, args.packed_input, args.model_root)
