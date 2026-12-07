@@ -108,7 +108,7 @@ def repeat_identity_loss(g, f, acc, target, rng, guard):
     selected = acc[:, words] if guard else acc[target:target + 1, words]
     z = encoded_cycle_statistics(g, f, selected.transpose(0, 1))
     genuine = z[:, target if guard else 0]
-    rows, cols = torch.triu_indices(3, 3, offset=1, device=z.device)
+    rows, cols = torch.triu_indices(genuine.shape[1], genuine.shape[1], offset=1, device=z.device)
     repeat = (1 - (genuine[:, rows] * genuine[:, cols]).sum(-1)).mean()
     if guard:
         margins = episode_margins(z, target, [int(rng.integers(3))])
@@ -116,7 +116,7 @@ def repeat_identity_loss(g, f, acc, target, rng, guard):
     return 2 * repeat
 
 
-def train(owner, method, acc, audio, device):
+def train(owner, method, acc, audio, device, holdout_take=None):
     path = OUT / f'u{owner:02}_{method}_private.pt'
     if path.is_file():
         return
@@ -199,6 +199,8 @@ def train(owner, method, acc, audio, device):
         if step == 1 or step % 100 == 0:
             print(f'U{owner:02} {method} {step}/{STEPS} loss={gen.item():.5f}', flush=True)
     checkpoint = dict(owner=owner, method=method, steps=STEPS, G=g.state_dict())
+    if holdout_take is not None:
+        checkpoint['holdout_take'] = holdout_take
     if method != 'identity_only':
         checkpoint['F'] = f.state_dict()
     if method in STATS_METHODS:
@@ -285,7 +287,12 @@ if __name__ == '__main__':
     parser.add_argument('--device', choices=('cpu', 'cuda'), default='cpu')
     parser.add_argument('--threads', type=int, default=2)
     parser.add_argument('--output-dir', type=Path)
+    parser.add_argument('--holdout-take', type=int, choices=(1, 2, 3),
+                        help='Exclude one registration take from repeat-only training')
     args = parser.parse_args()
+    if args.holdout_take is not None:
+        if args.stage != 'train' or args.methods != ['mei_repeat'] or args.output_dir is None:
+            parser.error('--holdout-take requires train --methods mei_repeat and a separate --output-dir')
     if args.output_dir is not None:
         OUT = args.output_dir
     OUT.mkdir(parents=True, exist_ok=True)
@@ -297,9 +304,12 @@ if __name__ == '__main__':
             with np.load(OUT / 'enrollment_private.npz') as data:
                 a, b = (torch.from_numpy(data[k]) for k in ('acc', 'audio'))
             assert a.shape == (3, 40, 3, 3, 40, 32) and b.shape == (3, 40, 3, 1, 40, 32)
+            if args.holdout_take is not None:
+                keep = [i for i in range(3) if i != args.holdout_take - 1]
+                a, b = a[:, :, keep], b[:, :, keep]
             for owner in args.owners:
                 for method in args.methods:
-                    train(owner, method, a, b, torch.device(args.device))
+                    train(owner, method, a, b, torch.device(args.device), args.holdout_take)
         else:
             for owner in args.owners:
                 for method in args.methods:

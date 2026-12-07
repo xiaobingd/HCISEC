@@ -47,8 +47,8 @@ def prepare_cycle(owners, sample_ids, enroll):
         np.savez_compressed(OUT / f'owner{owner:02}_enrollment_private.npz', acc=acc[ids], audio=audio)
 
 
-def train_acc(sample_ids, users, enroll):
-    path = OUT / 'acc_enrollment_embeddings_private.npz'
+def train_acc(sample_ids, users, enroll, output_dir=OUT):
+    path = output_dir / 'acc_enrollment_embeddings_private.npz'
     if path.is_file():
         with np.load(path) as cache:
             np.testing.assert_array_equal(cache['sample_id'], sample_ids)
@@ -70,7 +70,7 @@ def train_acc(sample_ids, users, enroll):
     groups = enroll.transpose(1, 0, 2)
     for _ in range(700):
         batch = groups[rng.choice(len(groups), 4, replace=False)]
-        idx = np.take_along_axis(batch, rng.integers(3, size=(4, len(USERS), 1)), axis=2).ravel()
+        idx = np.take_along_axis(batch, rng.integers(enroll.shape[2], size=(4, len(USERS), 1)), axis=2).ravel()
         z = F.normalize(encoder(x[idx]))
         labels = y[idx]
         logits = 16 * z @ F.normalize(head.weight).T
@@ -85,7 +85,7 @@ def train_acc(sample_ids, users, enroll):
     with torch.inference_mode():
         embedding = F.normalize(encoder.eval()(x)).numpy()
     np.savez_compressed(path, sample_id=sample_ids, embedding=embedding)
-    replay.save(OUT / 'acc_encoder_private.pt', dict(encoder=encoder.state_dict(),
+    replay.save(output_dir / 'acc_encoder_private.pt', dict(encoder=encoder.state_dict(),
                 mean=torch.from_numpy(scaler.mean_), scale=torch.from_numpy(scaler.scale_)))
     return embedding
 
