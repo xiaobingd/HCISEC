@@ -1,0 +1,49 @@
+{
+  "targets": 9,
+  "excluded_target": "U05",
+  "kept_as_impostor": true,
+  "thresholds": "original",
+  "genuine_trials": 1080,
+  "impostor_trials": 9720,
+  "results": {
+    "ACC": {
+      "eer": 0.04681069958847739,
+      "far": 0.05555555555555555,
+      "frr": 0.051851851851851864,
+      "hter": 0.053703703703703705,
+      "frr_at_baseline_query_far": 0.051851851851851864,
+      "false_accept": 540,
+      "false_reject": 56,
+      "corrected_reject": 0,
+      "new_reject": 0,
+      "corrected_accept": 0,
+      "new_accept": 0
+    },
+    "selected": {
+      "eer": 0.04609053497942389,
+      "far": 0.05699588477366255,
+      "frr": 0.049074074074074076,
+      "hter": 0.05303497942386831,
+      "frr_at_baseline_query_far": 0.05092592592592593,
+      "false_accept": 554,
+      "false_reject": 53,
+      "corrected_reject": 10,
+      "new_reject": 7,
+      "corrected_accept": 40,
+      "new_accept": 54
+    },
+    "fixed025": {
+      "eer": 0.04722222222222223,
+      "far": 0.055349794238683137,
+      "frr": 0.04999999999999998,
+      "hter": 0.052674897119341556,
+      "frr_at_baseline_query_far": 0.050925925925925916,
+      "false_accept": 538,
+      "false_reject": 54,
+      "corrected_reject": 10,
+      "new_reject": 8,
+      "corrected_accept": 77,
+      "new_accept": 75
+    }
+  }
+}
