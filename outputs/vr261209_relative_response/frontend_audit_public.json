@@ -1,0 +1,117 @@
+{
+  "registration_windows": 1200,
+  "users": 10,
+  "words": 40,
+  "capture_groups": 400,
+  "takes": [
+    1,
+    2,
+    3
+  ],
+  "evaluation_audio_reads": 0,
+  "audio_header_hz": 48000,
+  "audio_host_fit_hz": {
+    "min": 42751.20089755783,
+    "median": 44096.30819295018,
+    "max": 44097.67623654113
+  },
+  "imu_effective_p95_hz": {
+    "min": 996.2143889115043,
+    "median": 996.6115057528068,
+    "max": 996.8101937673359
+  },
+  "max_imu_gap_ms": {
+    "min": 1.0027000098489225,
+    "median": 1.0064000089187175,
+    "max": 2.001900000323076
+  },
+  "host_callback_residual_p95_ms": {
+    "min": 5.283113893184145,
+    "median": 5.614843276066027,
+    "max": 175.21148595219427
+  },
+  "duration_s": {
+    "min": 0.38,
+    "median": 0.7,
+    "max": 2.24
+  },
+  "timing_supported_bands_hz": [
+    [
+      100,
+      130
+    ],
+    [
+      130,
+      160
+    ],
+    [
+      160,
+      190
+    ],
+    [
+      190,
+      220
+    ],
+    [
+      220,
+      250
+    ],
+    [
+      250,
+      280
+    ],
+    [
+      280,
+      310
+    ],
+    [
+      310,
+      340
+    ],
+    [
+      340,
+      370
+    ],
+    [
+      370,
+      400
+    ]
+  ],
+  "invalid": {},
+  "audio_metadata_keys": [
+    "adc_timestamps_plausible",
+    "audio_duration_s",
+    "bits_per_sample",
+    "callbacks",
+    "captured_frames",
+    "channels",
+    "clock_alignment",
+    "first_audio_host_perf_counter_s",
+    "frames",
+    "overflow_callbacks",
+    "preflight_adc_valid",
+    "preflight_host_speed_valid",
+    "preflight_warnings",
+    "queue_dropped",
+    "queue_dropped_frames",
+    "reported_rate_hz",
+    "requested_rate_hz",
+    "status_callbacks",
+    "stream_clock_brackets",
+    "warmup_callbacks"
+  ],
+  "imu_metadata_keys": [
+    "clock_domain",
+    "gap_count",
+    "initial_drain",
+    "max_gap_ms",
+    "mean_hz",
+    "median_hz",
+    "nonmonotonic",
+    "offscale_count",
+    "sample_span_s",
+    "samples",
+    "writer_samples"
+  ],
+  "physical_sync_verified": false
+}
