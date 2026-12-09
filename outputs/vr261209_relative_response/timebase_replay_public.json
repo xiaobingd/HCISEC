@@ -1,0 +1,27 @@
+{
+  "groups": 400,
+  "registration_windows": 1200,
+  "evaluation_audio_reads": 0,
+  "exact_pcm_slice_matches": {
+    "44100": 1,
+    "48000": 1200
+  },
+  "unscaled_44100_boundary_ms": {
+    "start": {
+      "min": -581.6633675058256,
+      "median": -201.36675062894938,
+      "max": 0.0
+    },
+    "end": {
+      "min": -661.8349468772067,
+      "median": -260.3713984353817,
+      "max": -37.37351750896778
+    },
+    "center": {
+      "min": -614.2476040622569,
+      "median": -229.72913984267507,
+      "max": -18.68675875448389
+    }
+  },
+  "frame_preserving_max_difference_ms": 0.0
+}
