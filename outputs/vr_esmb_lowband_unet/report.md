@@ -1,0 +1,4 @@
+# Paired U-Net for shared low-band spectra
+U01, 120 training windows and 80 held-out windows. Both U-Nets receive ACC only, use native 100–400 Hz STFT coordinates, and train for 100 updates with the same seed. The activity variant jointly adds an Audio-derived frame classification target and an excess energy penalty on low-energy frames. Training Audio quantiles define the evaluation masks for low-energy and weak-active frames.
+
+CycleGAN is replayed via its existing 80×80 checkpoint, mapped to the common native target grid, so its L1 differs from the prior 80×80 evaluation. Lower is better. Compared with plain U-Net, activity reduces low-energy overprediction (0.642 to 0.473), but raises weak-active L1 (0.239 to 0.253). Both U-Nets trail CycleGAN (0.283) and fixed median (0.301) overall. Single subject/seed, no identity authentication.
