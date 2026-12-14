@@ -1,0 +1,34 @@
+{
+  "U03": {
+    "paired_registrations": 120,
+    "lag_ms": 80
+  },
+  "U04": {
+    "paired_registrations": 120,
+    "lag_ms": 90
+  },
+  "U05": {
+    "paired_registrations": 120,
+    "lag_ms": 100
+  },
+  "U06": {
+    "paired_registrations": 119,
+    "lag_ms": 90
+  },
+  "U07": {
+    "paired_registrations": 120,
+    "lag_ms": 90
+  },
+  "U08": {
+    "paired_registrations": 120,
+    "lag_ms": 80
+  },
+  "U09": {
+    "paired_registrations": 119,
+    "lag_ms": 100
+  },
+  "U10": {
+    "paired_registrations": 120,
+    "lag_ms": 90
+  }
+}
