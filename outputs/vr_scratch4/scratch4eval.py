@@ -1,0 +1,155 @@
+from pathlib import Path
+import sys,time,torch,numpy as np
+from torch import nn
+D=Path('/root/vr_fullband_resume_42522')
+sys.path.insert(0,str(D))
+W=D/'work'
+P=W/'vr_stop6'
+sys.path.insert(0,str(W/'legacy_cyclegan_source_20261019'))
+from model_drop import GeneratorAudioToAcc
+torch.set_num_threads(3)
+class Forward2D(nn.Module):
+    def __init__(self):
+        super().__init__()
+        def block(ci,co):
+            return nn.Sequential(nn.Conv2d(ci,co,3,padding=1),nn.GroupNorm(4,co),nn.SiLU())
+        self.lo=nn.Sequential(block(3,24),block(24,24))
+        self.hi=nn.Sequential(block(3,24),block(24,24))
+        self.context=nn.MultiheadAttention(24,4,batch_first=True)
+        self.decode=nn.Sequential(block(49,32),block(32,24),nn.Conv2d(24,1,3,padding=1),nn.Tanh())
+        t=torch.arange(80)
+        self.register_buffer('mask',(t[:,None]-t).abs()>4)
+        self.register_buffer('coord',torch.linspace(-1,1,80)[None,None,:,None])
+    def forward(self,x):
+        h=torch.cat([self.lo(x[:,:,:20]),self.hi(x[:,:,20:])],2)
+        t=h.mean(2).transpose(1,2)
+        c,_=self.context(t,t,t,attn_mask=self.mask,need_weights=False)
+        c=c.transpose(1,2).unsqueeze(2).expand(-1,-1,h.shape[2],-1)
+        return self.decode(torch.cat([h,c,self.coord.expand(len(x),1,-1,x.shape[-1])],1))
+torch.set_num_threads(4)
+def stats(z):
+    return torch.cat([z.mean(-1),z.std(-1),*(v.mean(-1) for v in z.chunk(4,-1))],1).flatten(1).numpy()
+def read(f):
+    return torch.load(f,map_location='cpu',weights_only=True)
+"""Frozen feature audit. All inputs private, output aggregates only."""
+from pathlib import Path
+import numpy as np
+import json, time
+from sklearn.metrics import roc_curve, roc_auc_score
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from threadpoolctl import threadpool_limits
+
+D=Path('/root/vr_fullband_resume_42522')
+P=D/'work/vr_stop6'
+O=D/'outputs/vr_stop6'
+data=np.load(D/'acc_eval_private.npz')
+u,w,r,x=[data[k] for k in ('u','w','r','acc192')]
+assert len(set(zip(u,w,r)))==len(u)==3199 and set(r)==set(range(8))
+import sys
+test=True
+mask=(r<5)|test
+u,w,r,x=[v[mask] for v in (u,w,r,x)]
+fit=r<3
+cal=(r>=3)&(r<5)
+q=r>=5
+assert q.sum()==1200*test
+def unit(x):
+    return x/np.maximum(np.linalg.norm(x,axis=-1,keepdims=True),1e-12)
+from torch.nn import functional as F
+torch.set_num_threads(2)
+torch.backends.cudnn.allow_tf32=False
+out=Path(__file__).parent
+T=torch.from_numpy(data['spectrogram']).cuda()
+
+def embed(z):
+    return torch.cat([z.mean(-1),z.std(-1),*(i.mean(-1) for i in z.chunk(4,-1))],1).flatten(1)
+
+from train_detail_full import DiscriminatorAudio,DiscriminatorAcc,compute_gradient_penalty,detail
+from sklearn.linear_model import LogisticRegression
+
+
+def score(z):
+    cells=z[first]
+    a=(cells-cells.mean(1,keepdims=True)).reshape(len(ids)*40,-1)
+    _,s,v=np.linalg.svd(a,full_matrices=False)
+    corr=(1/np.sqrt(1+s*s/(np.sum(s*s)/z.shape[1]))-1)[:,None]*v
+    z=unit(z+(z@v.T)@corr)
+    p=np.array([unit(np.stack([z[fit&(w==j)&(u==i)].mean(0) for i in ids])) for j in range(40)])
+    scores=np.einsum('nd,nkd->nk',z,p[w])
+    k=ids.index(owner)
+    return scores[:,k]-np.delete(scores,k,axis=1).max(1)
+def norm(s):
+    t=s[bg]
+    return (s-t.mean())/max(t.std(),1e-8)
+def evaluate(scores):
+    cut=np.quantile(scores[bg],.95,method='higher')
+    fp,tp,_=roc_curve(who[q],scores[q],drop_intermediate=False)
+    eer=np.interp(0,fp+tp-1,fp)
+    return [int((scores[q&~known]>cut).sum()),int((scores[q&who]<=cut).sum()),int((scores[q&~who]>cut).sum()),round(float(eer),6)]
+def pool(t):
+    return torch.cat([t.mean((2,3)),t.std((2,3))],1)
+
+ids=list(range(1,11))
+first=np.array([[np.flatnonzero(fit&(u==i)&(w==j))[np.argmin(r[fit&(u==i)&(w==j)])] for j in range(40)] for i in ids])
+
+save=out/'scratch4'
+from sklearn.linear_model import LogisticRegression
+def dyn(z):
+    b,g,c=z.T
+    return np.c_[z,(g-c)*np.tanh(b),abs(g-c),abs(b-g),abs(b-c)]
+def stats(s,who,calmask,testmask,bal=False):
+    neg=s[calmask&~who];pos=s[calmask&who]
+    def criterion(t):
+        a=(neg>t).mean();b=(pos<=t).mean()
+        return max(a,b),a+b,a
+    cut=min(np.unique(np.r_[-np.inf,neg,pos]),key=criterion) if bal else np.quantile(neg,.95,method='higher')
+    fp,tp,_=roc_curve(who[testmask],s[testmask],drop_intermediate=False)
+    return [int((s[testmask&~who]>cut).sum()),int((s[testmask&who]<=cut).sum()),round(float(np.interp(0,fp+tp-1,fp)),6)]
+def zscore(v,m):
+    return (v-v[m].mean(0))/np.maximum(v[m].std(0),1e-8)
+def dual(z):
+    return .75*z[:,0]+.125*(z[:,1]+z[:,2])
+dev={};raw={}
+for owner in ids:
+    label=f'U{owner:02d}';who=u==owner
+    base=score(x)
+    dev[label]={}
+    for arm in ['control','P4']:
+        sub=dev[label][arm]={}
+        for step in [100,200,300,450]:
+            path=save/f'{label}_{arm}_{step}.pt'
+            while not path.exists():time.sleep(5)
+            weights=read(path)
+            g=Forward2D().cuda();f=GeneratorAudioToAcc(1,64,3,upsample='resize').cuda()
+            g.load_state_dict(weights['g']);f.load_state_dict(weights['f'])
+            g.eval();f.eval()
+            with torch.no_grad():
+                parts=[]
+                for v in T.split(32):
+                    y=g(v);parts.append((embed(y),embed(f(y))))
+                Y,C=[torch.cat(p).cpu().numpy() for p in zip(*parts)]
+            ga,ca=[score(unit(StandardScaler().fit(z[fit&who]).transform(z))) for z in (Y,C)]
+            z=np.c_[base,ga,ca]
+            raw[owner,arm,step]=zscore(z,cal&~who)
+            sub[step]=stats(dual(zscore(z,(r==3)&~who)),who,r==3,r==4)
+        def cost(i):
+            fa,fr,_=sub[i]
+            return max(fa/360,fr/40),fa+9*fr,i
+        sub['selected']=min(sub,key=cost)
+        print(label,arm,sub,flush=True)
+        (save/'dev.json').write_text(json.dumps(dev))
+result={}
+for rule in ['fixed','selected']:
+    for arm in ['control','P4']:
+        zs=[raw[i,arm,300 if rule=='fixed' else dev[f'U{i:02d}'][arm]['selected']] for i in ids]
+        for i,z in enumerate(zs):
+            train=np.vstack([v[cal] for j,v in enumerate(zs) if i!=j])
+            labels=np.concatenate([u[cal]==j+1 for j in range(10) if i!=j])
+            pred=LogisticRegression(C=.1,class_weight='balanced',max_iter=500).fit(dyn(train),labels).decision_function(dyn(z))
+            row=result.setdefault(f'U{i+1:02d}',{})
+            for k,s in dict(ACC=z[:,0],dual=dual(z),P1=pred,GA=.75*z[:,0]+.25*z[:,1],CA=.75*z[:,0]+.25*z[:,2]).items():
+                for bal in [False,True]:
+                    row[f'{rule}_{arm}_{k}_'+('bal' if bal else 'p95')]=stats(s,u==i+1,cal,q,bal)
+(save/'results.json').write_text(json.dumps(result))
+print('complete')
