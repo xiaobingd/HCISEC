@@ -56,7 +56,7 @@ from sklearn.metrics import roc_curve
 import json
 with np.load(D/'acc_eval_private.npz') as d:
     index={tuple(key):i for i,key in enumerate(zip(d['u'],d['w'],d['r']))}
-    assert len(index)==len(x)==3199
+    assert len(index)==len(T)==3199
     raw=d['acc192'][[index[key] for key in zip(u,w,r)]]
 fit=r<3
 q=r>=5
@@ -95,7 +95,8 @@ with torch.inference_mode():
             g.eval();f.eval()
             lo,hi=state['bounds'].tolist()
             pairs=[]
-            for batch in T.split(4):
+            for j,batch in enumerate(T.split(4)):
+                if j%100==0:print(owner,j*4,"/3199",flush=True)
                 y=g((2*(batch-lo)/(hi-lo)-1).clamp(-1,1))
                 pairs.append((embed(y),embed(f(y))))
             def branch(z):
