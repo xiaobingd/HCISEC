@@ -1,0 +1,143 @@
+from pathlib import Path
+import sys,time,torch,numpy as np
+from torch import nn
+D=Path('/root/vr_fullband_resume_42522')
+sys.path.insert(0,str(D))
+W=D/'work'
+P=W/'vr_stop6'
+sys.path.insert(0,str(W/'legacy_cyclegan_source_20261019'))
+from model_drop import GeneratorAudioToAcc
+torch.set_num_threads(3)
+class Forward2D(nn.Module):
+    def __init__(self):
+        super().__init__()
+        def block(ci,co):
+            return nn.Sequential(nn.Conv2d(ci,co,3,padding=1),nn.GroupNorm(4,co),nn.SiLU())
+        self.lo=nn.Sequential(block(3,24),block(24,24))
+        self.hi=nn.Sequential(block(3,24),block(24,24))
+        self.context=nn.MultiheadAttention(24,4,batch_first=True)
+        self.decode=nn.Sequential(block(49,32),block(32,24),nn.Conv2d(24,1,3,padding=1),nn.Tanh())
+        t=torch.arange(80)
+        self.register_buffer('mask',(t[:,None]-t).abs()>4)
+        self.register_buffer('coord',torch.linspace(-1,1,80)[None,None,:,None])
+    def forward(self,x):
+        h=torch.cat([self.lo(x[:,:,:20]),self.hi(x[:,:,20:])],2)
+        t=h.mean(2).transpose(1,2)
+        c,_=self.context(t,t,t,attn_mask=self.mask,need_weights=False)
+        c=c.transpose(1,2).unsqueeze(2).expand(-1,-1,h.shape[2],-1)
+        return self.decode(torch.cat([h,c,self.coord.expand(len(x),1,-1,x.shape[-1])],1))
+torch.set_num_threads(4)
+from torch.nn import functional as F
+from train_detail_full import DiscriminatorAudio,DiscriminatorAcc,compute_gradient_penalty,detail
+torch.set_num_threads(1)
+device='cuda' if torch.cuda.is_available() else 'cpu'
+print('device',device,flush=True)
+def distance(a,b):return (a-b).abs().flatten(1).mean(1)
+torch.backends.cudnn.deterministic=True
+torch.backends.cudnn.allow_tf32=False
+out=Path(__file__).parent
+def embed(z):
+    return torch.cat([z.mean(-1),z.std(-1),*(i.mean(-1) for i in z.chunk(4,-1))],1).flatten(1)
+def center(z):
+    return z.mean(0),z.std(0).clamp_min(.04)
+def project(v,ref):
+    return F.normalize((v-ref[0])/ref[1],dim=1)
+def response(y,c):
+    return torch.cat([project(embed(y),refa),project(embed(c),refx)],1)*.70710678
+arms=[(kind,seed) for seed in (42,43,44) for kind in ('AE','NoNeg','NoGAN')]
+for kind,seed in arms:
+   if kind=='AE' and seed==42:continue
+   for owner in range(1,11):
+    with np.load(out/f'private{owner}.npz') as d:
+        ix,w,r=d['ix'],d['w'],d['r']
+        assert (r[ix]<3).all() and len(set(ix))==len(ix)
+        X=torch.tensor(d['x'][ix],device=device,dtype=torch.float32)/127.5-1
+    limits=torch.quantile(X.flatten(),torch.tensor([.01,.99],device=device))
+    def scale(x):return (2*(x-limits[0])/(limits[1]-limits[0])-1).clamp(-1,1)
+    X=scale(X)
+    refx=center(embed(X))
+    groups=[np.flatnonzero(w[ix]==j) for j in range(40)]
+    assert min(map(len,groups))>=2
+    perm=np.arange(len(ix))
+    for group in groups:perm[group]=np.roll(group,1)
+    assert (r[ix][perm]!=r[ix]).all() and (w[ix][perm]==w[ix]).all()
+
+    scatter=torch.stack([X[h].mean(-1).std(0) for h in groups]).median(0).values.clamp(.015,.12)
+    for arm in [kind+str(seed)]:
+        audio=X.mean(1,keepdim=True)
+        refa=center(embed(audio))
+        dst=out/f'{arm}_{owner}.pt'
+        if dst.exists():continue
+        torch.manual_seed(seed)
+        rng=np.random.default_rng(seed)
+        synth=np.random.default_rng(170)
+        g=Forward2D().to(device)
+        f=GeneratorAudioToAcc(1,64,3,upsample='resize').to(device)
+        da=DiscriminatorAudio(input_dim=1,base=64,n_scales=1,use_spectral_norm=True).to(device)
+        dx=DiscriminatorAcc(input_dim=3,base=64,n_scales=1,use_spectral_norm=True).to(device)
+        op=torch.optim.Adam([*g.parameters(),*f.parameters()],lr=1e-4,betas=(.5,.999))
+        dop=torch.optim.Adam([*da.parameters(),*dx.parameters()],lr=2e-4,betas=(.5,.999))
+        start=1
+        begin=time.time()
+        for step in range(start,301):
+            words=rng.choice(40,4,False)
+            i,j=np.array([rng.choice(groups[k],2,False) for k in words]).T
+            a,b=X[i],audio[i]
+            ab,ba=g(a),f(b)
+            if kind!='NoGAN':
+                dop.zero_grad()
+                ld=da(ab.detach()).mean()-da(b).mean()+dx(ba.detach()).mean()-dx(a).mean()
+                for disc,real,fake in ((da,b,ab),(dx,a,ba)):
+                    ld=ld+10*compute_gradient_penalty(disc,real,fake,a.device)
+                ld.backward();dop.step()
+            op.zero_grad()
+            rec=f(ab+.015*torch.randn_like(ab) if arm=='T4' else ab)
+            loss=10*(F.l1_loss(ab,b)+.5*detail(ab,b)+F.l1_loss(ba,a)+F.l1_loss(rec,a)+F.l1_loss(g(ba),b))
+            if kind!='NoGAN':loss=loss-da(ab).mean()-dx(ba).mean()
+            # identical extra forward in all arms to match normalization updates
+            alt=g(X[j]);altc=f(alt)
+            anchor=response(alt,altc)
+            positive=response(ab,rec)
+            sim=(positive*anchor).sum(1)
+            loss=loss+.5*(1-sim).mean()+.2*F.relu(.025-positive.std(0)).mean()
+            if kind=='NoNeg':
+                loss=loss+min(1.,step/50)*distance(ab,alt).mean()
+            else:
+                # smooth axis-specific changes, scale from owner repeats
+                v=torch.tensor(synth.normal(size=(4,len(a),3,8)),device=a.device,dtype=a.dtype)
+                v=F.interpolate(v.flatten(0,1),size=80,mode='linear',align_corners=False).view(4,len(a),3,80)
+                v=v/v.square().mean((2,3),keepdim=True).sqrt().clamp_min(1e-6)
+                candidates=(a[None]+(2.5*v*scatter)[...,None]).clamp(-1,1)
+                neg=candidates[0]
+                if kind in ('AE','NoGAN'):
+                    g.eval();f.eval()
+                    with torch.no_grad():
+                        scores=[]
+                        for candidate in candidates:
+                            yy=g(candidate)
+                            scores.append((response(yy,f(yy))*anchor.detach()).sum(1))
+                        hard=torch.stack(scores).argmax(0)
+                        neg=candidates[hard,torch.arange(len(a),device=a.device)]
+                    g.train();f.train()
+                yy=g(neg)
+                negcycle=f(yy)
+                bad=(response(yy,negcycle)*anchor).sum(1)
+                loss=loss+F.relu(.12+bad-sim).mean()
+                # Same enrollment reference for clean and counterfactual inputs.
+                ref=audio[j]
+                pa,na=distance(ab,ref),distance(yy,ref)
+                pc,nc=distance(rec,a),distance(negcycle,neg)
+                ga=(na-pa)/pa.detach().mean().clamp_min(.05)
+                gc=(nc-pc)/pc.detach().mean().clamp_min(.05)
+                penalty=0.5*(F.relu(.10-ga)+F.relu(.10-gc)).mean()
+                dp=distance(ab,alt)
+                dn=distance(yy,alt)
+                # Require a ten percent gain over the detached within-word distance.
+                template_loss=(dp+F.relu(1.1*dp.detach()-dn)).mean()
+                loss=loss+min(1.,step/50)*(penalty+template_loss)
+            assert torch.isfinite(loss)
+            loss.backward();op.step()
+            if step%100==0: print(arm,owner,step,round(loss.item(),5),round(time.time()-begin,1),flush=True)
+        torch.save(dict(g=g.state_dict(),f=f.state_dict(),bounds=limits),dst.with_suffix('.tmp'))
+        dst.with_suffix('.tmp').replace(dst)
+print('complete')
